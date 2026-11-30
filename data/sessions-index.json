@@ -6,9 +6,20 @@
     "commercialReuse": "yes, with credit",
     "source": "Federal Assembly OData web service (ws.parlament.ch)",
     "channel": "https://www.youtube.com/@ParlCH",
-    "fetchedAt": "2026-11-23T14:05:17+00:00"
+    "fetchedAt": "2026-11-30T14:55:17+00:00"
   },
   "sessions": [
+    {
+      "id": 5216,
+      "abbr": "WS 26",
+      "season": "winter",
+      "year": 2026,
+      "start": "2026-11-30",
+      "end": "2026-12-18",
+      "legislativePeriod": 52,
+      "voteCount": 0,
+      "topics": []
+    },
     {
       "id": 5215,
       "abbr": "HS 26",
@@ -498,36 +509,6 @@
       "legislativePeriod": 51,
       "voteCount": 0,
       "topics": []
-    },
-    {
-      "id": 5118,
-      "abbr": "FS23",
-      "season": "spring",
-      "year": 2023,
-      "start": "2023-02-27",
-      "end": "2023-03-17",
-      "legislativePeriod": 51,
-      "voteCount": 14,
-      "topics": [
-        "civilLaw",
-        "criminalLaw",
-        "economy",
-        "energy",
-        "environment",
-        "europe",
-        "finance",
-        "health",
-        "international",
-        "internationalLaw",
-        "labour",
-        "media",
-        "security",
-        "socialQuestions",
-        "socialSecurity",
-        "statePolicy",
-        "taxation",
-        "transport"
-      ]
     }
   ]
 }

@@ -5,7 +5,7 @@
     "attribution": "Swiss Federal Audit Office (EFK), political financing register",
     "commercialReuse": "yes",
     "source": "Federal Audit Office (EFK) — https://politikfinanzierung.efk.admin.ch",
-    "fetchedAt": "2026-11-23T14:05:03Z",
+    "fetchedAt": "2026-11-30T14:55:03Z",
     "note": "Figures are self-reported by parties and campaign committees under Swiss law (BPR/VPofi) and republished here as-is; the EFK does not guarantee their accuracy, and neither do we."
   },
   "parties": {
@@ -1360,6 +1360,13 @@
             "date": "2026-09-28"
           },
           {
+            "name": "Swissmem",
+            "type": "organization",
+            "location": "Zürich",
+            "amount": 65000.0,
+            "date": "2026-11-18"
+          },
+          {
             "name": "Zürcher Handelskammer",
             "type": "organization",
             "location": "Zürich",
@@ -1457,7 +1464,7 @@
         ]
       },
       "contra": {
-        "totalRevenue": 1848284.4,
+        "totalRevenue": 1872288.4,
         "actorCount": 3,
         "largeDonors": [
           {

@@ -5,206 +5,10 @@
     "attribution": "Federal Statistical Office and Federal Chancellery (VoteInfo, LINDAS); party recommendations and English short titles: Swissvotes (Année Politique Suisse, University of Bern), CC BY 4.0",
     "commercialReuse": "ask the source: VoteInfo results are published under 'ask for permission' terms for commercial use (Federal Statistical Office)",
     "source": "Decided federal votes: VoteInfo (Federal Chancellery / Federal Statistical Office), opendata.swiss dataset 'echtzeitdaten-am-abstimmungstag-zu-eidgenoessischen-abstimmungsvorlagen'. Upcoming scheduled votes and pending/signature-gathering initiatives: Federal Chancellery linked-data cubes (politics.ld.admin.ch) via the LINDAS SPARQL endpoint. Party recommendations (Parolen) and Parliament's handling of each ballot (business number, recommendation, National Council final vote): Swissvotes (Année Politique Suisse, Uni Bern), CC BY 4.0, modified (the link to the Federal Assembly's final vote is added by scripts/fetch_sessions.py). Official authority texts are not subject to copyright (Art. 5 URG).",
-    "fetchedAt": "2026-11-23T13:55:34Z",
+    "fetchedAt": "2026-11-30T14:46:00Z",
     "note": "Titles and results are taken verbatim from the official sources. Descriptions are composed from official structured fields (result, turnout, stage, dates), not editorialised. English titles for still-pending initiatives keep the official name in its original language. This is a curated-by-recency selection, not a full archive."
   },
   "initiatives": [
-    {
-      "id": "vote-20261129-6900",
-      "type": "referendum",
-      "title": {
-        "en": "VAT increase in favour of the old-age insurance",
-        "de": "Bundesbeschluss über die Zusatzfinanzierung der AHV durch eine Erhöhung der Mehrwertsteuer",
-        "fr": "Arrêté fédéral sur le financement additionnel de l’AVS par le biais d’un relèvement de la TVA",
-        "it": "Decreto federale sul finanziamento supplementare dell’AVS mediante un aumento dell’imposta sul valore aggiunto"
-      },
-      "desc": {
-        "en": "A federal referendum scheduled for a nationwide vote on 29 November 2026.",
-        "de": "Eine eidgenössische Referendumsvorlage, die am 29. November 2026 zur Abstimmung kommt.",
-        "fr": "Une objet soumis au référendum fédérale soumise à la votation du 29 novembre 2026.",
-        "it": "Un'oggetto in referendum federale in votazione il 29 novembre 2026.",
-        "rm": "In object da referendum federal che vegn suttamess a la votaziun ils 29 da november 2026."
-      },
-      "status": "upcoming",
-      "date": {
-        "en": "Federal vote on 29 November 2026",
-        "de": "Abstimmung am 29. November 2026",
-        "fr": "Votation du 29 novembre 2026",
-        "it": "Votazione del 29 novembre 2026",
-        "rm": "Votaziun federala ils 29 da november 2026"
-      },
-      "url": "https://www.bk.admin.ch/ch/d/pore/va/20261129/index.html",
-      "voteDate": "2026-11-29",
-      "recommendations": {
-        "SVP": "no",
-        "SP": "yes",
-        "MITTE": "yes",
-        "FDP": "no",
-        "GPS": "yes",
-        "GLP": "yes",
-        "EVP": "yes",
-        "EDU": "no"
-      },
-      "parliament": {
-        "business": "24.073",
-        "form": "mandatory",
-        "position": "accept",
-        "bill": 3,
-        "ncFor": 108,
-        "ncAgainst": 85,
-        "link": {
-          "session": 5214,
-          "vote": 36540
-        }
-      }
-    },
-    {
-      "id": "vote-20261129-6910",
-      "type": "initiative",
-      "title": {
-        "en": "Fireworks Initiative",
-        "de": "Volksinitiative «Für eine Einschränkung von Feuerwerk»",
-        "fr": "Initiative populaire «Pour une limitation des feux d’artifice»",
-        "it": "Iniziativa popolare «Per una limitazione dei fuochi d'artificio»"
-      },
-      "desc": {
-        "en": "A federal popular initiative scheduled for a nationwide vote on 29 November 2026.",
-        "de": "Eine eidgenössische Volksinitiative, die am 29. November 2026 zur Abstimmung kommt.",
-        "fr": "Une initiative populaire fédérale soumise à la votation du 29 novembre 2026.",
-        "it": "Un'iniziativa popolare federale in votazione il 29 novembre 2026.",
-        "rm": "Ina iniziativa dal pievel federala che vegn suttamessa a la votaziun ils 29 da november 2026."
-      },
-      "status": "upcoming",
-      "date": {
-        "en": "Federal vote on 29 November 2026",
-        "de": "Abstimmung am 29. November 2026",
-        "fr": "Votation du 29 novembre 2026",
-        "it": "Votazione del 29 novembre 2026",
-        "rm": "Votaziun federala ils 29 da november 2026"
-      },
-      "url": "https://www.bk.admin.ch/ch/d/pore/va/20261129/index.html",
-      "voteDate": "2026-11-29",
-      "recommendations": {
-        "SVP": "no",
-        "SP": "yes",
-        "MITTE": "no",
-        "FDP": "no",
-        "GPS": "yes",
-        "GLP": "yes",
-        "EVP": "yes",
-        "EDU": "no"
-      },
-      "parliament": {
-        "business": "24.080",
-        "form": "initiative",
-        "position": "reject",
-        "bill": 1,
-        "ncFor": 50,
-        "ncAgainst": 131,
-        "link": {
-          "session": 5214,
-          "vote": 36541
-        }
-      }
-    },
-    {
-      "id": "vote-20261129-6920",
-      "type": "initiative",
-      "title": {
-        "en": "Initiative on the taxation of married couples",
-        "de": "Volksinitiative «Ja zu fairen Bundessteuern auch für Ehepaare – Diskriminierung der Ehe endlich abschaffen!»",
-        "fr": "Initiative populaire «Oui à des impôts fédéraux équitables pour les couples mariés – Pour enfin en finir avec la discrimination du mariage!»",
-        "it": "Iniziativa popolare «Sì a imposte federali eque anche per i coniugi – Basta con la discriminazione del matrimonio!»"
-      },
-      "desc": {
-        "en": "A federal popular initiative scheduled for a nationwide vote on 29 November 2026.",
-        "de": "Eine eidgenössische Volksinitiative, die am 29. November 2026 zur Abstimmung kommt.",
-        "fr": "Une initiative populaire fédérale soumise à la votation du 29 novembre 2026.",
-        "it": "Un'iniziativa popolare federale in votazione il 29 novembre 2026.",
-        "rm": "Ina iniziativa dal pievel federala che vegn suttamessa a la votaziun ils 29 da november 2026."
-      },
-      "status": "upcoming",
-      "date": {
-        "en": "Federal vote on 29 November 2026",
-        "de": "Abstimmung am 29. November 2026",
-        "fr": "Votation du 29 novembre 2026",
-        "it": "Votazione del 29 novembre 2026",
-        "rm": "Votaziun federala ils 29 da november 2026"
-      },
-      "url": "https://www.bk.admin.ch/ch/d/pore/va/20261129/index.html",
-      "voteDate": "2026-11-29",
-      "recommendations": {
-        "SVP": "yes",
-        "SP": "no",
-        "MITTE": "yes",
-        "FDP": "no",
-        "GPS": "no",
-        "GLP": "no",
-        "EVP": "yes",
-        "EDU": "yes"
-      },
-      "parliament": {
-        "business": "25.018",
-        "form": "initiative",
-        "position": "reject",
-        "bill": 1,
-        "ncFor": 97,
-        "ncAgainst": 102,
-        "link": {
-          "session": 5214,
-          "vote": 36544
-        }
-      }
-    },
-    {
-      "id": "vote-20261129-6930",
-      "type": "referendum",
-      "title": {
-        "en": "Amendment to the War Materiel Act",
-        "de": "Änderung des Bundesgesetzes über das Kriegsmaterial (Kriegsmaterialgesetz, KMG)",
-        "fr": "Modification de la loi fédérale sur le matériel de guerre (LFMG)",
-        "it": "Modifica della legge federale sul materiale bellico (LMB)"
-      },
-      "desc": {
-        "en": "A federal referendum scheduled for a nationwide vote on 29 November 2026.",
-        "de": "Eine eidgenössische Referendumsvorlage, die am 29. November 2026 zur Abstimmung kommt.",
-        "fr": "Une objet soumis au référendum fédérale soumise à la votation du 29 novembre 2026.",
-        "it": "Un'oggetto in referendum federale in votazione il 29 novembre 2026.",
-        "rm": "In object da referendum federal che vegn suttamess a la votaziun ils 29 da november 2026."
-      },
-      "status": "upcoming",
-      "date": {
-        "en": "Federal vote on 29 November 2026",
-        "de": "Abstimmung am 29. November 2026",
-        "fr": "Votation du 29 novembre 2026",
-        "it": "Votazione del 29 novembre 2026",
-        "rm": "Votaziun federala ils 29 da november 2026"
-      },
-      "url": "https://www.bk.admin.ch/ch/d/pore/va/20261129/index.html",
-      "voteDate": "2026-11-29",
-      "recommendations": {
-        "SVP": "yes",
-        "SP": "no",
-        "MITTE": "yes",
-        "FDP": "yes",
-        "GPS": "no",
-        "GLP": "yes",
-        "EVP": "no",
-        "EDU": "yes"
-      },
-      "parliament": {
-        "business": "25.024",
-        "form": "optional",
-        "position": "accept",
-        "bill": 1,
-        "ncFor": 122,
-        "ncAgainst": 68,
-        "link": {
-          "session": 5211,
-          "vote": 35460
-        }
-      }
-    },
     {
       "id": "vote-20270228-6940",
       "type": "initiative",
@@ -231,6 +35,9 @@
       },
       "url": "https://www.bk.admin.ch/ch/d/pore/va/20270228/index.html",
       "voteDate": "2027-02-28",
+      "recommendations": {
+        "EVP": "yes"
+      },
       "parliament": {
         "business": "24.089",
         "form": "initiative",
@@ -270,6 +77,9 @@
       },
       "url": "https://www.bk.admin.ch/ch/d/pore/va/20270228/index.html",
       "voteDate": "2027-02-28",
+      "recommendations": {
+        "EVP": "no"
+      },
       "parliament": {
         "business": "25.081",
         "form": "initiative",
@@ -309,6 +119,9 @@
       },
       "url": "https://www.bk.admin.ch/ch/d/pore/va/20270228/index.html",
       "voteDate": "2027-02-28",
+      "recommendations": {
+        "MITTE": "yes"
+      },
       "parliament": {
         "business": "26.018",
         "form": "optional",
@@ -348,6 +161,10 @@
       },
       "url": "https://www.bk.admin.ch/ch/d/pore/va/20270228/index.html",
       "voteDate": "2027-02-28",
+      "recommendations": {
+        "MITTE": "no",
+        "EVP": "no"
+      },
       "parliament": {
         "business": "25.068",
         "form": "optional",
@@ -387,6 +204,10 @@
       },
       "url": "https://www.bk.admin.ch/ch/d/pore/va/20270228/index.html",
       "voteDate": "2027-02-28",
+      "recommendations": {
+        "MITTE": "yes",
+        "EVP": "no"
+      },
       "parliament": {
         "business": "24.096",
         "form": "optional",
@@ -462,11 +283,11 @@
         "it": "Iniziativa popolare federale 'Per grandi imprese responsabili – a tutela dell’essere umano e dell’ambiente'"
       },
       "desc": {
-        "en": "Popular initiative that has qualified and is now pending (pending before the Federal Council), awaiting its nationwide vote.",
-        "de": "Zustande gekommene Volksinitiative, derzeit hängig (beim Bundesrat hängig), vor der Volksabstimmung.",
-        "fr": "Initiative populaire aboutie, actuellement pendante (pendante devant le Conseil fédéral), avant la votation populaire.",
-        "it": "Iniziativa popolare riuscita, attualmente pendente (pendente davanti al Consiglio federale), prima della votazione popolare.",
-        "rm": "Iniziativa dal pievel reussida, actualmain pendenta (pendenta tar il Cussegl federal), avant la votaziun dal pievel."
+        "en": "Popular initiative that has qualified and is now pending (pending before Parliament), awaiting its nationwide vote.",
+        "de": "Zustande gekommene Volksinitiative, derzeit hängig (beim Parlament hängig), vor der Volksabstimmung.",
+        "fr": "Initiative populaire aboutie, actuellement pendante (pendante devant le Parlement), avant la votation populaire.",
+        "it": "Iniziativa popolare riuscita, attualmente pendente (pendente davanti al Parlamento), prima della votazione popolare.",
+        "rm": "Iniziativa dal pievel reussida, actualmain pendenta (pendenta tar il parlament), avant la votaziun dal pievel."
       },
       "status": "pending",
       "date": {
@@ -737,6 +558,32 @@
         "rm": "Lantschada ils 4 d'avrigl 2023"
       },
       "url": "https://www.bk.admin.ch/de/details-volksinitiativen?initiative=548"
+    },
+    {
+      "id": "initiative-536",
+      "type": "initiative",
+      "title": {
+        "en": "Federal popular initiative «Ja zu fairen AHV-Renten auch für Ehepaare – Diskriminierung der Ehe endlich abschaffen!»",
+        "de": "Eidgenössische Volksinitiative 'Ja zu fairen AHV-Renten auch für Ehepaare – Diskriminierung der Ehe endlich abschaffen!'",
+        "fr": "Initiative populaire fédérale 'Oui à des rentes AVS équitables pour les couples mariés – Pour enfin en finir avec la discrimination du mariage!'",
+        "it": "Iniziativa popolare federale 'Sì a rendite AVS eque anche per i coniugi – Basta con la discriminazione del matrimonio!' "
+      },
+      "desc": {
+        "en": "Popular initiative that has qualified and is now pending (pending before Parliament), awaiting its nationwide vote.",
+        "de": "Zustande gekommene Volksinitiative, derzeit hängig (beim Parlament hängig), vor der Volksabstimmung.",
+        "fr": "Initiative populaire aboutie, actuellement pendante (pendante devant le Parlement), avant la votation populaire.",
+        "it": "Iniziativa popolare riuscita, attualmente pendente (pendente davanti al Parlamento), prima della votazione popolare.",
+        "rm": "Iniziativa dal pievel reussida, actualmain pendenta (pendenta tar il parlament), avant la votaziun dal pievel."
+      },
+      "status": "pending",
+      "date": {
+        "en": "Launched 27 September 2022",
+        "de": "Lanciert am 27. September 2022",
+        "fr": "Lancée le 27 septembre 2022",
+        "it": "Lanciata il 27 settembre 2022",
+        "rm": "Lantschada ils 27 da settember 2022"
+      },
+      "url": "https://www.bk.admin.ch/de/details-volksinitiativen?initiative=536"
     },
     {
       "id": "initiative-574",
@@ -1142,6 +989,234 @@
       },
       "url": "https://www.bk.admin.ch/de/details-volksinitiativen?initiative=589",
       "deadline": "2028-05-17"
+    },
+    {
+      "id": "vote-20261129-6900",
+      "type": "referendum",
+      "title": {
+        "en": "Federal Decree on Additional Funding for OASI Pensions by increasing the Rate of VAT",
+        "de": "Bundesbeschluss über die Zusatzfinanzierung der AHV durch eine Erhöhung der Mehrwertsteuer",
+        "fr": "Arrêté fédéral sur le financement additionnel de l’AVS par le biais d’un relèvement de la TVA",
+        "it": "Decreto federale sul finanziamento supplementare dell’AVS mediante l’aumento dell’imposta sul valore aggiunto"
+      },
+      "desc": {
+        "en": "A federal referendum rejected by voters, with 55.2% voting no (turnout 48.3%).",
+        "de": "Eine eidgenössische Referendumsvorlage, vom Volk mit 55,2% Nein abgelehnt (Stimmbeteiligung 48,3%).",
+        "fr": "Une objet soumis au référendum fédérale rejetée par le peuple, avec 55,2% de non (participation 48,3%).",
+        "it": "Un'oggetto in referendum federale respinta dal popolo, con il 55,2% di no (partecipazione 48,3%).",
+        "rm": "In object da referendum federal refusà dal pievel, cun 55,2% na (participaziun 48,3%)."
+      },
+      "status": "rejected",
+      "date": {
+        "en": "Voted 29 November 2026",
+        "de": "Abstimmung 29. November 2026",
+        "fr": "Votation du 29 novembre 2026",
+        "it": "Votazione del 29 novembre 2026",
+        "rm": "Votaziun ils 29 da november 2026"
+      },
+      "outcome": {
+        "en": "Rejected (55.2% no)",
+        "de": "Abgelehnt (55,2% Nein)",
+        "fr": "Rejetée (55,2% non)",
+        "it": "Respinta (55,2% no)",
+        "rm": "Refusada (55,2% na)"
+      },
+      "url": "https://www.bk.admin.ch/ch/d/pore/va/20261129/index.html",
+      "recommendations": {
+        "SVP": "no",
+        "SP": "yes",
+        "MITTE": "yes",
+        "FDP": "no",
+        "GPS": "yes",
+        "GLP": "yes",
+        "EVP": "yes",
+        "EDU": "no",
+        "LEGA": "no",
+        "MCG": "yes"
+      },
+      "parliament": {
+        "business": "24.073",
+        "form": "mandatory",
+        "position": "accept",
+        "bill": 3,
+        "ncFor": 108,
+        "ncAgainst": 85,
+        "link": {
+          "session": 5214,
+          "vote": 36540
+        }
+      }
+    },
+    {
+      "id": "vote-20261129-6910",
+      "type": "initiative",
+      "title": {
+        "en": "Popular initiative ‘For a restriction on fireworks’",
+        "de": "Volksinitiative «Für eine Einschränkung von Feuerwerk»",
+        "fr": "Initiative populaire « Pour une limitation des feux d’artifice »",
+        "it": "Iniziativa popolare «Per una limitazione dei fuochi d’artificio»"
+      },
+      "desc": {
+        "en": "A federal popular initiative approved by voters with 59.8% voting yes (turnout 48.3%).",
+        "de": "Eine eidgenössische Volksinitiative, vom Volk mit 59,8% Ja angenommen (Stimmbeteiligung 48,3%).",
+        "fr": "Une initiative populaire fédérale acceptée par le peuple avec 59,8% de oui (participation 48,3%).",
+        "it": "Un'iniziativa popolare federale accettata dal popolo con il 59,8% di sì (partecipazione 48,3%).",
+        "rm": "Ina iniziativa dal pievel federala acceptada dal pievel cun 59,8% gea (participaziun 48,3%)."
+      },
+      "status": "adopted",
+      "date": {
+        "en": "Voted 29 November 2026",
+        "de": "Abstimmung 29. November 2026",
+        "fr": "Votation du 29 novembre 2026",
+        "it": "Votazione del 29 novembre 2026",
+        "rm": "Votaziun ils 29 da november 2026"
+      },
+      "outcome": {
+        "en": "Adopted (59.8% yes)",
+        "de": "Angenommen (59,8% Ja)",
+        "fr": "Acceptée (59,8% oui)",
+        "it": "Accettata (59,8% sì)",
+        "rm": "Acceptada (59,8% gea)"
+      },
+      "url": "https://www.bk.admin.ch/ch/d/pore/va/20261129/index.html",
+      "recommendations": {
+        "SVP": "no",
+        "SP": "yes",
+        "MITTE": "no",
+        "FDP": "no",
+        "GPS": "yes",
+        "GLP": "yes",
+        "EVP": "yes",
+        "EDU": "no",
+        "LEGA": "no",
+        "MCG": "no"
+      },
+      "parliament": {
+        "business": "24.080",
+        "form": "initiative",
+        "position": "reject",
+        "bill": 1,
+        "ncFor": 50,
+        "ncAgainst": 131,
+        "link": {
+          "session": 5214,
+          "vote": 36541
+        }
+      }
+    },
+    {
+      "id": "vote-20261129-6920",
+      "type": "initiative",
+      "title": {
+        "en": "Popular initiative ‘Yes to fair federal taxes for married couples, finally ending discrimination against marriage!’",
+        "de": "Volksinitiative «Ja zu fairen Bundessteuern auch für Ehepaare – Diskriminierung der Ehe endlich abschaffen!»",
+        "fr": "Initiative populaire « Oui à des impôts fédéraux équitables pour les couples mariés – Pour enfin en finir avec la discrimination du mariage ! »",
+        "it": "Iniziativa popolare «Sì a imposte federali eque anche per i coniugi – Basta con la discriminazione del matrimonio!»"
+      },
+      "desc": {
+        "en": "A federal popular initiative rejected by voters, with 58.9% voting no (turnout 48.1%).",
+        "de": "Eine eidgenössische Volksinitiative, vom Volk mit 58,9% Nein abgelehnt (Stimmbeteiligung 48,1%).",
+        "fr": "Une initiative populaire fédérale rejetée par le peuple, avec 58,9% de non (participation 48,1%).",
+        "it": "Un'iniziativa popolare federale respinta dal popolo, con il 58,9% di no (partecipazione 48,1%).",
+        "rm": "Ina iniziativa dal pievel federala refusada dal pievel, cun 58,9% na (participaziun 48,1%)."
+      },
+      "status": "rejected",
+      "date": {
+        "en": "Voted 29 November 2026",
+        "de": "Abstimmung 29. November 2026",
+        "fr": "Votation du 29 novembre 2026",
+        "it": "Votazione del 29 novembre 2026",
+        "rm": "Votaziun ils 29 da november 2026"
+      },
+      "outcome": {
+        "en": "Rejected (58.9% no)",
+        "de": "Abgelehnt (58,9% Nein)",
+        "fr": "Rejetée (58,9% non)",
+        "it": "Respinta (58,9% no)",
+        "rm": "Refusada (58,9% na)"
+      },
+      "url": "https://www.bk.admin.ch/ch/d/pore/va/20261129/index.html",
+      "recommendations": {
+        "SVP": "yes",
+        "SP": "no",
+        "MITTE": "yes",
+        "FDP": "no",
+        "GPS": "no",
+        "GLP": "no",
+        "EVP": "yes",
+        "EDU": "yes",
+        "LEGA": "yes",
+        "MCG": "yes"
+      },
+      "parliament": {
+        "business": "25.018",
+        "form": "initiative",
+        "position": "reject",
+        "bill": 1,
+        "ncFor": 97,
+        "ncAgainst": 102,
+        "link": {
+          "session": 5214,
+          "vote": 36544
+        }
+      }
+    },
+    {
+      "id": "vote-20261129-6930",
+      "type": "referendum",
+      "title": {
+        "en": "Amendment to the War Materiel Act",
+        "de": "Änderung des Bundesgesetzes über das Kriegsmaterial (KMG)",
+        "fr": "Modification de la loi fédérale sur le matériel de guerre (LFMG)",
+        "it": "Modifica della legge federale sul materiale bellico (LMB)"
+      },
+      "desc": {
+        "en": "A federal referendum approved by voters with 54.3% voting yes (turnout 48.0%).",
+        "de": "Eine eidgenössische Referendumsvorlage, vom Volk mit 54,3% Ja angenommen (Stimmbeteiligung 48,0%).",
+        "fr": "Une objet soumis au référendum fédérale acceptée par le peuple avec 54,3% de oui (participation 48,0%).",
+        "it": "Un'oggetto in referendum federale accettata dal popolo con il 54,3% di sì (partecipazione 48,0%).",
+        "rm": "In object da referendum federal acceptà dal pievel cun 54,3% gea (participaziun 48,0%)."
+      },
+      "status": "adopted",
+      "date": {
+        "en": "Voted 29 November 2026",
+        "de": "Abstimmung 29. November 2026",
+        "fr": "Votation du 29 novembre 2026",
+        "it": "Votazione del 29 novembre 2026",
+        "rm": "Votaziun ils 29 da november 2026"
+      },
+      "outcome": {
+        "en": "Adopted (54.3% yes)",
+        "de": "Angenommen (54,3% Ja)",
+        "fr": "Acceptée (54,3% oui)",
+        "it": "Accettata (54,3% sì)",
+        "rm": "Acceptada (54,3% gea)"
+      },
+      "url": "https://www.bk.admin.ch/ch/d/pore/va/20261129/index.html",
+      "recommendations": {
+        "SVP": "yes",
+        "SP": "no",
+        "MITTE": "yes",
+        "FDP": "yes",
+        "GPS": "no",
+        "GLP": "yes",
+        "EVP": "no",
+        "EDU": "yes",
+        "LEGA": "yes",
+        "MCG": "yes"
+      },
+      "parliament": {
+        "business": "25.024",
+        "form": "optional",
+        "position": "accept",
+        "bill": 1,
+        "ncFor": 122,
+        "ncAgainst": 68,
+        "link": {
+          "session": 5211,
+          "vote": 35460
+        }
+      }
     },
     {
       "id": "vote-20260927-6880",
@@ -2255,11 +2330,7 @@
         "position": "accept",
         "bill": 1,
         "ncFor": 113,
-        "ncAgainst": 69,
-        "link": {
-          "session": 5118,
-          "vote": 30269
-        }
+        "ncAgainst": 69
       }
     },
     {
@@ -2535,11 +2606,7 @@
         "position": "reject",
         "bill": 1,
         "ncFor": 69,
-        "ncAgainst": 126,
-        "link": {
-          "session": 5118,
-          "vote": 30275
-        }
+        "ncAgainst": 126
       }
     },
     {
