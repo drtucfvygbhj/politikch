@@ -1,0 +1,401 @@
+{
+ "_meta": {
+  "license": "LicenseRef-opendata.swiss-terms_by",
+  "licenseUrl": "https://opendata.swiss/en/terms-of-use",
+  "attribution": "Parliamentary Services of the Federal Assembly (parlament.ch)",
+  "commercialReuse": "yes, with credit",
+  "source": "Federal Assembly OData web service (ws.parlament.ch)",
+  "fetchedAt": "2026-11-30T16:46:16+00:00",
+  "probe": {
+   "transcripts": "/Date(1796060730898)/",
+   "lastVote": 39015,
+   "meetings": [
+    [
+     "5297",
+     "/Date(1796060242477)/"
+    ],
+    [
+     "5298",
+     "/Date(1796060434666)/"
+    ]
+   ]
+  }
+ },
+ "date": "2026-11-30",
+ "session": {
+  "id": 5216,
+  "season": "winter",
+  "year": 2026
+ },
+ "councils": {
+  "N": {
+   "agenda": [
+    {
+     "subject": 83279,
+     "meeting": 5297,
+     "items": [
+      {
+       "business": "26.217",
+       "businessId": 20260217,
+       "title": {
+        "de": "Vereidigung",
+        "fr": "Assermentation"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83280,
+     "meeting": 5297,
+     "items": [
+      {
+       "business": "26.219",
+       "businessId": 20260219,
+       "title": {
+        "de": "Nationalrat. Wahlen",
+        "fr": "Conseil national. Elections"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83282,
+     "meeting": 5297,
+     "items": [
+      {
+       "business": "25.075",
+       "businessId": 20250075,
+       "title": {
+        "de": "Bundesgesetz über Informationssysteme in den Sozialversicherungen (BISS)",
+        "fr": "Loi fédérale sur les systèmes d'information des assurances sociales (LSIAS)"
+       },
+       "note": "Differenzen - Divergences"
+      }
+     ]
+    },
+    {
+     "subject": 83283,
+     "meeting": 5297,
+     "items": [
+      {
+       "business": "26.068",
+       "businessId": 20260068,
+       "title": {
+        "de": "Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) (Anlage von Freizügigkeitsgeldern der Auffangeinrichtung). Änderung",
+        "fr": "Loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP) (Placement de fonds du domaine du libre passage de l'institution supplétive). Modification"
+       },
+       "note": "Erstrat - Premier Conseil"
+      }
+     ]
+    }
+   ],
+   "meetings": [
+    {
+     "id": 5297,
+     "begin": "14:30"
+    }
+   ],
+   "speeches": [
+    {
+     "subject": 83279,
+     "start": "14:30",
+     "end": "14:31",
+     "name": "Page Pierre-André",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "FR"
+    },
+    {
+     "subject": 83279,
+     "start": "14:31",
+     "end": "14:32",
+     "name": "Büchel Roland Rino",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SG"
+    },
+    {
+     "subject": 83279,
+     "start": "14:32",
+     "end": "14:34",
+     "name": "Page Pierre-André",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "FR"
+    },
+    {
+     "subject": 83280,
+     "start": "14:34",
+     "end": "14:42",
+     "name": "Page Pierre-André",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "FR"
+    },
+    {
+     "subject": 83280,
+     "start": "14:58",
+     "end": "15:01",
+     "name": "Page Pierre-André",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "FR"
+    },
+    {
+     "subject": 83280,
+     "start": "15:01",
+     "end": "15:04",
+     "name": "Christ Katja",
+     "role": "1VP-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83280,
+     "start": "15:04",
+     "end": "15:18",
+     "name": "Christ Katja",
+     "role": "1VP-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83280,
+     "start": "15:24",
+     "end": "15:25",
+     "name": "Christ Katja",
+     "role": "1VP-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83282,
+     "start": "17:15",
+     "end": "17:15",
+     "name": "Page Pierre-André",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "FR"
+    },
+    {
+     "subject": 83282,
+     "start": "17:21",
+     "end": "17:23",
+     "name": "Piller Carrard Valérie",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "FR"
+    },
+    {
+     "subject": 83282,
+     "start": "17:25",
+     "end": "17:27",
+     "name": "Baume-Schneider Elisabeth",
+     "role": "BR-F",
+     "group": null,
+     "canton": "JU"
+    },
+    {
+     "subject": 83282,
+     "start": "17:28",
+     "end": "17:28",
+     "name": "Page Pierre-André",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "FR"
+    },
+    {
+     "subject": 83283,
+     "start": "17:28",
+     "end": "17:29",
+     "name": "Page Pierre-André",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "FR"
+    }
+   ],
+   "votes": [
+    {
+     "id": 39015,
+     "time": "17:45",
+     "business": "26.068",
+     "businessId": 20260068,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)",
+      "fr": "Loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP)",
+      "it": "Legge federale sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (LPP)"
+     },
+     "subject": "Vote sur l'ensemble",
+     "meaning": {
+      "yes": "Adopter le projet",
+      "no": "Rejeter le projet"
+     },
+     "tally": {
+      "yes": 171,
+      "no": 6,
+      "abstain": 1
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 24,
+       "no": 0,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 51,
+       "no": 6,
+       "abstain": 1
+      },
+      "MITTE": {
+       "yes": 28,
+       "no": 0,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 19,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 40,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    }
+   ]
+  },
+  "S": {
+   "agenda": [
+    {
+     "subject": 83281,
+     "meeting": 5298,
+     "items": [
+      {
+       "business": "26.220",
+       "businessId": 20260220,
+       "title": {
+        "de": "Wahl des Büros für 2026/27",
+        "fr": "Election du Bureau pour 2026/27"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83284,
+     "meeting": 5298,
+     "items": [
+      {
+       "business": "26.006",
+       "businessId": 20260006,
+       "title": {
+        "de": "Motionen und Postulate der gesetzgebenden Räte im Jahre 2025. Bericht",
+        "fr": "Motions et postulats des conseils législatifs en 2025. Rapport"
+       },
+       "note": null
+      }
+     ]
+    }
+   ],
+   "meetings": [
+    {
+     "id": 5298,
+     "begin": "16:00"
+    }
+   ],
+   "speeches": [
+    {
+     "subject": 83281,
+     "start": "16:16",
+     "end": "16:27",
+     "name": "Engler Stefan",
+     "role": "P-M",
+     "group": "MITTE",
+     "canton": "GR"
+    },
+    {
+     "subject": 83281,
+     "start": "16:32",
+     "end": "16:34",
+     "name": "Engler Stefan",
+     "role": "P-M",
+     "group": "MITTE",
+     "canton": "GR"
+    },
+    {
+     "subject": 83281,
+     "start": "16:34",
+     "end": "16:36",
+     "name": "Salzmann Werner",
+     "role": "1VP-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83281,
+     "start": "16:38",
+     "end": "16:41",
+     "name": "Salzmann Werner",
+     "role": "1VP-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83281,
+     "start": "16:43",
+     "end": "16:44",
+     "name": "Salzmann Werner",
+     "role": "1VP-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83281,
+     "start": "16:46",
+     "end": "16:53",
+     "name": "Salzmann Werner",
+     "role": "1VP-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83284,
+     "start": "17:33",
+     "end": "17:33",
+     "name": "Salzmann Werner",
+     "role": "1VP-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83284,
+     "start": "17:33",
+     "end": "17:34",
+     "name": "Gmür-Schönenberger Andrea",
+     "role": "Mit-F",
+     "group": "MITTE",
+     "canton": "LU"
+    },
+    {
+     "subject": 83284,
+     "start": "17:34",
+     "end": "17:34",
+     "name": "Salzmann Werner",
+     "role": "1VP-M",
+     "group": "SVP",
+     "canton": "BE"
+    }
+   ]
+  }
+ },
+ "decisions": []
+}
