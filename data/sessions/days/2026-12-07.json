@@ -1,0 +1,4998 @@
+{
+ "_meta": {
+  "license": "LicenseRef-opendata.swiss-terms_by",
+  "licenseUrl": "https://opendata.swiss/en/terms-of-use",
+  "attribution": "Parliamentary Services of the Federal Assembly (parlament.ch)",
+  "commercialReuse": "yes, with credit",
+  "source": "Federal Assembly OData web service (ws.parlament.ch)",
+  "fetchedAt": "2026-12-07T16:51:08+00:00",
+  "probe": {
+   "transcripts": "/Date(1796665837338)/",
+   "lastVote": 39176,
+   "meetings": [
+    [
+     "5306",
+     "/Date(1796653489824)/"
+    ],
+    [
+     "5307",
+     "/Date(1796662807591)/"
+    ]
+   ]
+  }
+ },
+ "date": "2026-12-07",
+ "session": {
+  "id": 5216,
+  "season": "winter",
+  "year": 2026
+ },
+ "councils": {
+  "S": {
+   "agenda": [
+    {
+     "subject": 83364,
+     "meeting": 5306,
+     "items": [
+      {
+       "business": "26.023",
+       "businessId": 20260023,
+       "title": {
+        "de": "Paket \"Stabilisierung und Weiterentwicklung der Beziehungen Schweiz-EU (Bilaterale III)\"",
+        "fr": "Paquet \"Stabilisation et développement des relations Suisse-UE (Bilatérales III)\""
+       },
+       "note": "Fortsetzung - Suite"
+      }
+     ]
+    }
+   ],
+   "meetings": [
+    {
+     "id": 5306,
+     "begin": "14:00"
+    }
+   ],
+   "speeches": [
+    {
+     "subject": 83364,
+     "start": "14:16",
+     "end": "14:17",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83364,
+     "start": "14:17",
+     "end": "14:32",
+     "name": "Burkart Thierry",
+     "role": "2VP-M",
+     "group": "FDP",
+     "canton": "AG"
+    },
+    {
+     "subject": 83364,
+     "start": "14:32",
+     "end": "14:47",
+     "name": "Rieder Beat",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "VS"
+    },
+    {
+     "subject": 83364,
+     "start": "14:51",
+     "end": "15:08",
+     "name": "Rieder Beat",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "VS"
+    },
+    {
+     "subject": 83364,
+     "start": "15:08",
+     "end": "15:21",
+     "name": "Fässler Daniel",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "AI"
+    },
+    {
+     "subject": 83364,
+     "start": "15:21",
+     "end": "15:28",
+     "name": "Chiesa Marco",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TI"
+    },
+    {
+     "subject": 83364,
+     "start": "15:28",
+     "end": "15:39",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83364,
+     "start": "15:39",
+     "end": "16:04",
+     "name": "Würth Benedikt",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "SG"
+    },
+    {
+     "subject": 83364,
+     "start": "16:04",
+     "end": "16:17",
+     "name": "Engler Stefan",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "GR"
+    },
+    {
+     "subject": 83364,
+     "start": "16:17",
+     "end": "16:25",
+     "name": "Graf Maya",
+     "role": "Mit-F",
+     "group": "GPS",
+     "canton": "BL"
+    },
+    {
+     "subject": 83364,
+     "start": "16:25",
+     "end": "16:31",
+     "name": "Müller Damian",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "LU"
+    },
+    {
+     "subject": 83364,
+     "start": "16:53",
+     "end": "16:54",
+     "name": "Binder-Keller Marianne",
+     "role": "Mit-F",
+     "group": "MITTE",
+     "canton": "AG"
+    },
+    {
+     "subject": 83364,
+     "start": "16:54",
+     "end": "17:01",
+     "name": "Chassot Isabelle",
+     "role": "Mit-F",
+     "group": "MITTE",
+     "canton": "FR"
+    },
+    {
+     "subject": 83364,
+     "start": "17:02",
+     "end": "17:03",
+     "name": "Chassot Isabelle",
+     "role": "Mit-F",
+     "group": "MITTE",
+     "canton": "FR"
+    },
+    {
+     "subject": 83364,
+     "start": "17:29",
+     "end": "17:32",
+     "name": "Maillard Pierre-Yves",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "VD"
+    }
+   ]
+  },
+  "N": {
+   "agenda": [
+    {
+     "subject": 83365,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.217",
+       "businessId": 20260217,
+       "title": {
+        "de": "Vereidigung",
+        "fr": "Assermentation"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83367,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8066",
+       "businessId": 20268066,
+       "title": {
+        "de": "Fragestunde. Frage Rosenwasser Anna. Wie stellt sich der Bundesrat zu vermummter Zivil-Polizei an Demonstrationen? (1)",
+        "fr": "Heure des questions. Question Rosenwasser Anna. Policiers en civil cagoulés dans les manifestations. Qu'en pense le Conseil fédéral ? (1)"
+       },
+       "note": null
+      },
+      {
+       "business": "26.8067",
+       "businessId": 20268067,
+       "title": {
+        "de": "Fragestunde. Frage Rosenwasser Anna. Wie stellt sich der Bundesrat zu vermummter Zivil-Polizei an Demonstrationen? (2)",
+        "fr": "Heure des questions. Question Rosenwasser Anna. Policiers en civil cagoulés dans les manifestations. Qu'en pense le Conseil fédéral ? (2)"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83504,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8079",
+       "businessId": 20268079,
+       "title": {
+        "de": "Fragestunde. Frage Bühler Manfred. Ist das Resettlement von Flüchtlingen wieder in vollem Gange?",
+        "fr": "Heure des questions. Question Bühler Manfred. La réinstallation de réfugiés a-t-elle repris à plein régime ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83366,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8108",
+       "businessId": 20268108,
+       "title": {
+        "de": "Fragestunde. Frage Müller-Altermatt Stefan. KI-Konvention und besserer Schutz des geistigen Eigentums?",
+        "fr": "Heure des questions. Question Müller-Altermatt Stefan. Convention sur l'intelligence artificielle et meilleure protection de la propriété intellectuelle ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83372,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8109",
+       "businessId": 20268109,
+       "title": {
+        "de": "Fragestunde. Frage Fehr Düsel Nina. Frank Urbaniok zur Asylpolitik anhören",
+        "fr": "Heure des questions. Question Fehr Düsel Nina. Ecouter l'avis de Frank Urbaniok sur la politique de l'asile"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83368,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8111",
+       "businessId": 20268111,
+       "title": {
+        "de": "Fragestunde. Frage Porchet Léonore. Wie soll man mit Fällen umgehen, in denen eine generative KI dazu genutzt wird, die Arbeit von Künstlerinnen und Künstlern zu verfälschen?",
+        "fr": "Heure des questions. Question Porchet Léonore. Que faire des cas d'utilisation d'une IA générative pour corrompre le travail des artistes ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83370,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8112",
+       "businessId": 20268112,
+       "title": {
+        "de": "Fragestunde. Frage Porchet Léonore. Bedrohung der Demokratie durch generative KI. Wo bleiben die Sicherheitsvorkehrungen?",
+        "fr": "Heure des questions. Question Porchet Léonore. Menace de l'IA générative pour la démocratie. Où sont les gardes-fous ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83376,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8113",
+       "businessId": 20268113,
+       "title": {
+        "de": "Fragestunde. Frage Götte Michael. Wiedereinreisende S-Gesuchsteller landen bei Kantonen und Gemeinden statt beim Bund",
+        "fr": "Heure des questions. Question Götte Michael. Les personnes demandant le statut S qui reviennent en Suisse sont dirigées vers les cantons et les communes plutôt que vers la Confédération"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83369,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8118",
+       "businessId": 20268118,
+       "title": {
+        "de": "Fragestunde. Frage Roduit Benjamin. KI-Regulierung. Was ist mit den leistungsfähigsten Modellen?",
+        "fr": "Heure des questions. Question Roduit Benjamin. Réglementation de l'IA. Qu'en est-il des modèles les plus puissants ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83371,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8157",
+       "businessId": 20268157,
+       "title": {
+        "de": "Fragestunde. Frage Egger Mike. Chaos im Bundesasylzentrum Altstätten. Lässt der Bundesrat das St. Galler Rheintal im Stich?",
+        "fr": "Heure des questions. Question Egger Mike. Chaos au centre fédéral pour requérants d'asile d'Altstätten. Le Conseil fédéral abandonne-t-il la vallée saint-galloise du Rhin ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83374,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8165",
+       "businessId": 20268165,
+       "title": {
+        "de": "Fragestunde. Frage Strupler Manuel. Razzia in Schaffhauser Moschee. Wurde die Moschee und ihre Aktivitäten mit öffentlichen Geldern unterstützt?",
+        "fr": "Heure des questions. Question Strupler Manuel. Descente de police dans une mosquée à Schaffhouse. La mosquée et ses activités sont-elles financées par le contribuable ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83373,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8167",
+       "businessId": 20268167,
+       "title": {
+        "de": "Fragestunde. Frage Schmid Pascal. Hat der Bundesrat zwei Jahre nach dem Sturz des Assad-Regimes endlich eine neue Syrien-Asylpraxis etabliert?",
+        "fr": "Heure des questions. Question Schmid Pascal. Deux ans après la chute du régime d'Assad, le Conseil fédéral a-t-il enfin mis en place une nouvelle pratique en matière d'asile pour les ressortissants syriens ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83377,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8171",
+       "businessId": 20268171,
+       "title": {
+        "de": "Fragestunde. Frage Schmid Pascal. Razzia in Schaffhauser Moschee. Wieso laufen gefährliche und mehrfach vorbestrafte Dschihad-Terroristen frei herum?",
+        "fr": "Heure des questions. Question Schmid Pascal. Descente de police dans une mosquée à Schaffhouse. Pourquoi des terroristes djihadistes dangereux et récidivistes sont-ils toujours en liberté ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83375,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8174",
+       "businessId": 20268174,
+       "title": {
+        "de": "Fragestunde. Frage Knutti Thomas. 773 Dublin-Fälle endlich nach Italien zurückführen!",
+        "fr": "Heure des questions. Question Knutti Thomas. Renvoyer enfin les 773 cas Dublin vers l'Italie"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83378,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8070",
+       "businessId": 20268070,
+       "title": {
+        "de": "Fragestunde. Frage Andrey Gerhard. Kommerzielle Bedingungen der Rüstungsbeschaffungen im Nachtrag II 2026",
+        "fr": "Heure des questions. Question Andrey Gerhard. Conditions commerciales des achats d'armement dans le supplément II au budget 2026"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83380,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8074",
+       "businessId": 20268074,
+       "title": {
+        "de": "Fragestunde. Frage Brenzikofer Florence. Bundesrecht über Risikoaktivitäten vs. kantonale Vollzugspraxis",
+        "fr": "Heure des questions. Question Brenzikofer Florence. Exécution par les cantons du droit fédéral sur les activités à risque"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83381,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8089",
+       "businessId": 20268089,
+       "title": {
+        "de": "Fragestunde. Frage Molina Fabian. Freihändige Beschaffung von Analysesystemen durch den Nachrichtendienst des Bundes (NDB)",
+        "fr": "Heure des questions. Question Molina Fabian. Acquisition de gré à gré de systèmes d'analyse par le SRC"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83383,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8094",
+       "businessId": 20268094,
+       "title": {
+        "de": "Fragestunde. Frage Schmaltz Anna-Béatrice. Freihändige Beschaffung von Analysesystemen durch den NDB",
+        "fr": "Heure des questions. Question Schmaltz Anna-Béatrice. Acquisition de gré à gré de systèmes d'analyse par le SRC"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83385,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8097",
+       "businessId": 20268097,
+       "title": {
+        "de": "Fragestunde. Frage Schmaltz Anna-Béatrice. Freihändige Beschaffung von Analysesystemen durch den NDB",
+        "fr": "Heure des questions. Question Schmaltz Anna-Béatrice. Acquisition de gré à gré de systèmes d'analyse par le SRC"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83392,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8098",
+       "businessId": 20268098,
+       "title": {
+        "de": "Fragestunde. Frage Schmaltz Anna-Béatrice. Freihändige Beschaffung von Analysesystemen durch den NDB",
+        "fr": "Heure des questions. Question Schmaltz Anna-Béatrice. Acquisition de gré à gré de systèmes d'analyse par le SRC"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83386,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8102",
+       "businessId": 20268102,
+       "title": {
+        "de": "Fragestunde. Frage De Ventura Linda. Wann hat die Ruag das VBS über die Lösegeldzahlung informiert?",
+        "fr": "Heure des questions. Question De Ventura Linda. Quand Ruag a-t-elle informé le DDPS du versement de la rançon ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83379,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8117",
+       "businessId": 20268117,
+       "title": {
+        "de": "Fragestunde. Frage Roduit Benjamin. Anerkannte Bergführerinnen und Bergführer. Problematische kantonale Bewilligung im Sinne der Bundesgesetzgebung",
+        "fr": "Heure des questions. Question Roduit Benjamin. Guides de montagne assermentés. Une reconnaissance cantonale problématique au sens de la législation fédérale"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83390,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8137",
+       "businessId": 20268137,
+       "title": {
+        "de": "Fragestunde. Frage Molina Fabian. Fifa-Gelder als Machtinstrument. Was tut der Bundesrat gegen Korruption?",
+        "fr": "Heure des questions. Question Molina Fabian. Versements de la Fifa comme instrument de pouvoir. Que fait le Conseil fédéral pour empêcher la corruption ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83382,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8149",
+       "businessId": 20268149,
+       "title": {
+        "de": "Fragestunde. Frage Chollet Clarence. CO2-Emissionen des VBS und insbesondere der Armee",
+        "fr": "Heure des questions. Question Chollet Clarence. Emissions de CO2 du DDPS et plus particulièrement de l'armée"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83384,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8162",
+       "businessId": 20268162,
+       "title": {
+        "de": "Fragestunde. Frage Chollet Clarence. Rechtsextreme Gewalt nimmt zu. Wann erscheint der Bericht zur Bekämpfung von gewalttätigem Extremismus?",
+        "fr": "Heure des questions. Question Chollet Clarence. Les violences d'extrême droite se multiplient, quand sortira le rapport contre l'extrémisme violent ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83389,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8164",
+       "businessId": 20268164,
+       "title": {
+        "de": "Fragestunde. Frage Hurter Thomas. Wo stehen die Planungen des Bundesrats bezüglich Kampfjets der sechsten Generation?",
+        "fr": "Heure des questions. Question Hurter Thomas. Où en est la planification relative aux avions de combat de sixième génération ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83387,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8169",
+       "businessId": 20268169,
+       "title": {
+        "de": "Fragestunde. Frage Zryd Andrea. Hält der Bundesrat an seiner Vorlage für ein neues Bundesgesetz über die Rüstungsunternehmen des Bundes fest?",
+        "fr": "Heure des questions. Question Zryd Andrea. Le Conseil fédéral maintient-il son projet de révision totale de la loi fédérale sur les entreprises d'armement de la Confédération ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83393,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8170",
+       "businessId": 20268170,
+       "title": {
+        "de": "Fragestunde. Frage Hurter Thomas. Bringen Beteiligungen an internationalen Rüstungsprogrammen einen Mehrwert für die Schweizer Industrie und Armee?",
+        "fr": "Heure des questions. Question Hurter Thomas. La participation à des programmes d'armement internationaux apporte-t-elle une plus-value à l'industrie et à l'armée suisses ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83388,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8043",
+       "businessId": 20268043,
+       "title": {
+        "de": "Fragestunde. Frage Sormanni Daniel. Transitplätze. Welche Kosten entstehen für die Steuerzahlenden?",
+        "fr": "Heure des questions. Question Sormanni Daniel. Aires de transit. Quels coûts pour les contribuables ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83391,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8080",
+       "businessId": 20268080,
+       "title": {
+        "de": "Fragestunde. Frage Sormanni Daniel. Innovatives Schweizer Arzneimittel. Verzögerte Markteinführung in der Schweiz",
+        "fr": "Heure des questions. Question Sormanni Daniel. Médicament innovant Suisse. Retard de mise sur le marché en Suisse"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83395,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8087",
+       "businessId": 20268087,
+       "title": {
+        "de": "Fragestunde. Frage Bläsi Thomas. Investitionen der Krankenversicherer in die Digitalisierung. Welcher Anteil wird durch die Grundversicherung finanziert?",
+        "fr": "Heure des questions. Question Bläsi Thomas. Investissements numériques des assureurs maladie. Quelle part est financée par l'assurance de base ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83394,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8091",
+       "businessId": 20268091,
+       "title": {
+        "de": "Fragestunde. Frage Bally Maya. Neuer Physiotarif. Fehlanreize und Versorgungssicherheit",
+        "fr": "Heure des questions. Question Bally Maya. Nouveaux tarifs de physiothérapie. Incitations inopportunes et sécurité des soins"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83397,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8065",
+       "businessId": 20268065,
+       "title": {
+        "de": "Fragestunde. Frage Roth David. Wie kann das SECO seiner Oberaufsicht zum Vollzug des Arbeitsgesetz besser nachkommen?",
+        "fr": "Heure des questions. Question Roth David. Exécution de la loi sur le travail. Comment le SECO peut-il améliorer sa haute surveillance ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83398,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8069",
+       "businessId": 20268069,
+       "title": {
+        "de": "Fragestunde. Frage Wandfluh Ernst. In BLN-Gebieten sind die Schutzziele eng mit der standortangepassten landwirtschaftlichen Nutzung verknüpft",
+        "fr": "Heure des questions. Question Wandfluh Ernst. Sites inscrits à l'IFP. Lien étroit entre les objectifs de protection et une exploitation agricole adaptée aux conditions locales"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83399,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8088",
+       "businessId": 20268088,
+       "title": {
+        "de": "Fragestunde. Frage Schlatter Marionna. Kosten Versuchsstandort Forschung gentechnisch veränderte Pflanzen bei Agroscope",
+        "fr": "Heure des questions. Question Schlatter Marionna. Agroscope. Coût du site de recherche sur les plantes génétiquement modifiées"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83400,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8099",
+       "businessId": 20268099,
+       "title": {
+        "de": "Fragestunde. Frage Masshardt Nadine. Nichtweiterzug des Bundesverwaltungsgerichtsurteils betreffend des Glasfaserausbaus der Swisscom",
+        "fr": "Heure des questions. Question Masshardt Nadine. Non-renvoi de l'arrêt du Tribunal administratif fédéral concernant le déploiement de la fibre optique par Swisscom"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83401,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8100",
+       "businessId": 20268100,
+       "title": {
+        "de": "Fragestunde. Frage Baumann Kilian. Wieso erfüllt der Bund seine Aufsichtsfunktion zur Vermeidung von überhöhten Pachtzinsen nicht?",
+        "fr": "Heure des questions. Question Baumann Kilian. Pourquoi la Confédération ne remplit-elle pas sa fonction de surveillance en ce qui concerne les fermages trop élevés ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83402,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8101",
+       "businessId": 20268101,
+       "title": {
+        "de": "Fragestunde. Frage Baumann Kilian. Was tut der Bundesrat, um den Generationenwechsel in der Landwirtschaft zu erleichtern?",
+        "fr": "Heure des questions. Question Baumann Kilian. Que fait le Conseil fédéral pour faciliter le renouvellement des générations dans l'agriculture ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83403,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8103",
+       "businessId": 20268103,
+       "title": {
+        "de": "Fragestunde. Frage Hübscher Martin. Erweiterung Nachfolgelösung Schoggigesetz",
+        "fr": "Heure des questions. Question Hübscher Martin. Extension de la solution de remplacement de la \"loi chocolatière\""
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83404,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8105",
+       "businessId": 20268105,
+       "title": {
+        "de": "Fragestunde. Frage Gysi Barbara. ALV-Bezug nach IV-Eingliederungsmassnahmen",
+        "fr": "Heure des questions. Question Gysi Barbara. Perception de prestations de l'AC après des mesures de réadaptation de l'AI"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83405,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8107",
+       "businessId": 20268107,
+       "title": {
+        "de": "Fragestunde. Frage Porchet Léonore. Jugendarbeitslosigkeit. Ein historischer Rekord, wie weiter?",
+        "fr": "Heure des questions. Question Porchet Léonore. Chômage des jeunes. Un record historique à affronter ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83406,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8110",
+       "businessId": 20268110,
+       "title": {
+        "de": "Fragestunde. Frage Fonio Giorgio. Jugendarbeitslosigkeit. Mit welchen Massnahmen kann sie bewältigt werden?",
+        "fr": "Heure des questions. Question Fonio Giorgio. Chômage des jeunes. Quelles mesures pour lutter contre ?",
+        "it": "Ora delle domande. Domanda Fonio Giorgio. Disoccupazione giovanile. Quali misure per constrastarla?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83407,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8115",
+       "businessId": 20268115,
+       "title": {
+        "de": "Fragestunde. Frage Wyssmann Rémy. Doppelbestrafung im Entsendegesetz (EntsG, SR 823.20)",
+        "fr": "Heure des questions. Question Wyssmann Rémy. Loi sur les travailleurs détachés. Double peine"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83408,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8123",
+       "businessId": 20268123,
+       "title": {
+        "de": "Fragestunde. Frage Berli Rudi. Wird die Verkäsungszulage bei fehlender Mengensteuerung als Regulationsinstrument missbraucht ?",
+        "fr": "Heure des questions. Question Berli Rudi. Le supplément versé pour le lait transformé en fromage est-il dévoyé comme instrument de régulation, faute de gestion des quantités ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83409,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8127",
+       "businessId": 20268127,
+       "title": {
+        "de": "Fragestunde. Frage Molina Fabian. Kriegsmaterialexporte. Hält der Bundesrat seine Zusagen aus dem Abstimmungskampf ein?",
+        "fr": "Heure des questions. Question Molina Fabian. Exportations de matériel de guerre. Le Conseil fédéral tiendra-t-il ses promesses de campagne ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83410,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8130",
+       "businessId": 20268130,
+       "title": {
+        "de": "Fragestunde. Frage Molina Fabian. Freihandelsabkommen mit Malaysia. Kann der Bundesrat die Palmölkontingente eigenständig erhöhen?",
+        "fr": "Heure des questions. Question Molina Fabian. Accord avec la Malaisie. Le Conseil fédéral peut-il augmenter de son propre chef les contingents d'huile de palme ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83411,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8133",
+       "businessId": 20268133,
+       "title": {
+        "de": "Fragestunde. Frage Sollberger Sandra. EU-Verträge. Weniger Geld für Berufsbildung",
+        "fr": "Heure des questions. Question Sollberger Sandra. Accords avec l'UE. Moins d'argent pour la formation professionnelle"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83412,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8134",
+       "businessId": 20268134,
+       "title": {
+        "de": "Fragestunde. Frage Sollberger Sandra. Erasmus frisst die Berufsbildung. EU-Verträge binden uns",
+        "fr": "Heure des questions. Question Sollberger Sandra. Erasmus phagocyte la formation professionnelle. La Suisse liée par les accords avec l'UE"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83413,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8136",
+       "businessId": 20268136,
+       "title": {
+        "de": "Fragestunde. Frage Sollberger Sandra. Erasmus statt Swiss Skills. Gerät unsere Berufsbildung unter die Räder",
+        "fr": "Heure des questions. Question Sollberger Sandra. Erasmus ou Swiss Skills. Quel avenir pour notre formation professionnelle ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83414,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8139",
+       "businessId": 20268139,
+       "title": {
+        "de": "Fragestunde. Frage Schmezer Ueli. Lieferplattformen. Wie will der Bundesrat für fairen Wettbewerb sorgen?",
+        "fr": "Heure des questions. Question Schmezer Ueli. Plateformes de livraison. Que fait le Conseil fédéral pour assurer une concurrence équitable ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83415,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8140",
+       "businessId": 20268140,
+       "title": {
+        "de": "Fragestunde. Frage Schmezer Ueli. Lieferplattformen. Wie lange schaut der Bund noch zu?",
+        "fr": "Heure des questions. Question Schmezer Ueli. Plateformes de livraison. Quand la Confédération se décidera-t-elle à intervenir ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83416,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8141",
+       "businessId": 20268141,
+       "title": {
+        "de": "Fragestunde. Frage Schmezer Ueli. Lieferplattformen. Wie will der Bundesrat sicherstellen, dass fehlbare Unternehmen wirklich sanktioniert werden?",
+        "fr": "Heure des questions. Question Schmezer Ueli. Plateformes de livraison. Comment le Conseil fédéral entend-il garantir que les entreprises fautives soient vraiment sanctionnées ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83417,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8142",
+       "businessId": 20268142,
+       "title": {
+        "de": "Fragestunde. Frage Götte Michael. Finanzierungsbotschaft für Horizon und Erasmus plus ab 2028",
+        "fr": "Heure des questions. Question Götte Michael. Message sur le financement d'Horizon et d'Erasmus plus à partir de 2028"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83418,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8144",
+       "businessId": 20268144,
+       "title": {
+        "de": "Fragestunde. Frage Kaufmann Pius. CH-Stempelung von Schweizer Eiern",
+        "fr": "Heure des questions. Question Kaufmann Pius. Estampillage des oeufs suisses"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83419,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8147",
+       "businessId": 20268147,
+       "title": {
+        "de": "Fragestunde. Frage Zryd Andrea. Umsetzung KMG",
+        "fr": "Heure des questions. Question Zryd Andrea. Mise en oeuvre de la loi fédérale sur le matériel de guerre"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83420,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8151",
+       "businessId": 20268151,
+       "title": {
+        "de": "Fragestunde. Frage Seiler Graf Priska. Ausfuhren von Kriegsmaterial in die USA",
+        "fr": "Heure des questions. Question Seiler Graf Priska. Exportations de matériel de guerre vers les Etats-Unis"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83421,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8154",
+       "businessId": 20268154,
+       "title": {
+        "de": "Fragestunde. Frage Chappuis Isabelle. CADA. Werden Schweizer Cloud- und KI-Anbieter von öffentlichen Ausschreibungen in der EU ausgeschlossen?",
+        "fr": "Heure des questions. Question Chappuis Isabelle. CADA. Les fournisseurs cloud et IA suisses exclus des marchés publics de l'UE ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83422,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8163",
+       "businessId": 20268163,
+       "title": {
+        "de": "Fragestunde. Frage De Ventura Linda. Umsetzung KMG",
+        "fr": "Heure des questions. Question De Ventura Linda. Mise en oeuvre de la loi fédérale sur le matériel de guerre"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83423,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8176",
+       "businessId": 20268176,
+       "title": {
+        "de": "Fragestunde. Frage Fonio Giorgio. Sanktionen gegen die gewalttätigen israelischen Siedlerinnen und Siedler sind wichtig für die Glaubwürdigkeit der Schweiz",
+        "fr": "Heure des questions. Question Fonio Giorgio. Reprise des sanctions contre les colons israéliens violents. Nécessité pour la crédibilité de la Suisse",
+        "it": "Ora delle domande. Domanda Fonio Giorgio. Sanzionare i coloni israeliani violenti è necessario per la credibilità della Svizzera"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83424,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8178",
+       "businessId": 20268178,
+       "title": {
+        "de": "Fragestunde. Frage Gianini Simone. Tempolimit von 80 km/h auf Autobahnen. Korrekte und angemessene Kommunikation?",
+        "fr": "Heure des questions. Question Gianini Simone. Autoroutes limitées à 80 km/h. Communication justifiée et appropriée ?",
+        "it": "Ora delle domande. Domanda Gianini Simone. Limitazione a 80 km/h sulle autostrade. Comunicazione corretta e opportuna?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83425,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8180",
+       "businessId": 20268180,
+       "title": {
+        "de": "Fragestunde. Frage Gianini Simone. Tempolimit von 80 km/h auf Autobahnen. Wie stark sinkt der Diesel- und Benzinverbrauch? Und was ist mit den Elektrofahrzeugen?",
+        "fr": "Heure des questions. Question Gianini Simone. Autoroutes limitées à 80 km/h. Quelles économies de carburant pour les véhicules à essence et diesel ? Et qu'en est-il des véhicules électriques ?",
+        "it": "Ora delle domande. Domanda Gianini Simone. Limitazione a 80 km/h sulle autostrade. Quale minor consumo di diesel e benzina? E i veicoli elettrici?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83426,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8044",
+       "businessId": 20268044,
+       "title": {
+        "de": "Fragestunde. Frage Sormanni Daniel. EU-Sanktionen gegen Jacques Baud. Welchen Schutz erhält ein Schweizer Bürger?",
+        "fr": "Heure des questions. Question Sormanni Daniel. Sanctions de l'UE contre Jacques Baud. Quelle protection pour un citoyen suisse ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83427,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8068",
+       "businessId": 20268068,
+       "title": {
+        "de": "Fragestunde. Frage Fehlmann Rielle Laurence. Katar: Wahrung der Menschenrechte, insbesondere im Fall der Bahá'í. Wie steht es um die Religionsfreiheit dieser Gemeinschaft?",
+        "fr": "Heure des questions. Question Fehlmann Rielle Laurence. Qatar : respect des droits de l'homme, notamment concernant les bahaïs. Quelle liberté de religion pour cette communauté ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83428,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8071",
+       "businessId": 20268071,
+       "title": {
+        "de": "Fragestunde. Frage Wyssmann Rémy. Bis 2040 45 Milliarden mehr Steuern bezahlen?",
+        "fr": "Heure des questions. Question Wyssmann Rémy. Quarante-cinq milliards d'impôts en plus d'ici à 2040 ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83429,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8072",
+       "businessId": 20268072,
+       "title": {
+        "de": "Fragestunde. Frage Schneider-Schneiter Elisabeth. Warum hat die Schweiz die Dubliner Erklärung nicht unterzeichnet?",
+        "fr": "Heure des questions. Question Schneider-Schneiter Elisabeth. Pourquoi la Suisse n'a-t-elle pas signé la déclaration de Dublin ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83430,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8082",
+       "businessId": 20268082,
+       "title": {
+        "de": "Fragestunde. Frage Vontobel Erich. Armenien. Menschenrechte und Rechtsstaatlichkeit",
+        "fr": "Heure des questions. Question Vontobel Erich. Arménie. Droits de l'homme et état de droit"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83431,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8083",
+       "businessId": 20268083,
+       "title": {
+        "de": "Fragestunde. Frage Vontobel Erich. Armenien. Gespräche von Bundesrat Cassis",
+        "fr": "Heure des questions. Question Vontobel Erich. Entretiens du conseiller fédéral Ignazio Cassis en Arménie"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83432,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8084",
+       "businessId": 20268084,
+       "title": {
+        "de": "Fragestunde. Frage Vontobel Erich. Armenien. EU-Strategie und Schweizer Aussenpolitik",
+        "fr": "Heure des questions. Question Vontobel Erich. Arménie. Stratégie de l'UE et politique extérieure de la Suisse"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83433,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8085",
+       "businessId": 20268085,
+       "title": {
+        "de": "Fragestunde. Frage Vontobel Erich. Armenien. Geopolitische Eskalationsgefahr",
+        "fr": "Heure des questions. Question Vontobel Erich. Arménie. Risque d'escalade géopolitique"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83434,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8093",
+       "businessId": 20268093,
+       "title": {
+        "de": "Fragestunde. Frage Prelicz-Huber Katharina. Bund setzt auf Starlink",
+        "fr": "Heure des questions. Question Prelicz-Huber Katharina. La Confédération mise sur Starlink"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83435,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8116",
+       "businessId": 20268116,
+       "title": {
+        "de": "Fragestunde. Frage Candinas Martin. OSZE-Vorsitz 2027. Wie wird die Handlungsfähigkeit sichergestellt?",
+        "fr": "Heure des questions. Question Candinas Martin. Présidence de l'OSCE en 2027. Comment garantir la capacité d'action ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83436,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8119",
+       "businessId": 20268119,
+       "title": {
+        "de": "Fragestunde. Frage Roduit Benjamin. Neuausrichtung der internationalen Zusammenarbeit: Auswirkungen auf das SECO und die Abteilung Frieden und Menschenrechte (AFM)",
+        "fr": "Heure des questions. Question Roduit Benjamin. Conséquences des orientations en matière de coopération internationale sur le SECO et la division Paix et droits de l'homme (DPDH)"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83437,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8125",
+       "businessId": 20268125,
+       "title": {
+        "de": "Fragestunde. Frage Molina Fabian. Autonome Waffen. Wie setzt sich der Bundesrat für verbindliche Regeln ein?",
+        "fr": "Heure des questions. Question Molina Fabian. Armes autonomes. Que fait le Conseil fédéral pour promouvoir l'adoption de règles contraignantes ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83438,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8138",
+       "businessId": 20268138,
+       "title": {
+        "de": "Fragestunde. Frage Schläpfer Therese. Unterstützung der UNO Resolution zur Stärkung der Islamischen Zusammenarbeit",
+        "fr": "Heure des questions. Question Schläpfer Therese. Adoption de la résolution de l'ONU visant à renforcer la coopération islamique"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83439,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8158",
+       "businessId": 20268158,
+       "title": {
+        "de": "Fragestunde. Frage Fehlmann Rielle Laurence. Gaza. Zugang zur humanitären Hilfe der Schweiz?",
+        "fr": "Heure des questions. Question Fehlmann Rielle Laurence. Gaza. Accès à l'aide humanitaire de la Suisse ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83440,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8160",
+       "businessId": 20268160,
+       "title": {
+        "de": "Fragestunde. Frage Fehlmann Rielle Laurence. Gaza. Übt die Schweiz Druck auf Israel aus, damit der Staat den Zugang humanitärer Hilfe ermöglicht?",
+        "fr": "Heure des questions. Question Fehlmann Rielle Laurence. Gaza. La Suisse fait-elle pression sur Israël pour l'accès à l'aide humanitaire ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83441,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8173",
+       "businessId": 20268173,
+       "title": {
+        "de": "Fragestunde. Frage Badertscher Christine. Menschenrechtsverletzungen im Iran",
+        "fr": "Heure des questions. Question Badertscher Christine. Violations des droits de l'homme en Iran"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83442,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8179",
+       "businessId": 20268179,
+       "title": {
+        "de": "Fragestunde. Frage Bullakaj Arbër. Nordkorea. Kosten und bleibender Nutzen",
+        "fr": "Heure des questions. Question Bullakaj Arbër. Voyage en Corée du Nord. Coûts et utilité"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83443,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8045",
+       "businessId": 20268045,
+       "title": {
+        "de": "Fragestunde. Frage Schmezer Ueli. Medienkrise. Was sagt der Bundesrat zum noch nie dagewesenen nationalen Protest?",
+        "fr": "Heure des questions. Question Schmezer Ueli. Crise des médias. Quelle est la position du Conseil fédéral face à une mobilisation nationale sans précédent ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83444,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8046",
+       "businessId": 20268046,
+       "title": {
+        "de": "Fragestunde. Frage Schmezer Ueli. Medienkrise. Welche Massnahmen ergreift der Bundesrat von unabhängigem Journalismus und einer angemessenen Medienvielfalt?",
+        "fr": "Heure des questions. Question Schmezer Ueli. Crise des médias. Quelles mesures le Conseil fédéral prend-il pour garantir un journalisme indépendant et une diversité médiatique adéquate ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83445,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8047",
+       "businessId": 20268047,
+       "title": {
+        "de": "Fragestunde. Frage Schmezer Ueli. Medienkrise und nationaler Protest. Hat der Bundesrat den Ernst der Lage erfasst?",
+        "fr": "Heure des questions. Question Schmezer Ueli. Crise des médias et mobilisation nationale. Le Conseil fédéral sous-estime-t-il la situation ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83446,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8048",
+       "businessId": 20268048,
+       "title": {
+        "de": "Fragestunde. Frage Schmezer Ueli. Warnstreiks bei privaten Medienhäusern. Was sagt der Bundesrat zur Arbeitssituation der Journalisten und der Journalistinnen in privaten Verlagen?",
+        "fr": "Heure des questions. Question Schmezer Ueli. Grèves d'avertissement dans la presse privée. Quelle est la position du Conseil fédéral quant à la situation professionnelle des journalistes concernés ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83447,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8049",
+       "businessId": 20268049,
+       "title": {
+        "de": "Fragestunde. Frage Schmezer Ueli. Medienkrise und Desinformation. Was gedenkt der Bundesrat zur Sicherung der faktenbasierten Meinungsbildung bezüglich unabhängigem und kritischem Journalismus zu unternehmen?",
+        "fr": "Heure des questions. Question Schmezer Ueli. Crise des médias et désinformation. Comment le Conseil fédéral compte-t-il garantir, grâce à un journalisme indépendant et critique, une formation de l'opinion fondée sur des faits avérés ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83448,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8050",
+       "businessId": 20268050,
+       "title": {
+        "de": "Fragestunde. Frage Schmezer Ueli. Medienkrise und Private. Journalismus herunterfahren und gleichzeitig Millionendividenden ausschütten?",
+        "fr": "Heure des questions. Question Schmezer Ueli. Crise des médias et secteur privé. Réduire les activités journalistiques tout en versant des dividendes qui se comptent en millions ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83449,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8051",
+       "businessId": 20268051,
+       "title": {
+        "de": "Fragestunde. Frage Schmezer Ueli. Medienkrise und private Medien. Millionengewinne mit Inseraten und massive Kürzungen beim Journalismus",
+        "fr": "Heure des questions. Question Schmezer Ueli. Crise des médias et secteur privé. Enormes bénéfices grâce à la publicité, mais coupes radicales dans les rédactions"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83450,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8052",
+       "businessId": 20268052,
+       "title": {
+        "de": "Fragestunde. Frage Schmezer Ueli. Medienkrise: Bedroht ist ein ganzer Arbeitsmarkt. Was unternimmt der Bundesrat?",
+        "fr": "Heure des questions. Question Schmezer Ueli. Crise des médias. Alors que tout un segment du marché du travail est menacé, que fait le Conseil fédéral ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83451,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8053",
+       "businessId": 20268053,
+       "title": {
+        "de": "Fragestunde. Frage Schmezer Ueli. Medienkrise und Jugendliche. Warum will der Bundesrat die SRG online beschränken?",
+        "fr": "Heure des questions. Question Schmezer Ueli. La crise des médias et les jeunes. Pourquoi le Conseil fédéral veut-il brider l'offre en ligne de la SSR ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83452,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8054",
+       "businessId": 20268054,
+       "title": {
+        "de": "Fragestunde. Frage Schmezer Ueli. Medienkrise und SRG online. Warum will der Bundesrat die SRG dermassen einschränken und damit schwächen?",
+        "fr": "Heure des questions. Question Schmezer Ueli. Crise des médias et offre numérique de la SSR. Pourquoi le Conseil fédéral entend-il brider et affaiblir à ce point la SSR ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83453,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8055",
+       "businessId": 20268055,
+       "title": {
+        "de": "Fragestunde. Frage Schmezer Ueli. Mitten in der Medienkrise ausgerechnet die SRG massiv schwächen?",
+        "fr": "Heure des questions. Question Schmezer Ueli. Pourquoi affaiblir gravement la SSR en pleine crise des médias ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83454,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8056",
+       "businessId": 20268056,
+       "title": {
+        "de": "Fragestunde. Frage Schmezer Ueli. Medienkrise. Überdenkt der Bundesrat die Senkung der Serafe-Gebühr, um weiteren Substanzverlust und Schaden zu verhindern?",
+        "fr": "Heure des questions. Question Schmezer Ueli. Crise des médias. Le Conseil fédéral envisage-t-il de revenir sur la baisse de la redevance Serafe afin de ne pas aggraver l'érosion du service public audiovisuel et de limiter les dégâts ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83455,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8057",
+       "businessId": 20268057,
+       "title": {
+        "de": "Fragestunde. Frage Schmezer Ueli. Die Senkung der Serafe-Gebühr löst einen Teufelskreis aus. Wie will der BR diesen durchbrechen?",
+        "fr": "Heure des questions. Question Schmezer Ueli. La baisse de la redevance Serafe amorce une spirale dangereuse. Comment le Conseil fédéral entend-il l'enrayer ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83456,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8058",
+       "businessId": 20268058,
+       "title": {
+        "de": "Fragestunde. Frage Schmezer Ueli. Senkung Serafe-Gebühr. Wie lange will der Bundesrat dem Substanzverlust zuschauen, bevor er handelt?",
+        "fr": "Heure des questions. Question Schmezer Ueli. Baisse de la redevance Serafe. Le Conseil fédéral restera-t-il encore longtemps les bras croisés face à l'érosion du service public audiovisuel ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83457,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8059",
+       "businessId": 20268059,
+       "title": {
+        "de": "Fragestunde. Frage Schmezer Ueli. Kürzungen bei Swissinfo. Warum umgeht der Bundesrat den Willen des Parlaments?",
+        "fr": "Heure des questions. Question Schmezer Ueli. Baisse des subventions accordées à Swissinfo. Pourquoi le Conseil fédéral passe-t-il outre la volonté du Parlement ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83458,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8060",
+       "businessId": 20268060,
+       "title": {
+        "de": "Fragestunde. Frage Schmezer Ueli. Kürzungen bei Swissinfo. Hält der Bundesrat diese Umgehung des parlamentarischen Prozesses für demokratisch?",
+        "fr": "Heure des questions. Question Schmezer Ueli. Baisse des subventions accordées à Swissinfo. Le Conseil fédéral estime-t-il que ce contournement du processus parlementaire est démocratique ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83459,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8061",
+       "businessId": 20268061,
+       "title": {
+        "de": "Fragestunde. Frage Schmezer Ueli. Kürzungen bei Swissinfo. Wie kommt es, dass SRG und Bundesrat im Gleichschritt reduzieren?",
+        "fr": "Heure des questions. Question Schmezer Ueli. Baisse des subventions accordées à Swissinfo. Comment expliquer que la SSR et le Conseil fédéral réduisent simultanément leur contribution ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83460,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8062",
+       "businessId": 20268062,
+       "title": {
+        "de": "Fragestunde. Frage Schmezer Ueli. Kürzungen bei Swissinfo angesichts der geopolitischen Lage. Welches Interesse hat der Bundesrat, dieses Angebot ausgerechnet jetzt massiv zu schwächen?",
+        "fr": "Heure des questions. Question Schmezer Ueli. Baisse des subventions accordées à Swissinfo. Au regard de la situation géopolitique, quel intérêt le Conseil fédéral a-t-il à fragiliser aujourd'hui cette plateforme d'information ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83461,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8063",
+       "businessId": 20268063,
+       "title": {
+        "de": "Fragestunde. Frage Schmezer Ueli. Kürzungen bei Swissinfo. Ehemalige Mitarbeitende sind glaubwürdige Botschafter der Schweiz. Ist sich der Bundesrat dessen bewusst?",
+        "fr": "Heure des questions. Question Schmezer Ueli. Baisse des subventions accordées à Swissinfo. Les anciens collaborateurs de la plateforme sont des ambassadeurs crédibles de la Suisse. Le Conseil fédéral en a-t-il conscience ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83462,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8064",
+       "businessId": 20268064,
+       "title": {
+        "de": "Fragestunde. Frage Schmezer Ueli. Kürzungen bei Swissinfo. Ist der Bundesrat bereit, seinen Entscheid rückgängig zu machen?",
+        "fr": "Heure des questions. Question Schmezer Ueli. Baisse des subventions accordées à Swissinfo. Le Conseil fédéral est-il disposé à revenir sur sa décision ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83463,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8073",
+       "businessId": 20268073,
+       "title": {
+        "de": "Fragestunde. Frage Bürgi Roman. Förderung im Gebäudebereich. Was tun, um die Mitnahmeeffekte zu verringern?",
+        "fr": "Heure des questions. Question Bürgi Roman. Encouragement dans le secteur du bâtiment. Comment réduire les effets d'aubaine ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83464,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8075",
+       "businessId": 20268075,
+       "title": {
+        "de": "Fragestunde. Frage Schlatter Marionna. COP31 - Ausstieg aus fossilen Energien. Und wo ist die Roadmap der Schweiz?",
+        "fr": "Heure des questions. Question Schlatter Marionna. COP31. Quid de la feuille de route de la Suisse pour sortir des énergies fossiles ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83465,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8076",
+       "businessId": 20268076,
+       "title": {
+        "de": "Fragestunde. Frage Imark Christian. Zweithöchster Industriestrompreis Europas!",
+        "fr": "Heure des questions. Question Imark Christian. La Suisse, numéro deux européen du courant industriel le plus cher !"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83466,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8077",
+       "businessId": 20268077,
+       "title": {
+        "de": "Fragestunde. Frage Sormanni Daniel. Klärschlammverbrennungsanlagen der Nähe von Wohngebieten. Wie wird der langfristige Schutz der Gesundheit der Anwohnerinnen und Anwohner, insbesondere der Kinder, gewährleistet?",
+        "fr": "Heure des questions. Question Sormanni Daniel. Incinérateur de boues d'épuration à proximité d'habitations. Quelles garanties pour protéger durablement la santé des riverains, notamment des enfants ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83467,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8078",
+       "businessId": 20268078,
+       "title": {
+        "de": "Fragestunde. Frage Schlatter Marionna. COP31. Bundesrat Rösti auf AKW-Promotour",
+        "fr": "Heure des questions. Question Schlatter Marionna. COP31. Le conseiller fédéral Albert Rösti et la promotion du nucléaire"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83468,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8081",
+       "businessId": 20268081,
+       "title": {
+        "de": "Fragestunde. Frage Imark Christian. Praxiswissen beim Ensi stärken",
+        "fr": "Heure des questions. Question Imark Christian. Renforcer le savoir-faire à l'IFSN"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83469,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8090",
+       "businessId": 20268090,
+       "title": {
+        "de": "Fragestunde. Frage Candan Hasan. COP31 in Antalya, auf welchem Bazar hat die Schweiz ihre Roadmap für den Ausstieg aus den Fossilen gefunden?",
+        "fr": "Heure des questions. Question Candan Hasan. COP31 à Antalya. Où la Suisse est-elle allée pêcher la feuille de route pour l'abandon des énergies fossiles ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83470,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8092",
+       "businessId": 20268092,
+       "title": {
+        "de": "Fragestunde. Frage Candan Hasan. COP31. Fairer Beitrag der Schweiz für die internationale Klimafinanzierung, als reiches und vom Klimawandel besonders betroffenes Land",
+        "fr": "Heure des questions. Question Candan Hasan. COP31 et financement international dans le domaine du climat. Pour une contribution équitable de la Suisse, un pays riche particulièrement touché par le changement climatique"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83471,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8096",
+       "businessId": 20268096,
+       "title": {
+        "de": "Fragestunde. Frage Rüegger Monika. Stromeinsparungen bei Übererfüllung von Zielvereinbarungen anrechnen",
+        "fr": "Heure des questions. Question Rüegger Monika. Prendre en compte les économies d'électricité réalisées lorsque les objectifs convenus sont dépassés"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83472,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8120",
+       "businessId": 20268120,
+       "title": {
+        "de": "Fragestunde. Frage Badertscher Christine. Wie weiter nach der COP31?",
+        "fr": "Heure des questions. Question Badertscher Christine. Quelle suite après la COP31 ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83473,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8121",
+       "businessId": 20268121,
+       "title": {
+        "de": "Fragestunde. Frage Marti Min Li. Warum wird der Wille des Parlaments beim Auslandsmandat nicht respektiert?",
+        "fr": "Heure des questions. Question Marti Min Li. Mandat pour l'étranger. Pourquoi la volonté du Parlement n'est-elle pas respectée ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83474,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8122",
+       "businessId": 20268122,
+       "title": {
+        "de": "Fragestunde. Frage Marti Min Li. Rolle des Staatsvertrags mit TV5 Monde beim Auslandsmandat",
+        "fr": "Heure des questions. Question Marti Min Li. Mandat pour l'étranger. Rôle de l'accord international avec TV5 Monde"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83475,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8126",
+       "businessId": 20268126,
+       "title": {
+        "de": "Fragestunde. Frage Berli Rudi. Wann gibt es endlich klare Statistiken und Transparenz beim Palmölimport?",
+        "fr": "Heure des questions. Question Berli Rudi. A quand des statistiques claires et une transparence sur les importations d'huile de palme ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83476,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8132",
+       "businessId": 20268132,
+       "title": {
+        "de": "Fragestunde. Frage Töngi Michael. Zu Unrecht erhobene Zuschläge im öffentlichen Verkehr",
+        "fr": "Heure des questions. Question Töngi Michael. Suppléments indûment perçus dans les transports publics"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83477,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8148",
+       "businessId": 20268148,
+       "title": {
+        "de": "Fragestunde. Frage Gugger Niklaus-Samuel. Was tut der Bundesrat, um die TFA-Einträge in die Umwelt zu begrenzen?",
+        "fr": "Heure des questions. Question Gugger Niklaus-Samuel. Que fait le Conseil fédéral pour limiter la pollution au TFA ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83478,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8150",
+       "businessId": 20268150,
+       "title": {
+        "de": "Fragestunde. Frage Jauslin Matthias Samuel. Flugplatz Kägiswil. Vorwegnahme gerichtliche Entscheide?",
+        "fr": "Heure des questions. Question Jauslin Matthias Samuel. Aérodrome de Kägiswil. Anticipation des décisions de justice ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83479,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8156",
+       "businessId": 20268156,
+       "title": {
+        "de": "Fragestunde. Frage Brenzikofer Florence. Rechtsmittelbelehrung bei Zuschlägen im öffentlichen Verkehr",
+        "fr": "Heure des questions. Question Brenzikofer Florence. Indication des voies de recours en cas de perception de surtaxe dans les transports publics"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83480,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8159",
+       "businessId": 20268159,
+       "title": {
+        "de": "Fragestunde. Frage Chollet Clarence. Hitzebedingte Verformung der Gleise. Auswirkungen und staatliche Unterstützung",
+        "fr": "Heure des questions. Question Chollet Clarence. Déformation des voies ferrées à cause de la chaleur, implications et soutien de l'Etat"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83481,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8161",
+       "businessId": 20268161,
+       "title": {
+        "de": "Fragestunde. Frage Chollet Clarence. Angemessener Beitrag zur internationalen Klimafinanzierung",
+        "fr": "Heure des questions. Question Chollet Clarence. Contribution équitable de financement international dans le domaine du climat"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83482,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8168",
+       "businessId": 20268168,
+       "title": {
+        "de": "Fragestunde. Frage Schmid Pascal. Schweizer Steuergelder in Millionenhöhe für ein Fahrradparkhaus in Konstanz?",
+        "fr": "Heure des questions. Question Schmid Pascal. Sortir plusieurs millions des poches des contribuables suisses pour un parking à vélos à Constance ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83483,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8177",
+       "businessId": 20268177,
+       "title": {
+        "de": "Fragestunde. Frage Knutti Thomas. Wolfshybriden müssen endlich erfasst werden",
+        "fr": "Heure des questions. Question Knutti Thomas. Recenser enfin les loups hybrides"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83484,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8095",
+       "businessId": 20268095,
+       "title": {
+        "de": "Fragestunde. Frage Mahaim Raphaël. Urteil des Bundesgerichts zu Tefluthrin. Welche Auswirkungen hat es auf das Zulassungsverfahren für Pflanzenschutzmittel?",
+        "fr": "Heure des questions. Question Mahaim Raphaël. Arrêt du Tribunal fédéral sur la téfluthrine. Quelles conséquences pour la procédure d'homologation des produits phytosanitaires ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83485,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8104",
+       "businessId": 20268104,
+       "title": {
+        "de": "Fragestunde. Frage Gysi Barbara. Most-Favored-Nation-Politik. Viel Getöse um nichts?",
+        "fr": "Heure des questions. Question Gysi Barbara. Politique de la nation la plus favorisée. Beaucoup de bruit pour rien ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83486,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8106",
+       "businessId": 20268106,
+       "title": {
+        "de": "Fragestunde. Frage Porchet Léonore. War die Schweiz an der globalen Ministerkonferenz gegen Gewalt an Kindern nicht vertreten?",
+        "fr": "Heure des questions. Question Porchet Léonore. La Suisse absente à la conférence ministérielle mondiale contre les violences faites aux enfants ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83487,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8124",
+       "businessId": 20268124,
+       "title": {
+        "de": "Fragestunde. Frage Schläfli Nina. Krankenkassenwechsel bei Ausständen",
+        "fr": "Heure des questions. Question Schläfli Nina. Changer de caisse-maladie en cas d'arriérés"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83488,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8128",
+       "businessId": 20268128,
+       "title": {
+        "de": "Fragestunde. Frage Lohr Christian. IV-Taggelder und Ergänzungsleistungen im Zusammenspiel",
+        "fr": "Heure des questions. Question Lohr Christian. Indemnités journalières de l'AI et prestations complémentaires"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83489,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8129",
+       "businessId": 20268129,
+       "title": {
+        "de": "Fragestunde. Frage Schläpfer Therese. Nationaler Rat für Armutsfragen",
+        "fr": "Heure des questions. Question Schläpfer Therese. Conseil national pour les questions de pauvreté"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83490,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8145",
+       "businessId": 20268145,
+       "title": {
+        "de": "Fragestunde. Frage Gugger Niklaus-Samuel. Arztneimittelrabatte zuerst an die Prämienzahlenden weitergeben",
+        "fr": "Heure des questions. Question Gugger Niklaus-Samuel. Les rabais sur les médicaments doivent bénéficier d'abord aux payeurs de primes"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83491,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8146",
+       "businessId": 20268146,
+       "title": {
+        "de": "Fragestunde. Frage Gugger Niklaus-Samuel. Wie weiter mit dem Schweizer Behindertenausweis und dessen Harmonisierung auf europäische Ebene?",
+        "fr": "Heure des questions. Question Gugger Niklaus-Samuel. Carte suisse de handicap et harmonisation à l'échelle européenne"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83492,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8152",
+       "businessId": 20268152,
+       "title": {
+        "de": "Fragestunde. Frage Roduit Benjamin. Verpflichtung zur Kostenübernahme für Off-Label-Medikamente gemäss Artikel 71a-71c KVV. Alles um jeden Preis?",
+        "fr": "Heure des questions. Question Roduit Benjamin. Obligation de prise en charge des médicaments off label au titre des articles 71a à 71c OAMal. Tout à n'importe quel prix ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83493,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8153",
+       "businessId": 20268153,
+       "title": {
+        "de": "Fragestunde. Frage Balmer Bettina. Begründung der Kürzung der Leistungsvereinbarung des Zürcher Filmfestivals (ZFF)?",
+        "fr": "Heure des questions. Question Balmer Bettina. Pourquoi la convention de prestations du Festival du film de Zurich a-t-elle été réduite ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83494,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8155",
+       "businessId": 20268155,
+       "title": {
+        "de": "Fragestunde. Frage Müller Leo. Afrikanische Schweinepest (ASP)",
+        "fr": "Heure des questions. Question Müller Leo. Peste porcine africaine"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83495,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8175",
+       "businessId": 20268175,
+       "title": {
+        "de": "Fragestunde. Frage Crottaz Brigitte. Ärztemangel und Niederlassungsbeschränkungen. Eine Klarstellung ist erforderlich",
+        "fr": "Heure des questions. Question Crottaz Brigitte. Pénurie de médecin et limitation d'installation. Une clarification est nécessaire"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83496,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8086",
+       "businessId": 20268086,
+       "title": {
+        "de": "Fragestunde. Frage Blunschy Dominik. Cyberangriff auf den Softwarelieferanten von Publica",
+        "fr": "Heure des questions. Question Blunschy Dominik. Cyberattaque contre le fournisseur de logiciel de Publica"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83497,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8114",
+       "businessId": 20268114,
+       "title": {
+        "de": "Fragestunde. Frage Töngi Michael. Tresore in Schweizer Bergen. Weshalb keine klarere Aufsicht?",
+        "fr": "Heure des questions. Question Töngi Michael. Des coffres-forts dans les montagnes suisses. Pourquoi la surveillance n'est-elle pas plus stricte ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83498,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8131",
+       "businessId": 20268131,
+       "title": {
+        "de": "Fragestunde. Frage Schneeberger Daniela. Kostenexplosion für die Aufsicht ungebundener Versicherungsvermittler",
+        "fr": "Heure des questions. Question Schneeberger Daniela. Explosion des coûts liés à la surveillance des intermédiaires d'assurance non liés"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83499,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8143",
+       "businessId": 20268143,
+       "title": {
+        "de": "Fragestunde. Frage Lohr Christian. Fragwürdige Gebührenerhöhung der Finma",
+        "fr": "Heure des questions. Question Lohr Christian. Curieuse hausse des émoluments de la Finma"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83500,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8135",
+       "businessId": 20268135,
+       "title": {
+        "de": "Fragestunde. Frage Molina Fabian. Grenzwachtkorps. Wie verhindert der Bund, dass gewaltbereite Extremisten an der Waffe ausgebildet werden?",
+        "fr": "Heure des questions. Question Molina Fabian. Corps des gardes-frontière. Comment la Confédération empêche-t-elle que les extrémistes enclins à la violence soient formés au maniement des armes ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83501,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8166",
+       "businessId": 20268166,
+       "title": {
+        "de": "Fragestunde. Frage Hug Roman. Umsetzung Individualbesteuerung",
+        "fr": "Heure des questions. Question Hug Roman. Mise en oeuvre de l'imposition individuelle"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83502,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.8172",
+       "businessId": 20268172,
+       "title": {
+        "de": "Fragestunde. Frage Feller Olivier. Swiss Government Cloud. Kriterien, die Schweizer Unternehmen ausschliessen?",
+        "fr": "Heure des questions. Question Feller Olivier. Swiss Government Cloud. Des critères qui excluent les entreprises suisses ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83396,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.045",
+       "businessId": 20260045,
+       "title": {
+        "de": "Ausländer- und Integrationsgesetz (Förderung der Erwerbstätigkeit von Personen mit vorübergehendem Schutz und Zulassungserleichterung für in der Schweiz ausgebildete Drittstaatsangehörige). Änderung",
+        "fr": "Loi fédérale sur les étrangers et l'intégration (Promotion de l'activité lucrative des personnes bénéficiant d'une protection provisoire et facilitation de l'admission des ressortissants d'Etats tiers formés en Suisse). Modification"
+       },
+       "note": "Differenzen - Divergences"
+      }
+     ]
+    },
+    {
+     "subject": 83503,
+     "meeting": 5307,
+     "items": [
+      {
+       "business": "26.023",
+       "businessId": 20260023,
+       "title": {
+        "de": "Paket \"Stabilisierung und Weiterentwicklung der Beziehungen Schweiz-EU (Bilaterale III)\"",
+        "fr": "Paquet \"Stabilisation et développement des relations Suisse-UE (Bilatérales III)\""
+       },
+       "note": null
+      }
+     ]
+    }
+   ],
+   "meetings": [
+    {
+     "id": 5307,
+     "begin": "14:30"
+    }
+   ],
+   "speeches": [
+    {
+     "subject": 83365,
+     "start": "14:30",
+     "end": "14:30",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83365,
+     "start": "14:30",
+     "end": "14:31",
+     "name": "Roduit Benjamin",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "VS"
+    },
+    {
+     "subject": 83365,
+     "start": "14:31",
+     "end": "14:34",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83367,
+     "start": "14:35",
+     "end": "14:38",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83366,
+     "start": "14:38",
+     "end": "14:39",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83372,
+     "start": "14:39",
+     "end": "14:41",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83368,
+     "start": "14:41",
+     "end": "14:43",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83370,
+     "start": "14:43",
+     "end": "14:44",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83376,
+     "start": "14:45",
+     "end": "14:46",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83369,
+     "start": "14:46",
+     "end": "14:47",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83371,
+     "start": "14:48",
+     "end": "14:49",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83371,
+     "start": "14:49",
+     "end": "14:50",
+     "name": "Egger Mike",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SG"
+    },
+    {
+     "subject": 83371,
+     "start": "14:50",
+     "end": "14:50",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83374,
+     "start": "14:50",
+     "end": "14:53",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83373,
+     "start": "14:53",
+     "end": "14:56",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83373,
+     "start": "14:56",
+     "end": "14:56",
+     "name": "Schmid Pascal",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TG"
+    },
+    {
+     "subject": 83373,
+     "start": "14:56",
+     "end": "14:56",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83377,
+     "start": "14:57",
+     "end": "14:59",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83375,
+     "start": "14:59",
+     "end": "15:00",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83378,
+     "start": "15:00",
+     "end": "15:02",
+     "name": "Pfister Martin",
+     "role": "BR-M",
+     "group": null,
+     "canton": "ZG"
+    },
+    {
+     "subject": 83380,
+     "start": "15:02",
+     "end": "15:04",
+     "name": "Pfister Martin",
+     "role": "BR-M",
+     "group": null,
+     "canton": "ZG"
+    },
+    {
+     "subject": 83380,
+     "start": "15:04",
+     "end": "15:04",
+     "name": "Brenzikofer Florence",
+     "role": "Mit-F",
+     "group": "GPS",
+     "canton": "BL"
+    },
+    {
+     "subject": 83380,
+     "start": "15:04",
+     "end": "15:04",
+     "name": "Pfister Martin",
+     "role": "BR-M",
+     "group": null,
+     "canton": "ZG"
+    },
+    {
+     "subject": 83381,
+     "start": "15:05",
+     "end": "15:06",
+     "name": "Pfister Martin",
+     "role": "BR-M",
+     "group": null,
+     "canton": "ZG"
+    },
+    {
+     "subject": 83383,
+     "start": "15:06",
+     "end": "15:07",
+     "name": "Pfister Martin",
+     "role": "BR-M",
+     "group": null,
+     "canton": "ZG"
+    },
+    {
+     "subject": 83385,
+     "start": "15:07",
+     "end": "15:08",
+     "name": "Pfister Martin",
+     "role": "BR-M",
+     "group": null,
+     "canton": "ZG"
+    },
+    {
+     "subject": 83392,
+     "start": "15:08",
+     "end": "15:09",
+     "name": "Pfister Martin",
+     "role": "BR-M",
+     "group": null,
+     "canton": "ZG"
+    },
+    {
+     "subject": 83386,
+     "start": "15:09",
+     "end": "15:10",
+     "name": "Pfister Martin",
+     "role": "BR-M",
+     "group": null,
+     "canton": "ZG"
+    },
+    {
+     "subject": 83379,
+     "start": "15:10",
+     "end": "15:12",
+     "name": "Pfister Martin",
+     "role": "BR-M",
+     "group": null,
+     "canton": "ZG"
+    },
+    {
+     "subject": 83379,
+     "start": "15:12",
+     "end": "15:13",
+     "name": "Roduit Benjamin",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "VS"
+    },
+    {
+     "subject": 83379,
+     "start": "15:13",
+     "end": "15:13",
+     "name": "Pfister Martin",
+     "role": "BR-M",
+     "group": null,
+     "canton": "ZG"
+    },
+    {
+     "subject": 83390,
+     "start": "15:13",
+     "end": "15:15",
+     "name": "Pfister Martin",
+     "role": "BR-M",
+     "group": null,
+     "canton": "ZG"
+    },
+    {
+     "subject": 83382,
+     "start": "15:15",
+     "end": "15:16",
+     "name": "Pfister Martin",
+     "role": "BR-M",
+     "group": null,
+     "canton": "ZG"
+    },
+    {
+     "subject": 83384,
+     "start": "15:17",
+     "end": "15:17",
+     "name": "Pfister Martin",
+     "role": "BR-M",
+     "group": null,
+     "canton": "ZG"
+    },
+    {
+     "subject": 83389,
+     "start": "15:17",
+     "end": "15:18",
+     "name": "Pfister Martin",
+     "role": "BR-M",
+     "group": null,
+     "canton": "ZG"
+    },
+    {
+     "subject": 83387,
+     "start": "15:19",
+     "end": "15:20",
+     "name": "Pfister Martin",
+     "role": "BR-M",
+     "group": null,
+     "canton": "ZG"
+    },
+    {
+     "subject": 83393,
+     "start": "15:20",
+     "end": "15:21",
+     "name": "Pfister Martin",
+     "role": "BR-M",
+     "group": null,
+     "canton": "ZG"
+    },
+    {
+     "subject": 83388,
+     "start": "15:22",
+     "end": "15:23",
+     "name": "Baume-Schneider Elisabeth",
+     "role": "BR-F",
+     "group": null,
+     "canton": "JU"
+    },
+    {
+     "subject": 83391,
+     "start": "15:23",
+     "end": "15:25",
+     "name": "Baume-Schneider Elisabeth",
+     "role": "BR-F",
+     "group": null,
+     "canton": "JU"
+    },
+    {
+     "subject": 83391,
+     "start": "15:25",
+     "end": "15:25",
+     "name": "Sormanni Daniel",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "GE"
+    },
+    {
+     "subject": 83391,
+     "start": "15:25",
+     "end": "15:26",
+     "name": "Baume-Schneider Elisabeth",
+     "role": "BR-F",
+     "group": null,
+     "canton": "JU"
+    },
+    {
+     "subject": 83395,
+     "start": "15:26",
+     "end": "15:28",
+     "name": "Baume-Schneider Elisabeth",
+     "role": "BR-F",
+     "group": null,
+     "canton": "JU"
+    },
+    {
+     "subject": 83395,
+     "start": "15:28",
+     "end": "15:28",
+     "name": "Bläsi Thomas",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "GE"
+    },
+    {
+     "subject": 83395,
+     "start": "15:28",
+     "end": "15:29",
+     "name": "Baume-Schneider Elisabeth",
+     "role": "BR-F",
+     "group": null,
+     "canton": "JU"
+    },
+    {
+     "subject": 83394,
+     "start": "15:29",
+     "end": "15:30",
+     "name": "Baume-Schneider Elisabeth",
+     "role": "BR-F",
+     "group": null,
+     "canton": "JU"
+    },
+    {
+     "subject": 83394,
+     "start": "15:30",
+     "end": "15:30",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83396,
+     "start": "15:30",
+     "end": "15:32",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83396,
+     "start": "15:32",
+     "end": "15:34",
+     "name": "Tschopp Jean",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "VD"
+    },
+    {
+     "subject": 83396,
+     "start": "15:34",
+     "end": "15:40",
+     "name": "Riner Christoph",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "AG"
+    },
+    {
+     "subject": 83396,
+     "start": "15:40",
+     "end": "15:40",
+     "name": "Knutti Thomas",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83396,
+     "start": "15:40",
+     "end": "15:41",
+     "name": "Riner Christoph",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "AG"
+    },
+    {
+     "subject": 83396,
+     "start": "15:41",
+     "end": "15:46",
+     "name": "Schmid Pascal",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TG"
+    },
+    {
+     "subject": 83396,
+     "start": "15:46",
+     "end": "15:47",
+     "name": "Egger Mike",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SG"
+    },
+    {
+     "subject": 83396,
+     "start": "15:47",
+     "end": "15:48",
+     "name": "Schmid Pascal",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TG"
+    },
+    {
+     "subject": 83396,
+     "start": "15:48",
+     "end": "15:48",
+     "name": "Knutti Thomas",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83396,
+     "start": "15:48",
+     "end": "15:49",
+     "name": "Schmid Pascal",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TG"
+    },
+    {
+     "subject": 83396,
+     "start": "15:49",
+     "end": "15:52",
+     "name": "Wasserfallen Christian",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83396,
+     "start": "15:52",
+     "end": "15:53",
+     "name": "Steinemann Barbara",
+     "role": "Mit-F",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83396,
+     "start": "15:53",
+     "end": "15:53",
+     "name": "Wasserfallen Christian",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83396,
+     "start": "15:53",
+     "end": "15:54",
+     "name": "Schmid Pascal",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TG"
+    },
+    {
+     "subject": 83396,
+     "start": "15:54",
+     "end": "15:54",
+     "name": "Wasserfallen Christian",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83396,
+     "start": "15:54",
+     "end": "15:54",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83396,
+     "start": "15:54",
+     "end": "15:56",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83396,
+     "start": "15:56",
+     "end": "15:59",
+     "name": "Jost Marc",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "BE"
+    },
+    {
+     "subject": 83396,
+     "start": "15:59",
+     "end": "16:02",
+     "name": "Weber Céline",
+     "role": "Mit-F",
+     "group": "GLP",
+     "canton": "VD"
+    },
+    {
+     "subject": 83503,
+     "start": "16:06",
+     "end": "16:11",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83503,
+     "start": "16:11",
+     "end": "16:19",
+     "name": "Molina Fabian",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83503,
+     "start": "16:20",
+     "end": "16:20",
+     "name": "Martullo-Blocher Magdalena",
+     "role": "Mit-F",
+     "group": "SVP",
+     "canton": "GR"
+    },
+    {
+     "subject": 83503,
+     "start": "16:20",
+     "end": "16:21",
+     "name": "Molina Fabian",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83503,
+     "start": "16:21",
+     "end": "16:21",
+     "name": "Matter Thomas",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83503,
+     "start": "16:21",
+     "end": "16:22",
+     "name": "Molina Fabian",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83503,
+     "start": "16:22",
+     "end": "16:22",
+     "name": "Egger Mike",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SG"
+    },
+    {
+     "subject": 83503,
+     "start": "16:22",
+     "end": "16:23",
+     "name": "Molina Fabian",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83503,
+     "start": "16:23",
+     "end": "16:23",
+     "name": "Hess Erich",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83503,
+     "start": "16:23",
+     "end": "16:24",
+     "name": "Molina Fabian",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83503,
+     "start": "16:24",
+     "end": "16:25",
+     "name": "Fischer Benjamin",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83503,
+     "start": "16:25",
+     "end": "16:25",
+     "name": "Molina Fabian",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83503,
+     "start": "16:25",
+     "end": "16:25",
+     "name": "Wyssmann Rémy",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SO"
+    },
+    {
+     "subject": 83503,
+     "start": "16:25",
+     "end": "16:26",
+     "name": "Molina Fabian",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83503,
+     "start": "16:26",
+     "end": "16:26",
+     "name": "Knutti Thomas",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83503,
+     "start": "16:26",
+     "end": "16:27",
+     "name": "Molina Fabian",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83503,
+     "start": "16:27",
+     "end": "16:28",
+     "name": "Steinemann Barbara",
+     "role": "Mit-F",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83503,
+     "start": "16:28",
+     "end": "16:28",
+     "name": "Molina Fabian",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83503,
+     "start": "16:28",
+     "end": "16:29",
+     "name": "Giezendanner Benjamin",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "AG"
+    },
+    {
+     "subject": 83503,
+     "start": "16:29",
+     "end": "16:29",
+     "name": "Molina Fabian",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83503,
+     "start": "16:30",
+     "end": "16:39",
+     "name": "Wehrli Laurent",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "VD"
+    },
+    {
+     "subject": 83503,
+     "start": "16:39",
+     "end": "16:39",
+     "name": "Martullo-Blocher Magdalena",
+     "role": "Mit-F",
+     "group": "SVP",
+     "canton": "GR"
+    },
+    {
+     "subject": 83503,
+     "start": "16:39",
+     "end": "16:40",
+     "name": "Wehrli Laurent",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "VD"
+    },
+    {
+     "subject": 83503,
+     "start": "16:40",
+     "end": "16:40",
+     "name": "Egger Mike",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SG"
+    },
+    {
+     "subject": 83503,
+     "start": "16:40",
+     "end": "16:41",
+     "name": "Wehrli Laurent",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "VD"
+    },
+    {
+     "subject": 83503,
+     "start": "16:41",
+     "end": "16:41",
+     "name": "Hess Erich",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83503,
+     "start": "16:41",
+     "end": "16:42",
+     "name": "Wehrli Laurent",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "VD"
+    },
+    {
+     "subject": 83503,
+     "start": "16:42",
+     "end": "16:42",
+     "name": "Riner Christoph",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "AG"
+    },
+    {
+     "subject": 83503,
+     "start": "16:42",
+     "end": "16:42",
+     "name": "Wehrli Laurent",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "VD"
+    },
+    {
+     "subject": 83503,
+     "start": "16:43",
+     "end": "16:48",
+     "name": "Büchel Roland Rino",
+     "role": "2VP-M",
+     "group": "SVP",
+     "canton": "SG"
+    },
+    {
+     "subject": 83503,
+     "start": "16:48",
+     "end": "16:49",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83503,
+     "start": "16:49",
+     "end": "16:49",
+     "name": "Tuena Mauro",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83503,
+     "start": "16:49",
+     "end": "16:49",
+     "name": "Büchel Roland Rino",
+     "role": "2VP-M",
+     "group": "SVP",
+     "canton": "SG"
+    },
+    {
+     "subject": 83503,
+     "start": "16:49",
+     "end": "16:50",
+     "name": "Heimgartner Stefanie",
+     "role": "Mit-F",
+     "group": "SVP",
+     "canton": "AG"
+    },
+    {
+     "subject": 83503,
+     "start": "16:50",
+     "end": "16:50",
+     "name": "Büchel Roland Rino",
+     "role": "2VP-M",
+     "group": "SVP",
+     "canton": "SG"
+    },
+    {
+     "subject": 83503,
+     "start": "16:50",
+     "end": "16:50",
+     "name": "Martullo-Blocher Magdalena",
+     "role": "Mit-F",
+     "group": "SVP",
+     "canton": "GR"
+    },
+    {
+     "subject": 83503,
+     "start": "16:50",
+     "end": "16:51",
+     "name": "Büchel Roland Rino",
+     "role": "2VP-M",
+     "group": "SVP",
+     "canton": "SG"
+    },
+    {
+     "subject": 83503,
+     "start": "16:51",
+     "end": "16:51",
+     "name": "Matter Thomas",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83503,
+     "start": "16:51",
+     "end": "16:51",
+     "name": "Büchel Roland Rino",
+     "role": "2VP-M",
+     "group": "SVP",
+     "canton": "SG"
+    },
+    {
+     "subject": 83503,
+     "start": "16:51",
+     "end": "16:52",
+     "name": "Egger Mike",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SG"
+    },
+    {
+     "subject": 83503,
+     "start": "16:52",
+     "end": "16:53",
+     "name": "Wyssmann Rémy",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SO"
+    },
+    {
+     "subject": 83503,
+     "start": "16:53",
+     "end": "16:53",
+     "name": "Büchel Roland Rino",
+     "role": "2VP-M",
+     "group": "SVP",
+     "canton": "SG"
+    },
+    {
+     "subject": 83503,
+     "start": "16:53",
+     "end": "16:53",
+     "name": "Berli Rudi",
+     "role": "Mit-M",
+     "group": "GPS",
+     "canton": "GE"
+    },
+    {
+     "subject": 83503,
+     "start": "16:54",
+     "end": "16:54",
+     "name": "Fischer Benjamin",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83503,
+     "start": "16:55",
+     "end": "16:55",
+     "name": "Hess Erich",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83503,
+     "start": "16:56",
+     "end": "16:56",
+     "name": "Bischof Edgar",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "AR"
+    },
+    {
+     "subject": 83503,
+     "start": "16:56",
+     "end": "16:56",
+     "name": "Büchel Roland Rino",
+     "role": "2VP-M",
+     "group": "SVP",
+     "canton": "SG"
+    },
+    {
+     "subject": 83503,
+     "start": "16:57",
+     "end": "16:57",
+     "name": "Büchel Roland Rino",
+     "role": "2VP-M",
+     "group": "SVP",
+     "canton": "SG"
+    },
+    {
+     "subject": 83503,
+     "start": "16:57",
+     "end": "16:57",
+     "name": "Cottier Damien",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "NE"
+    },
+    {
+     "subject": 83503,
+     "start": "16:57",
+     "end": "16:57",
+     "name": "Büchel Roland Rino",
+     "role": "2VP-M",
+     "group": "SVP",
+     "canton": "SG"
+    },
+    {
+     "subject": 83503,
+     "start": "16:57",
+     "end": "16:58",
+     "name": "Addor Jean-Luc",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "VS"
+    },
+    {
+     "subject": 83503,
+     "start": "16:58",
+     "end": "16:58",
+     "name": "Büchel Roland Rino",
+     "role": "2VP-M",
+     "group": "SVP",
+     "canton": "SG"
+    },
+    {
+     "subject": 83503,
+     "start": "17:23",
+     "end": "17:23",
+     "name": "Kolly Nicolas",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "FR"
+    },
+    {
+     "subject": 83503,
+     "start": "17:23",
+     "end": "17:23",
+     "name": "Rutz Gregor",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "ZH"
+    }
+   ],
+   "votes": [
+    {
+     "id": 39175,
+     "time": "16:03",
+     "business": "26.045",
+     "businessId": 20260045,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesgesetz über die Ausländerinnen und Ausländer und über die Integration (Ausländer- und Integrationsgesetz, AIG) (Förderung der Erwerbstätigkeit von Personen mit vorübergehendem Schutz und Zulassungserleichterungen für in der Schweiz ausgebildete Drittstaatsangehörige)",
+      "fr": "Loi fédérale sur les étrangers et l’intégration (LEI) (Promotion de l’activité lucrative des personnes bénéficiant d’une protection provisoire et facilitation de l’admission des ressortissants d’États tiers formés en Suisse)",
+      "it": "Legge federale sugli stranieri e la loro integrazione (LStrI) (Promozione dell’attività lucrativa dei beneficiari di una protezione provvisoria e agevolazione dell’ammissione di cittadini di Stati terzi che hanno conseguito una formazione in Svizzera)"
+     },
+     "subject": "Art. 21 Abs. 3",
+     "meaning": {
+      "yes": "Antrag der Mehrheit",
+      "no": "Antrag der Minderheit I Tschopp (festhalten)"
+     },
+     "tally": {
+      "yes": 123,
+      "no": 61,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 25,
+       "no": 0,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 60,
+       "no": 0,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 30,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 0,
+       "no": 22,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 8,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 0,
+       "no": 39,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39176,
+     "time": "16:04",
+     "business": "26.045",
+     "businessId": 20260045,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesgesetz über die Ausländerinnen und Ausländer und über die Integration (Ausländer- und Integrationsgesetz, AIG) (Förderung der Erwerbstätigkeit von Personen mit vorübergehendem Schutz und Zulassungserleichterungen für in der Schweiz ausgebildete Drittstaatsangehörige)",
+      "fr": "Loi fédérale sur les étrangers et l’intégration (LEI) (Promotion de l’activité lucrative des personnes bénéficiant d’une protection provisoire et facilitation de l’admission des ressortissants d’États tiers formés en Suisse)",
+      "it": "Legge federale sugli stranieri e la loro integrazione (LStrI) (Promozione dell’attività lucrativa dei beneficiari di una protezione provvisoria e agevolazione dell’ammissione di cittadini di Stati terzi che hanno conseguito una formazione in Svizzera)"
+     },
+     "subject": "Art. 21 Abs. 3",
+     "meaning": {
+      "yes": "Antrag der Mehrheit",
+      "no": "Antrag der Minderheit II Riner (=streichen =gemäss geltendem Recht)"
+     },
+     "tally": {
+      "yes": 125,
+      "no": 60,
+      "abstain": 1
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 25,
+       "no": 0,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 60,
+       "abstain": 1
+      },
+      "MITTE": {
+       "yes": 30,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 40,
+       "no": 0,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 8,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    }
+   ]
+  }
+ },
+ "decisions": [
+  {
+   "council": "N",
+   "business": "26.8046",
+   "businessId": 20268046,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8113",
+   "businessId": 20268113,
+   "bill": 0,
+   "text": {
+    "de": "Mündliche Beantwortung der Frage",
+    "fr": "Réponse donnée par oral",
+    "it": "Risposta orale alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8175",
+   "businessId": 20268175,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8099",
+   "businessId": 20268099,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8171",
+   "businessId": 20268171,
+   "bill": 0,
+   "text": {
+    "de": "Mündliche Beantwortung der Frage",
+    "fr": "Réponse donnée par oral",
+    "it": "Risposta orale alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8062",
+   "businessId": 20268062,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8114",
+   "businessId": 20268114,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8131",
+   "businessId": 20268131,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8074",
+   "businessId": 20268074,
+   "bill": 0,
+   "text": {
+    "de": "Mündliche Beantwortung der Frage",
+    "fr": "Réponse donnée par oral",
+    "it": "Risposta orale alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8133",
+   "businessId": 20268133,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8119",
+   "businessId": 20268119,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8176",
+   "businessId": 20268176,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8164",
+   "businessId": 20268164,
+   "bill": 0,
+   "text": {
+    "de": "Mündliche Beantwortung der Frage",
+    "fr": "Réponse donnée par oral",
+    "it": "Risposta orale alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8109",
+   "businessId": 20268109,
+   "bill": 0,
+   "text": {
+    "de": "Mündliche Beantwortung der Frage",
+    "fr": "Réponse donnée par oral",
+    "it": "Risposta orale alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8071",
+   "businessId": 20268071,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8157",
+   "businessId": 20268157,
+   "bill": 0,
+   "text": {
+    "de": "Mündliche Beantwortung der Frage",
+    "fr": "Réponse donnée par oral",
+    "it": "Risposta orale alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8104",
+   "businessId": 20268104,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8126",
+   "businessId": 20268126,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8174",
+   "businessId": 20268174,
+   "bill": 0,
+   "text": {
+    "de": "Mündliche Beantwortung der Frage",
+    "fr": "Réponse donnée par oral",
+    "it": "Risposta orale alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8058",
+   "businessId": 20268058,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8137",
+   "businessId": 20268137,
+   "bill": 0,
+   "text": {
+    "de": "Mündliche Beantwortung der Frage",
+    "fr": "Réponse donnée par oral",
+    "it": "Risposta orale alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8115",
+   "businessId": 20268115,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8106",
+   "businessId": 20268106,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8177",
+   "businessId": 20268177,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8051",
+   "businessId": 20268051,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8165",
+   "businessId": 20268165,
+   "bill": 0,
+   "text": {
+    "de": "Mündliche Beantwortung der Frage",
+    "fr": "Réponse donnée par oral",
+    "it": "Risposta orale alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8060",
+   "businessId": 20268060,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8068",
+   "businessId": 20268068,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8048",
+   "businessId": 20268048,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8180",
+   "businessId": 20268180,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8158",
+   "businessId": 20268158,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8103",
+   "businessId": 20268103,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8132",
+   "businessId": 20268132,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8084",
+   "businessId": 20268084,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8077",
+   "businessId": 20268077,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8098",
+   "businessId": 20268098,
+   "bill": 0,
+   "text": {
+    "de": "Mündliche Beantwortung der Frage",
+    "fr": "Réponse donnée par oral",
+    "it": "Risposta orale alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8143",
+   "businessId": 20268143,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8086",
+   "businessId": 20268086,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8172",
+   "businessId": 20268172,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8161",
+   "businessId": 20268161,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8149",
+   "businessId": 20268149,
+   "bill": 0,
+   "text": {
+    "de": "Mündliche Beantwortung der Frage",
+    "fr": "Réponse donnée par oral",
+    "it": "Risposta orale alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8045",
+   "businessId": 20268045,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8094",
+   "businessId": 20268094,
+   "bill": 0,
+   "text": {
+    "de": "Mündliche Beantwortung der Frage",
+    "fr": "Réponse donnée par oral",
+    "it": "Risposta orale alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8091",
+   "businessId": 20268091,
+   "bill": 0,
+   "text": {
+    "de": "Mündliche Beantwortung der Frage",
+    "fr": "Réponse donnée par oral",
+    "it": "Risposta orale alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8128",
+   "businessId": 20268128,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8088",
+   "businessId": 20268088,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8156",
+   "businessId": 20268156,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8047",
+   "businessId": 20268047,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8145",
+   "businessId": 20268145,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8089",
+   "businessId": 20268089,
+   "bill": 0,
+   "text": {
+    "de": "Mündliche Beantwortung der Frage",
+    "fr": "Réponse donnée par oral",
+    "it": "Risposta orale alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8163",
+   "businessId": 20268163,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8167",
+   "businessId": 20268167,
+   "bill": 0,
+   "text": {
+    "de": "Mündliche Beantwortung der Frage",
+    "fr": "Réponse donnée par oral",
+    "it": "Risposta orale alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8140",
+   "businessId": 20268140,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8066",
+   "businessId": 20268066,
+   "bill": 0,
+   "text": {
+    "de": "Mündliche Beantwortung der Frage",
+    "fr": "Réponse donnée par oral",
+    "it": "Risposta orale alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8118",
+   "businessId": 20268118,
+   "bill": 0,
+   "text": {
+    "de": "Mündliche Beantwortung der Frage",
+    "fr": "Réponse donnée par oral",
+    "it": "Risposta orale alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8050",
+   "businessId": 20268050,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8053",
+   "businessId": 20268053,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8083",
+   "businessId": 20268083,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8160",
+   "businessId": 20268160,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8135",
+   "businessId": 20268135,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8064",
+   "businessId": 20268064,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8122",
+   "businessId": 20268122,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8108",
+   "businessId": 20268108,
+   "bill": 0,
+   "text": {
+    "de": "Mündliche Beantwortung der Frage",
+    "fr": "Réponse donnée par oral",
+    "it": "Risposta orale alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8100",
+   "businessId": 20268100,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8136",
+   "businessId": 20268136,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8056",
+   "businessId": 20268056,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8044",
+   "businessId": 20268044,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8117",
+   "businessId": 20268117,
+   "bill": 0,
+   "text": {
+    "de": "Mündliche Beantwortung der Frage",
+    "fr": "Réponse donnée par oral",
+    "it": "Risposta orale alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8075",
+   "businessId": 20268075,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8179",
+   "businessId": 20268179,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8080",
+   "businessId": 20268080,
+   "bill": 0,
+   "text": {
+    "de": "Mündliche Beantwortung der Frage",
+    "fr": "Réponse donnée par oral",
+    "it": "Risposta orale alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8178",
+   "businessId": 20268178,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8073",
+   "businessId": 20268073,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8147",
+   "businessId": 20268147,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8061",
+   "businessId": 20268061,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8150",
+   "businessId": 20268150,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8129",
+   "businessId": 20268129,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8144",
+   "businessId": 20268144,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8123",
+   "businessId": 20268123,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8110",
+   "businessId": 20268110,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8057",
+   "businessId": 20268057,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8097",
+   "businessId": 20268097,
+   "bill": 0,
+   "text": {
+    "de": "Mündliche Beantwortung der Frage",
+    "fr": "Réponse donnée par oral",
+    "it": "Risposta orale alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8148",
+   "businessId": 20268148,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8152",
+   "businessId": 20268152,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8067",
+   "businessId": 20268067,
+   "bill": 0,
+   "text": {
+    "de": "Mündliche Beantwortung der Frage",
+    "fr": "Réponse donnée par oral",
+    "it": "Risposta orale alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8170",
+   "businessId": 20268170,
+   "bill": 0,
+   "text": {
+    "de": "Mündliche Beantwortung der Frage",
+    "fr": "Réponse donnée par oral",
+    "it": "Risposta orale alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8124",
+   "businessId": 20268124,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8154",
+   "businessId": 20268154,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8146",
+   "businessId": 20268146,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8116",
+   "businessId": 20268116,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8120",
+   "businessId": 20268120,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8134",
+   "businessId": 20268134,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8153",
+   "businessId": 20268153,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8125",
+   "businessId": 20268125,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8087",
+   "businessId": 20268087,
+   "bill": 0,
+   "text": {
+    "de": "Mündliche Beantwortung der Frage",
+    "fr": "Réponse donnée par oral",
+    "it": "Risposta orale alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8085",
+   "businessId": 20268085,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8070",
+   "businessId": 20268070,
+   "bill": 0,
+   "text": {
+    "de": "Mündliche Beantwortung der Frage",
+    "fr": "Réponse donnée par oral",
+    "it": "Risposta orale alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8173",
+   "businessId": 20268173,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8141",
+   "businessId": 20268141,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8093",
+   "businessId": 20268093,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8121",
+   "businessId": 20268121,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8102",
+   "businessId": 20268102,
+   "bill": 0,
+   "text": {
+    "de": "Mündliche Beantwortung der Frage",
+    "fr": "Réponse donnée par oral",
+    "it": "Risposta orale alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8166",
+   "businessId": 20268166,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8105",
+   "businessId": 20268105,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8159",
+   "businessId": 20268159,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8082",
+   "businessId": 20268082,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8112",
+   "businessId": 20268112,
+   "bill": 0,
+   "text": {
+    "de": "Mündliche Beantwortung der Frage",
+    "fr": "Réponse donnée par oral",
+    "it": "Risposta orale alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8054",
+   "businessId": 20268054,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8069",
+   "businessId": 20268069,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8139",
+   "businessId": 20268139,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8078",
+   "businessId": 20268078,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8076",
+   "businessId": 20268076,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8049",
+   "businessId": 20268049,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8055",
+   "businessId": 20268055,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8169",
+   "businessId": 20268169,
+   "bill": 0,
+   "text": {
+    "de": "Mündliche Beantwortung der Frage",
+    "fr": "Réponse donnée par oral",
+    "it": "Risposta orale alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8081",
+   "businessId": 20268081,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8111",
+   "businessId": 20268111,
+   "bill": 0,
+   "text": {
+    "de": "Mündliche Beantwortung der Frage",
+    "fr": "Réponse donnée par oral",
+    "it": "Risposta orale alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8096",
+   "businessId": 20268096,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8155",
+   "businessId": 20268155,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8092",
+   "businessId": 20268092,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8065",
+   "businessId": 20268065,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8130",
+   "businessId": 20268130,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8162",
+   "businessId": 20268162,
+   "bill": 0,
+   "text": {
+    "de": "Mündliche Beantwortung der Frage",
+    "fr": "Réponse donnée par oral",
+    "it": "Risposta orale alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8043",
+   "businessId": 20268043,
+   "bill": 0,
+   "text": {
+    "de": "Mündliche Beantwortung der Frage",
+    "fr": "Réponse donnée par oral",
+    "it": "Risposta orale alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8107",
+   "businessId": 20268107,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8151",
+   "businessId": 20268151,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8090",
+   "businessId": 20268090,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8052",
+   "businessId": 20268052,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8059",
+   "businessId": 20268059,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8095",
+   "businessId": 20268095,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8127",
+   "businessId": 20268127,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8142",
+   "businessId": 20268142,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8138",
+   "businessId": 20268138,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8168",
+   "businessId": 20268168,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8063",
+   "businessId": 20268063,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.8101",
+   "businessId": 20268101,
+   "bill": 0,
+   "text": {
+    "de": "Schriftliche Beantwortung der Frage",
+    "fr": "Réponse donnée par écrit",
+    "it": "Risposta scritta alla domanda"
+   }
+  }
+ ]
+}

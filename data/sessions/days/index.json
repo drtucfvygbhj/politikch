@@ -54,6 +54,30 @@
     }
    },
    "decisions": 0
+  },
+  {
+   "date": "2026-12-07",
+   "session": {
+    "id": 5216,
+    "season": "winter",
+    "year": 2026
+   },
+   "fetchedAt": "2026-12-07T16:51:08+00:00",
+   "counts": {
+    "S": {
+     "items": 1,
+     "debated": 1,
+     "speeches": 15,
+     "votes": 0
+    },
+    "N": {
+     "items": 141,
+     "debated": 34,
+     "speeches": 119,
+     "votes": 2
+    }
+   },
+   "decisions": 136
   }
  ]
 }
