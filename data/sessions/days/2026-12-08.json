@@ -1,0 +1,3504 @@
+{
+ "_meta": {
+  "license": "LicenseRef-opendata.swiss-terms_by",
+  "licenseUrl": "https://opendata.swiss/en/terms-of-use",
+  "attribution": "Parliamentary Services of the Federal Assembly (parlament.ch)",
+  "commercialReuse": "yes, with credit",
+  "source": "Federal Assembly OData web service (ws.parlament.ch)",
+  "fetchedAt": "2026-12-08T17:12:10+00:00",
+  "probe": {
+   "transcripts": "/Date(1796753383681)/",
+   "lastVote": 39252,
+   "meetings": [
+    [
+     "5308",
+     "/Date(1796721857276)/"
+    ],
+    [
+     "5309",
+     "/Date(1796734224437)/"
+    ],
+    [
+     "5310",
+     "/Date(1796726290639)/"
+    ]
+   ]
+  }
+ },
+ "date": "2026-12-08",
+ "session": {
+  "id": 5216,
+  "season": "winter",
+  "year": 2026
+ },
+ "councils": {
+  "V": {
+   "agenda": [
+    {
+     "subject": 83513,
+     "meeting": 5308,
+     "items": [
+      {
+       "business": "26.9002",
+       "businessId": 20269002,
+       "title": {
+        "de": "Mitteilungen der Präsidentin",
+        "fr": "Communications de la présidente"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83515,
+     "meeting": 5308,
+     "items": [
+      {
+       "business": "26.213",
+       "businessId": 20260213,
+       "title": {
+        "de": "Bundesgericht",
+        "fr": "Tribunal fédéral"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83514,
+     "meeting": 5308,
+     "items": [
+      {
+       "business": "26.202",
+       "businessId": 20260202,
+       "title": {
+        "de": "Bundesgericht. Gesamterneuerungswahlen für die Amtsperiode 2027-2032",
+        "fr": "Tribunal fédéral. Renouvellement intégral pour la période administrative 2027-2032"
+       },
+       "note": null
+      }
+     ]
+    }
+   ],
+   "meetings": [
+    {
+     "id": 5308,
+     "begin": "08:00"
+    }
+   ],
+   "speeches": [
+    {
+     "subject": 83513,
+     "start": "08:00",
+     "end": "08:01",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83514,
+     "start": "08:01",
+     "end": "08:07",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83515,
+     "start": "08:07",
+     "end": "08:08",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83514,
+     "start": "08:09",
+     "end": "08:20",
+     "name": "Müller Leo",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "LU"
+    },
+    {
+     "subject": 83514,
+     "start": "08:21",
+     "end": "08:26",
+     "name": "Bühler Manfred",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83514,
+     "start": "08:26",
+     "end": "08:27",
+     "name": "Fischer Benjamin",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83514,
+     "start": "08:27",
+     "end": "08:27",
+     "name": "Bühler Manfred",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83514,
+     "start": "08:27",
+     "end": "08:27",
+     "name": "Schmezer Ueli",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83514,
+     "start": "08:27",
+     "end": "08:28",
+     "name": "Bühler Manfred",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83514,
+     "start": "08:28",
+     "end": "08:28",
+     "name": "Arslan Sibel",
+     "role": "Mit-F",
+     "group": "GPS",
+     "canton": "BS"
+    },
+    {
+     "subject": 83514,
+     "start": "08:28",
+     "end": "08:29",
+     "name": "Bühler Manfred",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83514,
+     "start": "08:29",
+     "end": "08:31",
+     "name": "Mahaim Raphaël",
+     "role": "Mit-M",
+     "group": "GPS",
+     "canton": "VD"
+    },
+    {
+     "subject": 83514,
+     "start": "08:31",
+     "end": "08:33",
+     "name": "Weichelt Manuela",
+     "role": "Mit-F",
+     "group": "GPS",
+     "canton": "ZG"
+    },
+    {
+     "subject": 83514,
+     "start": "08:34",
+     "end": "08:38",
+     "name": "Sommaruga Carlo",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "GE"
+    },
+    {
+     "subject": 83514,
+     "start": "08:47",
+     "end": "08:48",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    }
+   ]
+  },
+  "N": {
+   "agenda": [
+    {
+     "subject": 83520,
+     "meeting": 5310,
+     "items": [
+      {
+       "business": "26.051",
+       "businessId": 20260051,
+       "title": {
+        "de": "Finanzierung der Rüstungsausgaben der Armee durch Erhöhung des MWST-Satzes",
+        "fr": "Financement de dépenses d'armement de l'armée au moyen d'un relèvement de la TVA"
+       },
+       "note": "Differenzen - Divergences"
+      }
+     ]
+    },
+    {
+     "subject": 83519,
+     "meeting": 5310,
+     "items": [
+      {
+       "business": "26.023",
+       "businessId": 20260023,
+       "title": {
+        "de": "Paket \"Stabilisierung und Weiterentwicklung der Beziehungen Schweiz-EU (Bilaterale III)\"",
+        "fr": "Paquet \"Stabilisation et développement des relations Suisse-UE (Bilatérales III)\""
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83522,
+     "meeting": 5310,
+     "items": [
+      {
+       "business": "26.023",
+       "businessId": 20260023,
+       "title": {
+        "de": "Paket \"Stabilisierung und Weiterentwicklung der Beziehungen Schweiz-EU (Bilaterale III)\"",
+        "fr": "Paquet \"Stabilisation et développement des relations Suisse-UE (Bilatérales III)\""
+       },
+       "note": "Fortsetzung - Suite"
+      }
+     ]
+    }
+   ],
+   "meetings": [
+    {
+     "id": 5310,
+     "begin": "08:45"
+    }
+   ],
+   "speeches": [
+    {
+     "subject": 83520,
+     "start": "08:49",
+     "end": "08:50",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83520,
+     "start": "08:50",
+     "end": "08:54",
+     "name": "Theiler Heinz",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "SZ"
+    },
+    {
+     "subject": 83520,
+     "start": "08:55",
+     "end": "08:55",
+     "name": "Götte Michael",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SG"
+    },
+    {
+     "subject": 83520,
+     "start": "08:55",
+     "end": "08:55",
+     "name": "Theiler Heinz",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "SZ"
+    },
+    {
+     "subject": 83520,
+     "start": "08:55",
+     "end": "09:00",
+     "name": "Barandun Nicole",
+     "role": "Mit-F",
+     "group": "MITTE",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83520,
+     "start": "09:00",
+     "end": "09:01",
+     "name": "Tuena Mauro",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83520,
+     "start": "09:01",
+     "end": "09:02",
+     "name": "Barandun Nicole",
+     "role": "Mit-F",
+     "group": "MITTE",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83520,
+     "start": "09:02",
+     "end": "09:02",
+     "name": "Götte Michael",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SG"
+    },
+    {
+     "subject": 83520,
+     "start": "09:02",
+     "end": "09:03",
+     "name": "Barandun Nicole",
+     "role": "Mit-F",
+     "group": "MITTE",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83520,
+     "start": "09:03",
+     "end": "09:03",
+     "name": "Hurter Thomas",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SH"
+    },
+    {
+     "subject": 83520,
+     "start": "09:03",
+     "end": "09:04",
+     "name": "Barandun Nicole",
+     "role": "Mit-F",
+     "group": "MITTE",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83520,
+     "start": "09:04",
+     "end": "09:05",
+     "name": "Schnyder Markus",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "GL"
+    },
+    {
+     "subject": 83520,
+     "start": "09:05",
+     "end": "09:05",
+     "name": "Barandun Nicole",
+     "role": "Mit-F",
+     "group": "MITTE",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83520,
+     "start": "09:05",
+     "end": "09:10",
+     "name": "Gartmann Walter",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SG"
+    },
+    {
+     "subject": 83520,
+     "start": "09:10",
+     "end": "09:10",
+     "name": "Hurter Thomas",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SH"
+    },
+    {
+     "subject": 83520,
+     "start": "09:10",
+     "end": "09:10",
+     "name": "Gartmann Walter",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SG"
+    },
+    {
+     "subject": 83520,
+     "start": "09:10",
+     "end": "09:11",
+     "name": "Nause Reto",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "BE"
+    },
+    {
+     "subject": 83520,
+     "start": "09:11",
+     "end": "09:11",
+     "name": "Gartmann Walter",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SG"
+    },
+    {
+     "subject": 83520,
+     "start": "09:11",
+     "end": "09:11",
+     "name": "Schnyder Markus",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "GL"
+    },
+    {
+     "subject": 83520,
+     "start": "09:11",
+     "end": "09:12",
+     "name": "Gartmann Walter",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SG"
+    },
+    {
+     "subject": 83520,
+     "start": "09:12",
+     "end": "09:13",
+     "name": "Tuena Mauro",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83520,
+     "start": "09:13",
+     "end": "09:13",
+     "name": "Gartmann Walter",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SG"
+    },
+    {
+     "subject": 83520,
+     "start": "09:13",
+     "end": "09:13",
+     "name": "Götte Michael",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SG"
+    },
+    {
+     "subject": 83520,
+     "start": "09:13",
+     "end": "09:13",
+     "name": "Gartmann Walter",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SG"
+    },
+    {
+     "subject": 83520,
+     "start": "09:13",
+     "end": "09:14",
+     "name": "Theiler Heinz",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "SZ"
+    },
+    {
+     "subject": 83520,
+     "start": "09:14",
+     "end": "09:14",
+     "name": "Gartmann Walter",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SG"
+    },
+    {
+     "subject": 83520,
+     "start": "09:14",
+     "end": "09:14",
+     "name": "Barandun Nicole",
+     "role": "Mit-F",
+     "group": "MITTE",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83520,
+     "start": "09:14",
+     "end": "09:14",
+     "name": "Gartmann Walter",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SG"
+    },
+    {
+     "subject": 83520,
+     "start": "09:15",
+     "end": "09:18",
+     "name": "Gaillard Benoît",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "VD"
+    },
+    {
+     "subject": 83520,
+     "start": "09:18",
+     "end": "09:23",
+     "name": "Jauslin Matthias Samuel",
+     "role": "Mit-M",
+     "group": "GLP",
+     "canton": "AG"
+    },
+    {
+     "subject": 83520,
+     "start": "09:23",
+     "end": "09:23",
+     "name": "Götte Michael",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SG"
+    },
+    {
+     "subject": 83520,
+     "start": "09:23",
+     "end": "09:24",
+     "name": "Jauslin Matthias Samuel",
+     "role": "Mit-M",
+     "group": "GLP",
+     "canton": "AG"
+    },
+    {
+     "subject": 83520,
+     "start": "09:24",
+     "end": "09:25",
+     "name": "Gredig Corina",
+     "role": "Mit-F",
+     "group": "GLP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83520,
+     "start": "09:25",
+     "end": "09:25",
+     "name": "Jauslin Matthias Samuel",
+     "role": "Mit-M",
+     "group": "GLP",
+     "canton": "AG"
+    },
+    {
+     "subject": 83520,
+     "start": "09:25",
+     "end": "09:26",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83520,
+     "start": "09:26",
+     "end": "09:28",
+     "name": "Pfister Martin",
+     "role": "BR-M",
+     "group": null,
+     "canton": "ZG"
+    },
+    {
+     "subject": 83520,
+     "start": "09:29",
+     "end": "09:34",
+     "name": "Schilliger Peter",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "LU"
+    },
+    {
+     "subject": 83520,
+     "start": "09:34",
+     "end": "09:35",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83519,
+     "start": "09:35",
+     "end": "09:37",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83519,
+     "start": "09:37",
+     "end": "09:45",
+     "name": "Grossen Jürg",
+     "role": "Mit-M",
+     "group": "GLP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83519,
+     "start": "09:45",
+     "end": "09:46",
+     "name": "Martullo-Blocher Magdalena",
+     "role": "Mit-F",
+     "group": "SVP",
+     "canton": "GR"
+    },
+    {
+     "subject": 83519,
+     "start": "09:46",
+     "end": "09:46",
+     "name": "Grossen Jürg",
+     "role": "Mit-M",
+     "group": "GLP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83519,
+     "start": "09:46",
+     "end": "09:46",
+     "name": "Rutz Gregor",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83519,
+     "start": "09:46",
+     "end": "09:47",
+     "name": "Grossen Jürg",
+     "role": "Mit-M",
+     "group": "GLP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83519,
+     "start": "09:47",
+     "end": "09:47",
+     "name": "Rüegger Monika",
+     "role": "Mit-F",
+     "group": "SVP",
+     "canton": "OW"
+    },
+    {
+     "subject": 83519,
+     "start": "09:47",
+     "end": "09:48",
+     "name": "Grossen Jürg",
+     "role": "Mit-M",
+     "group": "GLP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83519,
+     "start": "09:48",
+     "end": "09:48",
+     "name": "Steinemann Barbara",
+     "role": "Mit-F",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83519,
+     "start": "09:48",
+     "end": "09:48",
+     "name": "Grossen Jürg",
+     "role": "Mit-M",
+     "group": "GLP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83519,
+     "start": "09:48",
+     "end": "09:49",
+     "name": "Wasserfallen Christian",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83519,
+     "start": "09:49",
+     "end": "09:50",
+     "name": "Grossen Jürg",
+     "role": "Mit-M",
+     "group": "GLP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83519,
+     "start": "09:50",
+     "end": "09:50",
+     "name": "Bischof Edgar",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "AR"
+    },
+    {
+     "subject": 83519,
+     "start": "09:50",
+     "end": "09:50",
+     "name": "Grossen Jürg",
+     "role": "Mit-M",
+     "group": "GLP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83519,
+     "start": "09:50",
+     "end": "09:51",
+     "name": "Wyssmann Rémy",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SO"
+    },
+    {
+     "subject": 83519,
+     "start": "09:51",
+     "end": "09:51",
+     "name": "Grossen Jürg",
+     "role": "Mit-M",
+     "group": "GLP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83519,
+     "start": "09:51",
+     "end": "09:51",
+     "name": "Egger Mike",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SG"
+    },
+    {
+     "subject": 83519,
+     "start": "09:51",
+     "end": "09:51",
+     "name": "Grossen Jürg",
+     "role": "Mit-M",
+     "group": "GLP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83519,
+     "start": "09:51",
+     "end": "09:52",
+     "name": "Hess Erich",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83519,
+     "start": "09:52",
+     "end": "09:52",
+     "name": "Grossen Jürg",
+     "role": "Mit-M",
+     "group": "GLP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83519,
+     "start": "09:52",
+     "end": "09:58",
+     "name": "Pfister Gerhard",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "ZG"
+    },
+    {
+     "subject": 83519,
+     "start": "09:58",
+     "end": "09:59",
+     "name": "Martullo-Blocher Magdalena",
+     "role": "Mit-F",
+     "group": "SVP",
+     "canton": "GR"
+    },
+    {
+     "subject": 83519,
+     "start": "09:59",
+     "end": "09:59",
+     "name": "Pfister Gerhard",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "ZG"
+    },
+    {
+     "subject": 83519,
+     "start": "09:59",
+     "end": "10:00",
+     "name": "Pamini Paolo",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TI"
+    },
+    {
+     "subject": 83519,
+     "start": "10:00",
+     "end": "10:01",
+     "name": "Pfister Gerhard",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "ZG"
+    },
+    {
+     "subject": 83519,
+     "start": "10:01",
+     "end": "10:01",
+     "name": "Rutz Gregor",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83519,
+     "start": "10:01",
+     "end": "10:02",
+     "name": "Pfister Gerhard",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "ZG"
+    },
+    {
+     "subject": 83519,
+     "start": "10:08",
+     "end": "10:14",
+     "name": "Müller Leo",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "LU"
+    },
+    {
+     "subject": 83519,
+     "start": "10:14",
+     "end": "10:14",
+     "name": "Wyssmann Rémy",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SO"
+    },
+    {
+     "subject": 83519,
+     "start": "10:14",
+     "end": "10:15",
+     "name": "Müller Leo",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "LU"
+    },
+    {
+     "subject": 83519,
+     "start": "10:15",
+     "end": "10:15",
+     "name": "Martullo-Blocher Magdalena",
+     "role": "Mit-F",
+     "group": "SVP",
+     "canton": "GR"
+    },
+    {
+     "subject": 83519,
+     "start": "10:15",
+     "end": "10:16",
+     "name": "Müller Leo",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "LU"
+    },
+    {
+     "subject": 83519,
+     "start": "10:17",
+     "end": "10:17",
+     "name": "Pamini Paolo",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TI"
+    },
+    {
+     "subject": 83519,
+     "start": "10:17",
+     "end": "10:18",
+     "name": "Müller Leo",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "LU"
+    },
+    {
+     "subject": 83519,
+     "start": "10:18",
+     "end": "10:18",
+     "name": "Bischof Edgar",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "AR"
+    },
+    {
+     "subject": 83519,
+     "start": "10:18",
+     "end": "10:19",
+     "name": "Müller Leo",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "LU"
+    },
+    {
+     "subject": 83519,
+     "start": "10:19",
+     "end": "10:26",
+     "name": "Grüter Franz",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "LU"
+    },
+    {
+     "subject": 83519,
+     "start": "10:26",
+     "end": "10:26",
+     "name": "Martullo-Blocher Magdalena",
+     "role": "Mit-F",
+     "group": "SVP",
+     "canton": "GR"
+    },
+    {
+     "subject": 83519,
+     "start": "10:26",
+     "end": "10:27",
+     "name": "Grüter Franz",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "LU"
+    },
+    {
+     "subject": 83519,
+     "start": "10:27",
+     "end": "10:32",
+     "name": "Page Pierre-André",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "FR"
+    },
+    {
+     "subject": 83519,
+     "start": "10:32",
+     "end": "10:33",
+     "name": "Bischof Edgar",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "AR"
+    },
+    {
+     "subject": 83522,
+     "start": "10:33",
+     "end": "10:33",
+     "name": "Page Pierre-André",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "FR"
+    },
+    {
+     "subject": 83522,
+     "start": "10:33",
+     "end": "10:33",
+     "name": "Pamini Paolo",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TI"
+    },
+    {
+     "subject": 83522,
+     "start": "10:33",
+     "end": "10:34",
+     "name": "Page Pierre-André",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "FR"
+    },
+    {
+     "subject": 83522,
+     "start": "10:34",
+     "end": "10:34",
+     "name": "Egger Mike",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SG"
+    },
+    {
+     "subject": 83522,
+     "start": "10:34",
+     "end": "10:34",
+     "name": "Page Pierre-André",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "FR"
+    },
+    {
+     "subject": 83522,
+     "start": "10:34",
+     "end": "10:41",
+     "name": "Büchel Roland Rino",
+     "role": "2VP-M",
+     "group": "SVP",
+     "canton": "SG"
+    },
+    {
+     "subject": 83522,
+     "start": "10:41",
+     "end": "10:42",
+     "name": "Wyssmann Rémy",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SO"
+    },
+    {
+     "subject": 83522,
+     "start": "10:42",
+     "end": "10:42",
+     "name": "Büchel Roland Rino",
+     "role": "2VP-M",
+     "group": "SVP",
+     "canton": "SG"
+    },
+    {
+     "subject": 83522,
+     "start": "10:42",
+     "end": "10:49",
+     "name": "Rüegger Monika",
+     "role": "Mit-F",
+     "group": "SVP",
+     "canton": "OW"
+    },
+    {
+     "subject": 83522,
+     "start": "10:49",
+     "end": "10:50",
+     "name": "Martullo-Blocher Magdalena",
+     "role": "Mit-F",
+     "group": "SVP",
+     "canton": "GR"
+    },
+    {
+     "subject": 83522,
+     "start": "10:50",
+     "end": "10:51",
+     "name": "Rüegger Monika",
+     "role": "Mit-F",
+     "group": "SVP",
+     "canton": "OW"
+    },
+    {
+     "subject": 83522,
+     "start": "10:51",
+     "end": "10:52",
+     "name": "Thalmann-Bieri Vroni",
+     "role": "Mit-F",
+     "group": "SVP",
+     "canton": "LU"
+    },
+    {
+     "subject": 83522,
+     "start": "10:52",
+     "end": "10:53",
+     "name": "Rüegger Monika",
+     "role": "Mit-F",
+     "group": "SVP",
+     "canton": "OW"
+    },
+    {
+     "subject": 83522,
+     "start": "10:53",
+     "end": "10:53",
+     "name": "Barandun Nicole",
+     "role": "Mit-F",
+     "group": "MITTE",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83522,
+     "start": "10:53",
+     "end": "10:54",
+     "name": "Rüegger Monika",
+     "role": "Mit-F",
+     "group": "SVP",
+     "canton": "OW"
+    },
+    {
+     "subject": 83522,
+     "start": "10:54",
+     "end": "10:55",
+     "name": "Müller-Altermatt Stefan",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "SO"
+    },
+    {
+     "subject": 83522,
+     "start": "10:55",
+     "end": "10:55",
+     "name": "Rüegger Monika",
+     "role": "Mit-F",
+     "group": "SVP",
+     "canton": "OW"
+    },
+    {
+     "subject": 83522,
+     "start": "10:55",
+     "end": "10:55",
+     "name": "Egger Mike",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SG"
+    },
+    {
+     "subject": 83522,
+     "start": "10:55",
+     "end": "10:56",
+     "name": "Rüegger Monika",
+     "role": "Mit-F",
+     "group": "SVP",
+     "canton": "OW"
+    },
+    {
+     "subject": 83522,
+     "start": "10:56",
+     "end": "10:59",
+     "name": "Baumann Kilian",
+     "role": "Mit-M",
+     "group": "GPS",
+     "canton": "BE"
+    },
+    {
+     "subject": 83522,
+     "start": "11:00",
+     "end": "11:00",
+     "name": "Martullo-Blocher Magdalena",
+     "role": "Mit-F",
+     "group": "SVP",
+     "canton": "GR"
+    },
+    {
+     "subject": 83522,
+     "start": "11:00",
+     "end": "11:01",
+     "name": "Baumann Kilian",
+     "role": "Mit-M",
+     "group": "GPS",
+     "canton": "BE"
+    },
+    {
+     "subject": 83522,
+     "start": "11:01",
+     "end": "11:02",
+     "name": "Hübscher Martin",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83522,
+     "start": "11:02",
+     "end": "11:03",
+     "name": "Baumann Kilian",
+     "role": "Mit-M",
+     "group": "GPS",
+     "canton": "BE"
+    },
+    {
+     "subject": 83522,
+     "start": "11:03",
+     "end": "11:04",
+     "name": "Pamini Paolo",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TI"
+    },
+    {
+     "subject": 83522,
+     "start": "11:04",
+     "end": "11:04",
+     "name": "Baumann Kilian",
+     "role": "Mit-M",
+     "group": "GPS",
+     "canton": "BE"
+    },
+    {
+     "subject": 83522,
+     "start": "11:04",
+     "end": "11:04",
+     "name": "Wyssmann Rémy",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SO"
+    },
+    {
+     "subject": 83522,
+     "start": "11:04",
+     "end": "11:05",
+     "name": "Baumann Kilian",
+     "role": "Mit-M",
+     "group": "GPS",
+     "canton": "BE"
+    },
+    {
+     "subject": 83522,
+     "start": "11:05",
+     "end": "11:09",
+     "name": "Calame Didier",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "NE"
+    },
+    {
+     "subject": 83522,
+     "start": "11:09",
+     "end": "11:14",
+     "name": "Hübscher Martin",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83522,
+     "start": "11:14",
+     "end": "11:15",
+     "name": "Bischof Edgar",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "AR"
+    },
+    {
+     "subject": 83522,
+     "start": "11:15",
+     "end": "11:16",
+     "name": "Hübscher Martin",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83522,
+     "start": "11:16",
+     "end": "11:17",
+     "name": "Huber Alois",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "AG"
+    },
+    {
+     "subject": 83522,
+     "start": "11:17",
+     "end": "11:18",
+     "name": "Hübscher Martin",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83522,
+     "start": "11:18",
+     "end": "11:18",
+     "name": "Pamini Paolo",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TI"
+    },
+    {
+     "subject": 83522,
+     "start": "11:18",
+     "end": "11:19",
+     "name": "Hübscher Martin",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83522,
+     "start": "11:19",
+     "end": "11:19",
+     "name": "Wyssmann Rémy",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SO"
+    },
+    {
+     "subject": 83522,
+     "start": "11:19",
+     "end": "11:20",
+     "name": "Hübscher Martin",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83522,
+     "start": "11:20",
+     "end": "11:26",
+     "name": "Pamini Paolo",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TI"
+    },
+    {
+     "subject": 83522,
+     "start": "11:26",
+     "end": "11:26",
+     "name": "Martullo-Blocher Magdalena",
+     "role": "Mit-F",
+     "group": "SVP",
+     "canton": "GR"
+    },
+    {
+     "subject": 83522,
+     "start": "11:26",
+     "end": "11:27",
+     "name": "Pamini Paolo",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TI"
+    },
+    {
+     "subject": 83522,
+     "start": "11:27",
+     "end": "11:28",
+     "name": "Bläsi Thomas",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "GE"
+    },
+    {
+     "subject": 83522,
+     "start": "11:28",
+     "end": "11:29",
+     "name": "Pamini Paolo",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TI"
+    },
+    {
+     "subject": 83522,
+     "start": "11:29",
+     "end": "11:29",
+     "name": "Wyssmann Rémy",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SO"
+    },
+    {
+     "subject": 83522,
+     "start": "11:29",
+     "end": "11:30",
+     "name": "Pamini Paolo",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TI"
+    },
+    {
+     "subject": 83522,
+     "start": "11:30",
+     "end": "11:30",
+     "name": "Quadri Lorenzo",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TI"
+    },
+    {
+     "subject": 83522,
+     "start": "11:30",
+     "end": "11:31",
+     "name": "Pamini Paolo",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TI"
+    },
+    {
+     "subject": 83522,
+     "start": "11:31",
+     "end": "11:31",
+     "name": "Egger Mike",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SG"
+    },
+    {
+     "subject": 83522,
+     "start": "11:31",
+     "end": "11:32",
+     "name": "Pamini Paolo",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TI"
+    },
+    {
+     "subject": 83522,
+     "start": "11:32",
+     "end": "11:39",
+     "name": "Rutz Gregor",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83522,
+     "start": "11:39",
+     "end": "11:40",
+     "name": "Bischof Edgar",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "AR"
+    },
+    {
+     "subject": 83522,
+     "start": "11:40",
+     "end": "11:40",
+     "name": "Rutz Gregor",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83522,
+     "start": "11:40",
+     "end": "11:41",
+     "name": "Pamini Paolo",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TI"
+    },
+    {
+     "subject": 83522,
+     "start": "11:41",
+     "end": "11:41",
+     "name": "Rutz Gregor",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83522,
+     "start": "11:41",
+     "end": "11:47",
+     "name": "Haab Martin",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83522,
+     "start": "11:47",
+     "end": "11:54",
+     "name": "Burgherr Thomas",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "AG"
+    },
+    {
+     "subject": 83522,
+     "start": "11:54",
+     "end": "11:58",
+     "name": "Vontobel Erich",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83522,
+     "start": "11:58",
+     "end": "12:03",
+     "name": "Martullo-Blocher Magdalena",
+     "role": "Mit-F",
+     "group": "SVP",
+     "canton": "GR"
+    },
+    {
+     "subject": 83522,
+     "start": "12:03",
+     "end": "12:04",
+     "name": "Burgherr Thomas",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "AG"
+    },
+    {
+     "subject": 83522,
+     "start": "12:04",
+     "end": "12:05",
+     "name": "Martullo-Blocher Magdalena",
+     "role": "Mit-F",
+     "group": "SVP",
+     "canton": "GR"
+    },
+    {
+     "subject": 83522,
+     "start": "12:05",
+     "end": "12:05",
+     "name": "Wermuth Cédric",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "AG"
+    },
+    {
+     "subject": 83522,
+     "start": "12:05",
+     "end": "12:05",
+     "name": "Martullo-Blocher Magdalena",
+     "role": "Mit-F",
+     "group": "SVP",
+     "canton": "GR"
+    },
+    {
+     "subject": 83522,
+     "start": "12:05",
+     "end": "12:09",
+     "name": "Aeschi Thomas",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "ZG"
+    },
+    {
+     "subject": 83522,
+     "start": "12:09",
+     "end": "12:14",
+     "name": "Kolly Nicolas",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "FR"
+    },
+    {
+     "subject": 83522,
+     "start": "12:14",
+     "end": "12:18",
+     "name": "Ritter Markus",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "SG"
+    },
+    {
+     "subject": 83522,
+     "start": "12:18",
+     "end": "12:19",
+     "name": "Martullo-Blocher Magdalena",
+     "role": "Mit-F",
+     "group": "SVP",
+     "canton": "GR"
+    },
+    {
+     "subject": 83522,
+     "start": "12:19",
+     "end": "12:20",
+     "name": "Ritter Markus",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "SG"
+    },
+    {
+     "subject": 83522,
+     "start": "12:20",
+     "end": "12:20",
+     "name": "Wyssmann Rémy",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SO"
+    },
+    {
+     "subject": 83522,
+     "start": "12:20",
+     "end": "12:21",
+     "name": "Ritter Markus",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "SG"
+    },
+    {
+     "subject": 83522,
+     "start": "12:21",
+     "end": "12:21",
+     "name": "Pamini Paolo",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TI"
+    },
+    {
+     "subject": 83522,
+     "start": "12:21",
+     "end": "12:21",
+     "name": "Ritter Markus",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "SG"
+    },
+    {
+     "subject": 83522,
+     "start": "12:21",
+     "end": "12:22",
+     "name": "Wermuth Cédric",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "AG"
+    },
+    {
+     "subject": 83522,
+     "start": "12:22",
+     "end": "12:23",
+     "name": "Ritter Markus",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "SG"
+    },
+    {
+     "subject": 83522,
+     "start": "12:23",
+     "end": "12:27",
+     "name": "Wermuth Cédric",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "AG"
+    },
+    {
+     "subject": 83522,
+     "start": "12:27",
+     "end": "12:33",
+     "name": "Schmid Pascal",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TG"
+    },
+    {
+     "subject": 83522,
+     "start": "12:33",
+     "end": "12:33",
+     "name": "Bischof Edgar",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "AR"
+    },
+    {
+     "subject": 83522,
+     "start": "12:33",
+     "end": "12:34",
+     "name": "Schmid Pascal",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TG"
+    },
+    {
+     "subject": 83522,
+     "start": "12:34",
+     "end": "12:35",
+     "name": "Tuena Mauro",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83522,
+     "start": "12:35",
+     "end": "12:36",
+     "name": "Schmid Pascal",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TG"
+    },
+    {
+     "subject": 83522,
+     "start": "12:36",
+     "end": "12:40",
+     "name": "Bullakaj Arbër",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "SG"
+    },
+    {
+     "subject": 83522,
+     "start": "12:40",
+     "end": "12:46",
+     "name": "Amoos Emmanuel",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "VS"
+    },
+    {
+     "subject": 83522,
+     "start": "12:46",
+     "end": "12:47",
+     "name": "Martullo-Blocher Magdalena",
+     "role": "Mit-F",
+     "group": "SVP",
+     "canton": "GR"
+    },
+    {
+     "subject": 83522,
+     "start": "12:47",
+     "end": "12:47",
+     "name": "Amoos Emmanuel",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "VS"
+    },
+    {
+     "subject": 83522,
+     "start": "12:48",
+     "end": "12:48",
+     "name": "Riner Christoph",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "AG"
+    },
+    {
+     "subject": 83522,
+     "start": "12:48",
+     "end": "12:49",
+     "name": "Amoos Emmanuel",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "VS"
+    },
+    {
+     "subject": 83522,
+     "start": "12:49",
+     "end": "12:50",
+     "name": "Huber Alois",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "AG"
+    },
+    {
+     "subject": 83522,
+     "start": "12:50",
+     "end": "12:50",
+     "name": "Amoos Emmanuel",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "VS"
+    },
+    {
+     "subject": 83522,
+     "start": "12:50",
+     "end": "12:55",
+     "name": "Bregy Philipp Matthias",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "VS"
+    },
+    {
+     "subject": 83522,
+     "start": "12:55",
+     "end": "12:57",
+     "name": "Schneider-Schneiter Elisabeth",
+     "role": "Mit-F",
+     "group": "MITTE",
+     "canton": "BL"
+    },
+    {
+     "subject": 83522,
+     "start": "13:00",
+     "end": "13:01",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    }
+   ],
+   "votes": [
+    {
+     "id": 39252,
+     "time": "10:04",
+     "business": "26.051",
+     "businessId": 20260051,
+     "bill": 3,
+     "billTitle": {
+      "de": "Bundesgesetz über den Rüstungsfonds (Rüstungsfondsgesetz, RüFG)",
+      "fr": "Loi fédérale sur le fonds pour l’armement (LFArm)",
+      "it": "Legge federale sul Fondo per gli armamenti (LFArm)"
+     },
+     "subject": "Art. 10",
+     "meaning": {
+      "yes": "Antrag der Mehrheit (festhalten)",
+      "no": "Antrag der Minderheit Theiler"
+     },
+     "tally": {
+      "yes": 125,
+      "no": 65,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 0,
+       "no": 24,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 52,
+       "no": 11,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 0,
+       "no": 30,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 23,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    }
+   ]
+  },
+  "S": {
+   "agenda": [
+    {
+     "subject": 83516,
+     "meeting": 5309,
+     "items": [
+      {
+       "business": "26.041",
+       "businessId": 20260041,
+       "title": {
+        "de": "Voranschlag der Eidgenossenschaft 2027 mit integriertem Aufgaben- und Finanzplan 2028-2030",
+        "fr": "Budget de la Confédération 2027 assorti du plan intégré des tâches et des finances 2028-2030"
+       },
+       "note": null
+      },
+      {
+       "business": "26.042",
+       "businessId": 20260042,
+       "title": {
+        "de": "Voranschlag 2026. Nachtrag II",
+        "fr": "Budget 2026. Supplément II"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83518,
+     "meeting": 5309,
+     "items": [
+      {
+       "business": "26.041",
+       "businessId": 20260041,
+       "title": {
+        "de": "Voranschlag der Eidgenossenschaft 2027 mit integriertem Aufgaben- und Finanzplan 2028-2030",
+        "fr": "Budget de la Confédération 2027 assorti du plan intégré des tâches et des finances 2028-2030"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83523,
+     "meeting": 5309,
+     "items": [
+      {
+       "business": "26.042",
+       "businessId": 20260042,
+       "title": {
+        "de": "Voranschlag 2026. Nachtrag II",
+        "fr": "Budget 2026. Supplément II"
+       },
+       "note": null
+      }
+     ]
+    }
+   ],
+   "meetings": [
+    {
+     "id": 5309,
+     "begin": "09:00"
+    }
+   ],
+   "speeches": [
+    {
+     "subject": 83516,
+     "start": "09:01",
+     "end": "09:02",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83516,
+     "start": "09:02",
+     "end": "09:11",
+     "name": "Herzog Eva",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83516,
+     "start": "09:11",
+     "end": "09:18",
+     "name": "Hegglin Peter",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "ZG"
+    },
+    {
+     "subject": 83516,
+     "start": "09:19",
+     "end": "09:25",
+     "name": "Keller-Sutter Karin",
+     "role": "BR-F",
+     "group": null,
+     "canton": "SG"
+    },
+    {
+     "subject": 83516,
+     "start": "09:25",
+     "end": "09:26",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "09:26",
+     "end": "09:26",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "09:26",
+     "end": "09:27",
+     "name": "Herzog Eva",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83518,
+     "start": "09:27",
+     "end": "09:32",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83518,
+     "start": "09:32",
+     "end": "09:34",
+     "name": "Hegglin Peter",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "ZG"
+    },
+    {
+     "subject": 83518,
+     "start": "09:34",
+     "end": "09:34",
+     "name": "Keller-Sutter Karin",
+     "role": "BR-F",
+     "group": null,
+     "canton": "SG"
+    },
+    {
+     "subject": 83518,
+     "start": "09:35",
+     "end": "09:36",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "09:36",
+     "end": "09:36",
+     "name": "Herzog Eva",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83518,
+     "start": "09:37",
+     "end": "09:37",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "09:37",
+     "end": "09:40",
+     "name": "Herzog Eva",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83518,
+     "start": "09:40",
+     "end": "09:43",
+     "name": "Friedli Esther",
+     "role": "Mit-F",
+     "group": "SVP",
+     "canton": "SG"
+    },
+    {
+     "subject": 83518,
+     "start": "09:43",
+     "end": "09:46",
+     "name": "Hurni Baptiste",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "NE"
+    },
+    {
+     "subject": 83518,
+     "start": "09:46",
+     "end": "09:48",
+     "name": "Keller-Sutter Karin",
+     "role": "BR-F",
+     "group": null,
+     "canton": "SG"
+    },
+    {
+     "subject": 83518,
+     "start": "09:48",
+     "end": "09:49",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "09:49",
+     "end": "09:50",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "09:50",
+     "end": "09:51",
+     "name": "Herzog Eva",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83518,
+     "start": "09:51",
+     "end": "09:51",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "09:51",
+     "end": "09:52",
+     "name": "Herzog Eva",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83518,
+     "start": "09:52",
+     "end": "09:53",
+     "name": "Keller-Sutter Karin",
+     "role": "BR-F",
+     "group": null,
+     "canton": "SG"
+    },
+    {
+     "subject": 83518,
+     "start": "09:53",
+     "end": "09:53",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "09:53",
+     "end": "09:54",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "09:54",
+     "end": "09:55",
+     "name": "Herzog Eva",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83518,
+     "start": "09:55",
+     "end": "09:57",
+     "name": "Keller-Sutter Karin",
+     "role": "BR-F",
+     "group": null,
+     "canton": "SG"
+    },
+    {
+     "subject": 83518,
+     "start": "09:57",
+     "end": "09:57",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "09:58",
+     "end": "09:58",
+     "name": "Herzog Eva",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83518,
+     "start": "09:58",
+     "end": "09:59",
+     "name": "Keller-Sutter Karin",
+     "role": "BR-F",
+     "group": null,
+     "canton": "SG"
+    },
+    {
+     "subject": 83518,
+     "start": "09:59",
+     "end": "09:59",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "09:59",
+     "end": "09:59",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "09:59",
+     "end": "10:00",
+     "name": "Herzog Eva",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83518,
+     "start": "10:00",
+     "end": "10:01",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "10:01",
+     "end": "10:02",
+     "name": "Herzog Eva",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83518,
+     "start": "10:02",
+     "end": "10:03",
+     "name": "Keller-Sutter Karin",
+     "role": "BR-F",
+     "group": null,
+     "canton": "SG"
+    },
+    {
+     "subject": 83518,
+     "start": "10:03",
+     "end": "10:03",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "10:03",
+     "end": "10:04",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "10:04",
+     "end": "10:04",
+     "name": "Herzog Eva",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83518,
+     "start": "10:04",
+     "end": "10:05",
+     "name": "Stark Jakob",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TG"
+    },
+    {
+     "subject": 83518,
+     "start": "10:05",
+     "end": "10:09",
+     "name": "Zopfi Mathias",
+     "role": "Mit-M",
+     "group": "GPS",
+     "canton": "GL"
+    },
+    {
+     "subject": 83518,
+     "start": "10:09",
+     "end": "10:09",
+     "name": "Keller-Sutter Karin",
+     "role": "BR-F",
+     "group": null,
+     "canton": "SG"
+    },
+    {
+     "subject": 83518,
+     "start": "10:09",
+     "end": "10:09",
+     "name": "Keller-Sutter Karin",
+     "role": "BR-F",
+     "group": null,
+     "canton": "SG"
+    },
+    {
+     "subject": 83518,
+     "start": "10:09",
+     "end": "10:09",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "10:09",
+     "end": "10:10",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "10:10",
+     "end": "10:11",
+     "name": "Herzog Eva",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83518,
+     "start": "10:11",
+     "end": "10:12",
+     "name": "Keller-Sutter Karin",
+     "role": "BR-F",
+     "group": null,
+     "canton": "SG"
+    },
+    {
+     "subject": 83518,
+     "start": "10:12",
+     "end": "10:12",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "10:12",
+     "end": "10:13",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "10:13",
+     "end": "10:14",
+     "name": "Herzog Eva",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83518,
+     "start": "10:14",
+     "end": "10:14",
+     "name": "Keller-Sutter Karin",
+     "role": "BR-F",
+     "group": null,
+     "canton": "SG"
+    },
+    {
+     "subject": 83518,
+     "start": "10:14",
+     "end": "10:15",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "10:15",
+     "end": "10:16",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "10:16",
+     "end": "10:17",
+     "name": "Herzog Eva",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83518,
+     "start": "10:17",
+     "end": "10:18",
+     "name": "Keller-Sutter Karin",
+     "role": "BR-F",
+     "group": null,
+     "canton": "SG"
+    },
+    {
+     "subject": 83518,
+     "start": "10:18",
+     "end": "10:19",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "10:19",
+     "end": "10:19",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "10:19",
+     "end": "10:21",
+     "name": "Herzog Eva",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83518,
+     "start": "10:21",
+     "end": "10:23",
+     "name": "Keller-Sutter Karin",
+     "role": "BR-F",
+     "group": null,
+     "canton": "SG"
+    },
+    {
+     "subject": 83518,
+     "start": "10:23",
+     "end": "10:23",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "10:24",
+     "end": "10:25",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "10:25",
+     "end": "10:25",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "10:25",
+     "end": "10:26",
+     "name": "Herzog Eva",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83518,
+     "start": "10:26",
+     "end": "10:28",
+     "name": "Keller-Sutter Karin",
+     "role": "BR-F",
+     "group": null,
+     "canton": "SG"
+    },
+    {
+     "subject": 83518,
+     "start": "10:28",
+     "end": "10:28",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "10:28",
+     "end": "10:28",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "10:28",
+     "end": "10:30",
+     "name": "Herzog Eva",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83518,
+     "start": "10:30",
+     "end": "10:34",
+     "name": "Hurni Baptiste",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "NE"
+    },
+    {
+     "subject": 83518,
+     "start": "10:34",
+     "end": "10:36",
+     "name": "Mühlemann Benjamin",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "GL"
+    },
+    {
+     "subject": 83518,
+     "start": "10:36",
+     "end": "10:38",
+     "name": "Broulis Pascal",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "VD"
+    },
+    {
+     "subject": 83518,
+     "start": "10:38",
+     "end": "10:39",
+     "name": "Keller-Sutter Karin",
+     "role": "BR-F",
+     "group": null,
+     "canton": "SG"
+    },
+    {
+     "subject": 83518,
+     "start": "10:39",
+     "end": "10:40",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "10:40",
+     "end": "10:41",
+     "name": "Herzog Eva",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83518,
+     "start": "10:41",
+     "end": "10:42",
+     "name": "Keller-Sutter Karin",
+     "role": "BR-F",
+     "group": null,
+     "canton": "SG"
+    },
+    {
+     "subject": 83518,
+     "start": "10:42",
+     "end": "10:42",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "10:42",
+     "end": "10:42",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "10:42",
+     "end": "10:43",
+     "name": "Herzog Eva",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83518,
+     "start": "10:43",
+     "end": "10:44",
+     "name": "Keller-Sutter Karin",
+     "role": "BR-F",
+     "group": null,
+     "canton": "SG"
+    },
+    {
+     "subject": 83518,
+     "start": "10:44",
+     "end": "10:44",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "10:44",
+     "end": "10:45",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "10:45",
+     "end": "10:47",
+     "name": "Juillard Charles",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "JU"
+    },
+    {
+     "subject": 83518,
+     "start": "10:47",
+     "end": "10:47",
+     "name": "Herzog Eva",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83518,
+     "start": "10:47",
+     "end": "10:48",
+     "name": "Keller-Sutter Karin",
+     "role": "BR-F",
+     "group": null,
+     "canton": "SG"
+    },
+    {
+     "subject": 83518,
+     "start": "10:48",
+     "end": "10:48",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "10:48",
+     "end": "10:49",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "10:49",
+     "end": "10:50",
+     "name": "Herzog Eva",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83518,
+     "start": "10:50",
+     "end": "10:51",
+     "name": "Keller-Sutter Karin",
+     "role": "BR-F",
+     "group": null,
+     "canton": "SG"
+    },
+    {
+     "subject": 83518,
+     "start": "10:51",
+     "end": "10:51",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "10:51",
+     "end": "10:52",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "10:52",
+     "end": "10:52",
+     "name": "Herzog Eva",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83518,
+     "start": "10:53",
+     "end": "10:54",
+     "name": "Keller-Sutter Karin",
+     "role": "BR-F",
+     "group": null,
+     "canton": "SG"
+    },
+    {
+     "subject": 83518,
+     "start": "10:54",
+     "end": "10:54",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "10:54",
+     "end": "10:54",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "10:54",
+     "end": "10:55",
+     "name": "Herzog Eva",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83518,
+     "start": "10:55",
+     "end": "10:56",
+     "name": "Hurni Baptiste",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "NE"
+    },
+    {
+     "subject": 83518,
+     "start": "10:56",
+     "end": "10:57",
+     "name": "Keller-Sutter Karin",
+     "role": "BR-F",
+     "group": null,
+     "canton": "SG"
+    },
+    {
+     "subject": 83518,
+     "start": "10:58",
+     "end": "10:58",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "10:58",
+     "end": "10:58",
+     "name": "Herzog Eva",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83518,
+     "start": "10:58",
+     "end": "10:59",
+     "name": "Hurni Baptiste",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "NE"
+    },
+    {
+     "subject": 83518,
+     "start": "10:59",
+     "end": "11:02",
+     "name": "Keller-Sutter Karin",
+     "role": "BR-F",
+     "group": null,
+     "canton": "SG"
+    },
+    {
+     "subject": 83518,
+     "start": "11:02",
+     "end": "11:03",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "11:03",
+     "end": "11:05",
+     "name": "Herzog Eva",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83518,
+     "start": "11:05",
+     "end": "11:08",
+     "name": "Stark Jakob",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TG"
+    },
+    {
+     "subject": 83518,
+     "start": "11:08",
+     "end": "11:10",
+     "name": "Broulis Pascal",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "VD"
+    },
+    {
+     "subject": 83518,
+     "start": "11:10",
+     "end": "11:13",
+     "name": "Würth Benedikt",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "SG"
+    },
+    {
+     "subject": 83518,
+     "start": "11:13",
+     "end": "11:17",
+     "name": "Graf Maya",
+     "role": "Mit-F",
+     "group": "GPS",
+     "canton": "BL"
+    },
+    {
+     "subject": 83518,
+     "start": "11:17",
+     "end": "11:19",
+     "name": "Stark Jakob",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TG"
+    },
+    {
+     "subject": 83518,
+     "start": "11:19",
+     "end": "11:19",
+     "name": "Herzog Eva",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83518,
+     "start": "11:19",
+     "end": "11:22",
+     "name": "Keller-Sutter Karin",
+     "role": "BR-F",
+     "group": null,
+     "canton": "SG"
+    },
+    {
+     "subject": 83518,
+     "start": "11:22",
+     "end": "11:23",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "11:24",
+     "end": "11:24",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "11:24",
+     "end": "11:29",
+     "name": "Graf Maya",
+     "role": "Mit-F",
+     "group": "GPS",
+     "canton": "BL"
+    },
+    {
+     "subject": 83518,
+     "start": "11:29",
+     "end": "11:29",
+     "name": "Herzog Eva",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83518,
+     "start": "11:29",
+     "end": "11:30",
+     "name": "Stark Jakob",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TG"
+    },
+    {
+     "subject": 83518,
+     "start": "11:30",
+     "end": "11:30",
+     "name": "Rieder Beat",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "VS"
+    },
+    {
+     "subject": 83518,
+     "start": "11:30",
+     "end": "11:31",
+     "name": "Keller-Sutter Karin",
+     "role": "BR-F",
+     "group": null,
+     "canton": "SG"
+    },
+    {
+     "subject": 83518,
+     "start": "11:31",
+     "end": "11:31",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "11:31",
+     "end": "11:32",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "11:32",
+     "end": "11:33",
+     "name": "Herzog Eva",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83518,
+     "start": "11:33",
+     "end": "11:36",
+     "name": "Mühlemann Benjamin",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "GL"
+    },
+    {
+     "subject": 83518,
+     "start": "11:36",
+     "end": "11:38",
+     "name": "Wasserfallen Flavia",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "11:38",
+     "end": "11:40",
+     "name": "Keller-Sutter Karin",
+     "role": "BR-F",
+     "group": null,
+     "canton": "SG"
+    },
+    {
+     "subject": 83518,
+     "start": "11:40",
+     "end": "11:40",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "11:40",
+     "end": "11:41",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "11:41",
+     "end": "11:43",
+     "name": "Juillard Charles",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "JU"
+    },
+    {
+     "subject": 83518,
+     "start": "11:43",
+     "end": "11:44",
+     "name": "Herzog Eva",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83518,
+     "start": "11:44",
+     "end": "11:46",
+     "name": "Keller-Sutter Karin",
+     "role": "BR-F",
+     "group": null,
+     "canton": "SG"
+    },
+    {
+     "subject": 83518,
+     "start": "11:46",
+     "end": "11:46",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "11:46",
+     "end": "11:47",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "11:47",
+     "end": "11:49",
+     "name": "Herzog Eva",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83518,
+     "start": "11:49",
+     "end": "11:53",
+     "name": "Wasserfallen Flavia",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "11:53",
+     "end": "11:55",
+     "name": "Keller-Sutter Karin",
+     "role": "BR-F",
+     "group": null,
+     "canton": "SG"
+    },
+    {
+     "subject": 83518,
+     "start": "11:55",
+     "end": "11:55",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "11:55",
+     "end": "11:55",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "11:55",
+     "end": "11:56",
+     "name": "Herzog Eva",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83518,
+     "start": "11:56",
+     "end": "11:57",
+     "name": "Rieder Beat",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "VS"
+    },
+    {
+     "subject": 83518,
+     "start": "11:57",
+     "end": "11:58",
+     "name": "Keller-Sutter Karin",
+     "role": "BR-F",
+     "group": null,
+     "canton": "SG"
+    },
+    {
+     "subject": 83518,
+     "start": "11:58",
+     "end": "11:58",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "11:58",
+     "end": "11:59",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "11:59",
+     "end": "12:00",
+     "name": "Herzog Eva",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83518,
+     "start": "12:01",
+     "end": "12:01",
+     "name": "Herzog Eva",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83518,
+     "start": "12:01",
+     "end": "12:03",
+     "name": "Keller-Sutter Karin",
+     "role": "BR-F",
+     "group": null,
+     "canton": "SG"
+    },
+    {
+     "subject": 83518,
+     "start": "12:03",
+     "end": "12:04",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "12:05",
+     "end": "12:05",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "12:05",
+     "end": "12:07",
+     "name": "Herzog Eva",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83518,
+     "start": "12:07",
+     "end": "12:08",
+     "name": "Keller-Sutter Karin",
+     "role": "BR-F",
+     "group": null,
+     "canton": "SG"
+    },
+    {
+     "subject": 83518,
+     "start": "12:08",
+     "end": "12:08",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "12:08",
+     "end": "12:10",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "12:10",
+     "end": "12:11",
+     "name": "Herzog Eva",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83518,
+     "start": "12:11",
+     "end": "12:11",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "12:11",
+     "end": "12:12",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83518,
+     "start": "12:14",
+     "end": "12:14",
+     "name": "Herzog Eva",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83518,
+     "start": "12:18",
+     "end": "12:22",
+     "name": "Moser Tiana Angelina",
+     "role": "Mit-F",
+     "group": "GLP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83518,
+     "start": "12:22",
+     "end": "12:22",
+     "name": "Herzog Eva",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83518,
+     "start": "12:22",
+     "end": "12:23",
+     "name": "Michel Matthias",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "ZG"
+    },
+    {
+     "subject": 83518,
+     "start": "12:23",
+     "end": "12:24",
+     "name": "Gmür-Schönenberger Andrea",
+     "role": "Mit-F",
+     "group": "MITTE",
+     "canton": "LU"
+    },
+    {
+     "subject": 83518,
+     "start": "12:24",
+     "end": "12:24",
+     "name": "Germann Hannes",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SH"
+    },
+    {
+     "subject": 83518,
+     "start": "12:24",
+     "end": "12:27",
+     "name": "Keller-Sutter Karin",
+     "role": "BR-F",
+     "group": null,
+     "canton": "SG"
+    },
+    {
+     "subject": 83518,
+     "start": "12:28",
+     "end": "12:32",
+     "name": "Moser Tiana Angelina",
+     "role": "Mit-F",
+     "group": "GLP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83518,
+     "start": "12:32",
+     "end": "12:32",
+     "name": "Herzog Eva",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83518,
+     "start": "12:32",
+     "end": "12:35",
+     "name": "Keller-Sutter Karin",
+     "role": "BR-F",
+     "group": null,
+     "canton": "SG"
+    },
+    {
+     "subject": 83523,
+     "start": "12:38",
+     "end": "12:41",
+     "name": "Herzog Eva",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83523,
+     "start": "12:41",
+     "end": "12:42",
+     "name": "Keller-Sutter Karin",
+     "role": "BR-F",
+     "group": null,
+     "canton": "SG"
+    },
+    {
+     "subject": 83523,
+     "start": "12:43",
+     "end": "12:43",
+     "name": "Herzog Eva",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83523,
+     "start": "12:43",
+     "end": "12:44",
+     "name": "Keller-Sutter Karin",
+     "role": "BR-F",
+     "group": null,
+     "canton": "SG"
+    },
+    {
+     "subject": 83523,
+     "start": "12:44",
+     "end": "12:44",
+     "name": "Herzog Eva",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83523,
+     "start": "12:45",
+     "end": "12:45",
+     "name": "Hurni Baptiste",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "NE"
+    },
+    {
+     "subject": 83523,
+     "start": "12:45",
+     "end": "12:46",
+     "name": "Hurni Baptiste",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "NE"
+    },
+    {
+     "subject": 83523,
+     "start": "12:45",
+     "end": "12:46",
+     "name": "Hurni Baptiste",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "NE"
+    },
+    {
+     "subject": 83523,
+     "start": "12:46",
+     "end": "12:48",
+     "name": "Keller-Sutter Karin",
+     "role": "BR-F",
+     "group": null,
+     "canton": "SG"
+    },
+    {
+     "subject": 83523,
+     "start": "12:48",
+     "end": "12:48",
+     "name": "Herzog Eva",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83523,
+     "start": "12:49",
+     "end": "12:50",
+     "name": "Herzog Eva",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83523,
+     "start": "12:50",
+     "end": "12:51",
+     "name": "Keller-Sutter Karin",
+     "role": "BR-F",
+     "group": null,
+     "canton": "SG"
+    },
+    {
+     "subject": 83523,
+     "start": "12:52",
+     "end": "12:52",
+     "name": "Herzog Eva",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83523,
+     "start": "12:53",
+     "end": "12:53",
+     "name": "Herzog Eva",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    }
+   ]
+  }
+ },
+ "decisions": []
+}
