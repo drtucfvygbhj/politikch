@@ -2,7 +2,9 @@
 
 **Status: in force since 2026-09-24. §15 (PolitikCH+) adopted by the owner
 2026-09-27; it is dormant until articles exist, except ED-09 (claims) and ED-13
-(paywall paths), which are enforced now.** This file is the single source of truth
+(paywall paths), which are enforced now. Since 2026-12-09 PolitikCH+ and every
+paid product are paused by the owner (no payments, `LAUNCH_PLAN.md`); the rules
+stay in force unchanged.** This file is the single source of truth
 for the pre-change review and for the automated checks (`scripts/check.py`,
 `scripts/data_guard.py`, `scripts/monitor_sources.py`; configuration in
 `scripts/guardrails/config.json`). Every rule has an ID; the checks, the review
@@ -304,7 +306,7 @@ commercialisation".
 | Q11 | Decided | Private donors' names were removed from the git history on 2026-10-16 (history rewrite; every commit after the first changed its hash). GitHub Support purged the old commits and PR #2 (confirmed 2026-10-22: every old hash returns 404). The charts already show private individuals as one sum (PRIV-08). |
 | Q12 | Researched | See below (2026-09-24). |
 | Q13 | Designed away | The statistics read nothing on the device (no screen size, touch support or browser language) and store the country, plus the canton for Swiss visitors only; no city. |
-| Q15 | **Open: owner decides before Stage E** | StGB Art. 322(1) applies to every media company regardless: it must tell anyone who asks, in writing, its seat and who is responsible. Whether an online subscription publication must also name a responsible editor in a public imprint (Art. 322(2)) is unsettled; the penalty is a fine. |
+| Q15 | **Open: owner decides before Stage E** (paused with PolitikCH+ since 2026-12-09) | StGB Art. 322(1) applies to every media company regardless: it must tell anyone who asks, in writing, its seat and who is responsible. Whether an online subscription publication must also name a responsible editor in a public imprint (Art. 322(2)) is unsettled; the penalty is a fine. |
 | Q16 | Designed away | ED-14: no paid promotion of an Analysis. With ED-01, Politikch spends nothing on a campaign, so the BPR campaign disclosure duty (Art. 76c, over CHF 50,000) can't arise. |
 | Q17 | Designed away | ED-15: short text quotes with source; no full reproduction of posters, adverts or images (URG Art. 25). |
 | Q18 | Decided | Politikch declares that it follows the Swiss Press Council's code (before commercialisation). |
@@ -480,7 +482,9 @@ by the owner, with the reason recorded:
     readers how to vote" to the reference pages. Still open and **LEGAL-HIGH**:
     S1-F-01, the privacy policy doesn't name the controller. The planned fix is
     the Verein (Q19, `LAUNCH_PLAN.md` Stage B). *2026-10-16:* Q19 decided by the
-    owner; S1-F-01 closes with B7 once the Verein is founded.
+    owner; S1-F-01 closes with B7 once the Verein is founded. *2026-12-09:*
+    PolitikCH+ and every paid product paused by the owner (no payments); the
+    hidden code stays dormant behind `PAID_PRODUCT_LIVE = false`.
 
 ---
 
@@ -690,7 +694,8 @@ its articles reach conclusions. Based on evidence, they may criticise or commend
 a proposal, a party or a campaign, and may recommend how to vote. Articles
 appear in the same front page as the reference pages, clearly marked.
 
-**Status.** Dormant: no article exists and `PAID_PRODUCT_LIVE` is false. ED-09
+**Status.** **Paused by the owner on 2026-12-09** (no payments; see
+`LAUNCH_PLAN.md`, "Paused"). Dormant: no article exists and `PAID_PRODUCT_LIVE` is false. ED-09
 (the claims part) and ED-13 (the paywall paths) are enforced by `check.py` now.
 The other checks are built together with the article code (`LAUNCH_PLAN.md`
 Stage D). How to write an article, step by step: `EDITORIAL.md`.

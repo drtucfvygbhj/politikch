@@ -1,6 +1,8 @@
 # Data sources — reuse & commercial-use compliance
 
-PolitikCH is independent and plans to monetise. This file records, per source,
+PolitikCH is independent and, since 2026-12-09, takes no payments (the owner
+paused PolitikCH+ and every paid product, `LAUNCH_PLAN.md`). The commercial-use
+findings below are kept for if that changes. This file records, per source,
 **how the data is retrieved** and **whether it may be reused commercially**, so
 nothing has to be re-derived later. Verified 2026-09-18 against each source's own
 terms.

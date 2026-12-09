@@ -5,6 +5,10 @@ The binding rules are in `GUARDRAILS.md` §15 (ED-01 to ED-13); this handbook is
 how to follow them in practice. Adopted by the owner 2026-09-27. Nothing here is
 live yet: see `LAUNCH_PLAN.md`.
 
+> **Paused since 2026-12-09.** The owner set PolitikCH+ and every paid product
+> aside (no payments). This handbook is kept unchanged for when they decide to
+> switch back; see `LAUNCH_PLAN.md`, "Paused: PolitikCH+ and paid products".
+
 > Not legal advice. Where this handbook touches the law (right of reply,
 > quotation, liability), the open questions are Q15–Q19 in `GUARDRAILS.md` §10.
 
