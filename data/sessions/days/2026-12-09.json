@@ -1,0 +1,329 @@
+{
+ "_meta": {
+  "license": "LicenseRef-opendata.swiss-terms_by",
+  "licenseUrl": "https://opendata.swiss/en/terms-of-use",
+  "attribution": "Parliamentary Services of the Federal Assembly (parlament.ch)",
+  "commercialReuse": "yes, with credit",
+  "source": "Federal Assembly OData web service (ws.parlament.ch)",
+  "fetchedAt": "2026-12-09T18:48:11+00:00",
+  "probe": {
+   "transcripts": "/Date(1796836064232)/",
+   "lastVote": null,
+   "meetings": [
+    [
+     "5311",
+     "/Date(1796814843653)/"
+    ]
+   ]
+  }
+ },
+ "date": "2026-12-09",
+ "session": {
+  "id": 5216,
+  "season": "winter",
+  "year": 2026
+ },
+ "councils": {
+  "V": {
+   "agenda": [
+    {
+     "subject": 83524,
+     "meeting": 5311,
+     "items": [
+      {
+       "business": "26.9002",
+       "businessId": 20269002,
+       "title": {
+        "de": "Mitteilungen der Präsidentin",
+        "fr": "Communications de la présidente"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83525,
+     "meeting": 5311,
+     "items": [
+      {
+       "business": "26.221",
+       "businessId": 20260221,
+       "title": {
+        "de": "Bundesrat",
+        "fr": "Conseil fédéral"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83526,
+     "meeting": 5311,
+     "items": [
+      {
+       "business": "26.222",
+       "businessId": 20260222,
+       "title": {
+        "de": "Bundesrat",
+        "fr": "Conseil fédéral"
+       },
+       "note": null
+      }
+     ]
+    }
+   ],
+   "meetings": [
+    {
+     "id": 5311,
+     "begin": "08:00"
+    }
+   ],
+   "speeches": [
+    {
+     "subject": 83524,
+     "start": "08:00",
+     "end": "08:01",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83525,
+     "start": "08:01",
+     "end": "08:03",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83525,
+     "start": "08:03",
+     "end": "08:18",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83525,
+     "start": "08:18",
+     "end": "08:30",
+     "name": "Parmelin Guy",
+     "role": "BPR-M",
+     "group": null,
+     "canton": "VD"
+    },
+    {
+     "subject": 83525,
+     "start": "08:30",
+     "end": "08:30",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83525,
+     "start": "08:30",
+     "end": "08:32",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83525,
+     "start": "08:32",
+     "end": "08:37",
+     "name": "Grüter Franz",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "LU"
+    },
+    {
+     "subject": 83525,
+     "start": "08:37",
+     "end": "08:37",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83525,
+     "start": "08:37",
+     "end": "08:41",
+     "name": "Gysin Greta",
+     "role": "Mit-F",
+     "group": "GPS",
+     "canton": "TI"
+    },
+    {
+     "subject": 83525,
+     "start": "08:41",
+     "end": "08:43",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83525,
+     "start": "09:06",
+     "end": "09:07",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83525,
+     "start": "09:07",
+     "end": "09:09",
+     "name": "Grüter Franz",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "LU"
+    },
+    {
+     "subject": 83525,
+     "start": "09:09",
+     "end": "09:10",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83525,
+     "start": "09:10",
+     "end": "09:11",
+     "name": "Gysin Greta",
+     "role": "Mit-F",
+     "group": "GPS",
+     "canton": "TI"
+    },
+    {
+     "subject": 83525,
+     "start": "09:11",
+     "end": "09:12",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83525,
+     "start": "09:34",
+     "end": "09:35",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83525,
+     "start": "09:57",
+     "end": "09:57",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83525,
+     "start": "09:57",
+     "end": "10:02",
+     "name": "Chiesa Marco",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TI"
+    },
+    {
+     "subject": 83525,
+     "start": "10:03",
+     "end": "10:05",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83525,
+     "start": "10:07",
+     "end": "10:09",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83526,
+     "start": "11:00",
+     "end": "11:01",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83526,
+     "start": "11:21",
+     "end": "11:22",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83526,
+     "start": "11:22",
+     "end": "11:26",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83526,
+     "start": "11:41",
+     "end": "11:43",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83526,
+     "start": "11:45",
+     "end": "11:48",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83526,
+     "start": "11:48",
+     "end": "11:57",
+     "name": "Cassis Ignazio",
+     "role": "VPBR-M",
+     "group": null,
+     "canton": "TI"
+    },
+    {
+     "subject": 83526,
+     "start": "11:57",
+     "end": "11:58",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    }
+   ]
+  }
+ },
+ "decisions": []
+}
