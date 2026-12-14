@@ -5,7 +5,7 @@
     "attribution": "Swiss Federal Audit Office (EFK), political financing register",
     "commercialReuse": "yes",
     "source": "Federal Audit Office (EFK) — https://politikfinanzierung.efk.admin.ch",
-    "fetchedAt": "2026-12-07T14:40:13Z",
+    "fetchedAt": "2026-12-14T20:25:00Z",
     "note": "Figures are self-reported by parties and campaign committees under Swiss law (BPR/VPofi) and republished here as-is; the EFK does not guarantee their accuracy, and neither do we."
   },
   "parties": {
@@ -1405,30 +1405,25 @@
     },
     "vote-20260927-6880": {
       "pro": {
-        "totalRevenue": 5853194.67,
+        "totalRevenue": 6922059.59,
         "actorCount": 4,
         "largeDonors": [
           {
             "type": "individual",
-            "amount": 2000000.0,
-            "date": "2025-12-23"
+            "amount": 4378865.45,
+            "date": "2026-10-27"
           },
           {
             "name": "Pro Schweiz",
             "type": "organization",
             "location": "Bern",
-            "amount": 1300000.0,
-            "date": "2026-08-11"
+            "amount": 1375178.44,
+            "date": "2026-11-19"
           },
           {
             "type": "individual",
-            "amount": 1000000.0,
-            "date": "2026-09-15"
-          },
-          {
-            "type": "individual",
-            "amount": 850000.0,
-            "date": "2026-09-15"
+            "amount": 167473.5,
+            "date": "2026-08-26"
           },
           {
             "name": "Verein zur Wahrung der Schweizer Neutralität",
@@ -1456,17 +1451,12 @@
             "type": "organization",
             "location": "Bern",
             "amount": 50000.0,
-            "date": "2026-08-13"
+            "date": "2026-10-14"
           },
           {
             "type": "individual",
             "amount": 40000.0,
             "date": "2026-08-27"
-          },
-          {
-            "type": "individual",
-            "amount": 28665.42,
-            "date": "2026-07-29"
           }
         ]
       },
@@ -1504,29 +1494,29 @@
         ]
       },
       "contra": {
-        "totalRevenue": 1627946.0,
+        "totalRevenue": 1661519.68,
         "actorCount": 2,
         "largeDonors": [
           {
             "name": "Proviande",
             "type": "organization",
             "location": "Bern",
-            "amount": 600000.0,
-            "date": "2026-06-29"
+            "amount": 550000.0,
+            "date": "2026-08-21"
           },
           {
             "name": "Schweizer Milchproduzenten",
             "type": "organization",
             "location": "Bern",
             "amount": 350000.0,
-            "date": "2026-04-02"
+            "date": "2026-04-23"
           },
           {
             "name": "Gastrosuisse",
             "type": "organization",
             "location": "Zürich",
             "amount": 120000.0,
-            "date": "2026-04-02"
+            "date": "2026-04-30"
           },
           {
             "name": "BO Milch",
@@ -1536,18 +1526,18 @@
             "date": "2026-04-23"
           },
           {
+            "name": "Gallosuisse",
+            "type": "organization",
+            "location": "Zollikofen",
+            "amount": 61000.0,
+            "date": "2026-07-31"
+          },
+          {
             "name": "Vereinigung der Schweizerischen Milchindustrie",
             "type": "organization",
             "location": "Bern",
             "amount": 60000.0,
             "date": "2026-07-06"
-          },
-          {
-            "name": "Gallosuisse",
-            "type": "organization",
-            "location": "Zollikofen",
-            "amount": 58500.0,
-            "date": "2026-05-28"
           },
           {
             "name": "Prométerre",
