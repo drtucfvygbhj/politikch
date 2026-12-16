@@ -1,0 +1,5709 @@
+{
+ "_meta": {
+  "license": "LicenseRef-opendata.swiss-terms_by",
+  "licenseUrl": "https://opendata.swiss/en/terms-of-use",
+  "attribution": "Parliamentary Services of the Federal Assembly (parlament.ch)",
+  "commercialReuse": "yes, with credit",
+  "source": "Federal Assembly OData web service (ws.parlament.ch)",
+  "fetchedAt": "2026-12-16T15:54:44+00:00",
+  "probe": {
+   "transcripts": "/Date(1797440030673)/",
+   "lastVote": 39483,
+   "meetings": [
+    [
+     "5318",
+     "/Date(1797412932229)/"
+    ],
+    [
+     "5319",
+     "/Date(1797425543273)/"
+    ],
+    [
+     "5320",
+     "/Date(1797419277015)/"
+    ],
+    [
+     "5321",
+     "/Date(1797439118233)/"
+    ],
+    [
+     "5322",
+     "/Date(1797433834038)/"
+    ]
+   ]
+  }
+ },
+ "date": "2026-12-16",
+ "session": {
+  "id": 5216,
+  "season": "winter",
+  "year": 2026
+ },
+ "councils": {
+  "V": {
+   "agenda": [
+    {
+     "subject": 83684,
+     "meeting": 5318,
+     "items": [
+      {
+       "business": "26.9002",
+       "businessId": 20269002,
+       "title": {
+        "de": "Mitteilungen der Präsidentin",
+        "fr": "Communications de la présidente"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83686,
+     "meeting": 5318,
+     "items": [
+      {
+       "business": "26.205",
+       "businessId": 20260205,
+       "title": {
+        "de": "Bundesverwaltungsgericht",
+        "fr": "Tribunal administratif fédéral"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83687,
+     "meeting": 5318,
+     "items": [
+      {
+       "business": "26.211",
+       "businessId": 20260211,
+       "title": {
+        "de": "Bundesverwaltungsgericht",
+        "fr": "Tribunal administratif fédéral"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83688,
+     "meeting": 5318,
+     "items": [
+      {
+       "business": "26.209",
+       "businessId": 20260209,
+       "title": {
+        "de": "Aufsichtsbehörde über die Bundesanwaltschaft. Gesamterneuerung für die Amtsdauer 2027-2030",
+        "fr": "Autorité de surveillance du Ministère public de la Confédération. Renouvellement intégral pour la période de fonction 2027-2030"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83679,
+     "meeting": 5318,
+     "items": [
+      {
+       "business": "26.210",
+       "businessId": 20260210,
+       "title": {
+        "de": "Bundesgericht",
+        "fr": "Tribunal fédéral"
+       },
+       "note": null
+      }
+     ]
+    }
+   ],
+   "meetings": [
+    {
+     "id": 5318,
+     "begin": "08:00"
+    }
+   ],
+   "speeches": [
+    {
+     "subject": 83684,
+     "start": "08:00",
+     "end": "08:06",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83686,
+     "start": "08:06",
+     "end": "08:08",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83687,
+     "start": "08:08",
+     "end": "08:09",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83688,
+     "start": "08:09",
+     "end": "08:10",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83679,
+     "start": "08:10",
+     "end": "08:11",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83679,
+     "start": "08:11",
+     "end": "08:15",
+     "name": "Müller Leo",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "LU"
+    },
+    {
+     "subject": 83679,
+     "start": "08:15",
+     "end": "08:17",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    }
+   ]
+  },
+  "S": {
+   "agenda": [
+    {
+     "subject": 83680,
+     "meeting": 5319,
+     "items": [
+      {
+       "business": "26.9001",
+       "businessId": 20269001,
+       "title": {
+        "de": "Mitteilungen des Präsidenten",
+        "fr": "Communications du président"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83683,
+     "meeting": 5319,
+     "items": [
+      {
+       "business": "26.043",
+       "businessId": 20260043,
+       "title": {
+        "de": "Im Jahr 2025 abgeschlossene völkerrechtliche Verträge. Bericht",
+        "fr": "Traités internationaux conclus en 2025. Rapport"
+       },
+       "note": "Zweitrat - Deuxième Conseil"
+      }
+     ]
+    },
+    {
+     "subject": 83685,
+     "meeting": 5319,
+     "items": [
+      {
+       "business": "26.4340",
+       "businessId": 20264340,
+       "title": {
+        "de": "Interpellation Herzog Eva. Umsetzung von durch das Parlament noch nicht genehmigter künftiger Botschaft der internationalen Zusammenarbeit",
+        "fr": "Interpellation Herzog Eva. Mise en oeuvre du futur message sur la coopération internationale, non encore approuvé par le Parlement"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83692,
+     "meeting": 5319,
+     "items": [
+      {
+       "business": "26.067",
+       "businessId": 20260067,
+       "title": {
+        "de": "Asylmissbrauch stoppen! (Grenzschutz-Initiative). Volksinitiative",
+        "fr": "Stop aux abus de l'asile ! (initiative pour la protection des frontières). Initiative populaire"
+       },
+       "note": "Erstrat - Premier Conseil"
+      }
+     ]
+    },
+    {
+     "subject": 83695,
+     "meeting": 5319,
+     "items": [
+      {
+       "business": "25.073",
+       "businessId": 20250073,
+       "title": {
+        "de": "Schweizerisches Zivilgesetzbuch. Änderung (Erleichterte Stiefkindadoption)",
+        "fr": "Code civil suisse. Modification (Adoption facilitée de l'enfant du conjoint ou du partenaire)"
+       },
+       "note": "Differenzen - Divergences"
+      }
+     ]
+    },
+    {
+     "subject": 83698,
+     "meeting": 5319,
+     "items": [
+      {
+       "business": "26.061",
+       "businessId": 20260061,
+       "title": {
+        "de": "Rechtshilfe in Strafsachen und der dazugehörende Briefwechsel. Abkommen mit Singapur",
+        "fr": "Entraide judiciaire en matière pénale et échange de lettres y afférant. Accord avec Singapour"
+       },
+       "note": "Erstrat - Premier Conseil"
+      }
+     ]
+    },
+    {
+     "subject": 83699,
+     "meeting": 5319,
+     "items": [
+      {
+       "business": "25.080",
+       "businessId": 20250080,
+       "title": {
+        "de": "Opferhilfegesetz. Änderung",
+        "fr": "Loi sur l'aide aux victimes. Modification"
+       },
+       "note": "Zweitrat - Deuxième Conseil"
+      }
+     ]
+    },
+    {
+     "subject": 83700,
+     "meeting": 5319,
+     "items": [
+      {
+       "business": "16.498",
+       "businessId": 20160498,
+       "title": {
+        "de": "Parlamentarische Initiative Badran Jacqueline. Unterstellung der strategischen Infrastrukturen der Energiewirtschaft unter die Lex Koller",
+        "fr": "Initiative parlementaire Badran Jacqueline. Soumettre les infrastructures stratégiques du secteur énergétique à la lex Koller"
+       },
+       "note": "Differenzen - Divergences"
+      }
+     ]
+    },
+    {
+     "subject": 83701,
+     "meeting": 5319,
+     "items": [
+      {
+       "business": "25.434",
+       "businessId": 20250434,
+       "title": {
+        "de": "Parlamentarische Initiative WBK-S. Urheberrechte. Für eine klare Rechteverwertung bei Konzerten",
+        "fr": "Initiative parlementaire CSEC-E. Droits d'auteur. Pour une gestion claire des droits lors de concerts"
+       },
+       "note": "Erstrat - Premier Conseil"
+      }
+     ]
+    },
+    {
+     "subject": 83702,
+     "meeting": 5319,
+     "items": [
+      {
+       "business": "24.4507",
+       "businessId": 20244507,
+       "title": {
+        "de": "Motion FDP-Liberale Fraktion. Verschärfung der Landesverweisung für straffällige Drittstaatsangehörige",
+        "fr": "Motion groupe libéral-radical. Renforcer les expulsions de délinquants originaires d'Etats tiers"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83703,
+     "meeting": 5319,
+     "items": [
+      {
+       "business": "25.4637",
+       "businessId": 20254637,
+       "title": {
+        "de": "Motion Friedli Esther. Opfer besser schützen. Obligatorische Landesverweisung bei allen Offizialdelikten im häuslichen Bereich",
+        "fr": "Motion Friedli Esther. Mieux protéger les victimes. Pour une expulsion obligatoire des auteurs d'infractions poursuivies d'office dans le contexte domestique"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83704,
+     "meeting": 5319,
+     "items": [
+      {
+       "business": "25.3062",
+       "businessId": 20253062,
+       "title": {
+        "de": "Motion de Quattro Jacqueline. Den Begriff der Zwangskontrolle in unserer Gesetzgebung verankern",
+        "fr": "Motion de Quattro Jacqueline. Inscrire la notion de contrôle coercitif dans notre législation"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83705,
+     "meeting": 5321,
+     "items": [
+      {
+       "business": "26.042",
+       "businessId": 20260042,
+       "title": {
+        "de": "Voranschlag 2026. Nachtrag II",
+        "fr": "Budget 2026. Supplément II"
+       },
+       "note": "Differenzen - Divergences"
+      }
+     ]
+    },
+    {
+     "subject": 83706,
+     "meeting": 5321,
+     "items": [
+      {
+       "business": "25.4581",
+       "businessId": 20254581,
+       "title": {
+        "de": "Motion Wasserfallen Christian. Stopp dem Gewaltextremismus. Die vorläufige Festnahme ist auf 48 Stunden zu verlängern",
+        "fr": "Motion Wasserfallen Christian. Halte à l'extrémisme violent. L'arrestation provisoire doit être étendue à 48 heures"
+       },
+       "note": null
+      },
+      {
+       "business": "25.4711",
+       "businessId": 20254711,
+       "title": {
+        "de": "Motion Flach Beat. Weniger Bürokratie bei Mehrfachtätern ohne ordentlichen Wohnsitz- oder Aufenthaltsstatus. Effiziente Strafverfolgung ermöglichen",
+        "fr": "Motion Flach Beat. Moins de bureaucratie dans le cas des auteurs d'infractions multirécidivistes sans statut de résidence ou de séjour régulier. Permettre des poursuites pénales efficaces"
+       },
+       "note": null
+      },
+      {
+       "business": "25.4728",
+       "businessId": 20254728,
+       "title": {
+        "de": "Motion Weber Céline. Verstärkung an der Front der Strafverfolgung gegen Geldwäsche, Cybercrime und organisierte sowie grenzüberschreitende Kriminalität",
+        "fr": "Motion Weber Céline. Blanchiment d'argent, cybercriminalité et criminalité organisée et transfrontalière. Renforcer la poursuite pénale"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83708,
+     "meeting": 5321,
+     "items": [
+      {
+       "business": "25.4556",
+       "businessId": 20254556,
+       "title": {
+        "de": "Motion Maret Marianne. Rahmengesetz für den Schutz vor häuslicher Gewalt. Schutz, Prävention und Ahndung verbindlich regeln",
+        "fr": "Motion Maret Marianne. Une loi-cadre pour la protection contre la violence domestique. Pour une réglementation contraignante de la protection, de la prévention et de la répression"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83709,
+     "meeting": 5321,
+     "items": [
+      {
+       "business": "26.3522",
+       "businessId": 20263522,
+       "title": {
+        "de": "Motion SPK-N. Effizienter Umgang mit problematischen Asylsuchenden und konsequente Anwendung des Asylgesetzes",
+        "fr": "Motion CIP-N. Gestion efficace des requérants d'asile problématiques et application cohérente de la LAsi"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83710,
+     "meeting": 5321,
+     "items": [
+      {
+       "business": "25.3274",
+       "businessId": 20253274,
+       "title": {
+        "de": "Motion Riner Christoph. Fehlanreize in der Asylpolitik reduzieren",
+        "fr": "Motion Riner Christoph. Lutter contre les mauvaises incitations dans la politique d'asile"
+       },
+       "note": null
+      },
+      {
+       "business": "25.3689",
+       "businessId": 20253689,
+       "title": {
+        "de": "Motion Stark Jakob. Fehlanreize in der Asylpolitik reduzieren",
+        "fr": "Motion Stark Jakob. Lutter contre les mauvaises incitations dans la politique d'asile"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83711,
+     "meeting": 5321,
+     "items": [
+      {
+       "business": "25.4588",
+       "businessId": 20254588,
+       "title": {
+        "de": "Motion Fraktion der Schweizerischen Volkspartei. Mehr Schutz für die Bevölkerung. Wirksame Massnahmen gegen gewalttätige und kriminelle Asylsuchende",
+        "fr": "Motion groupe de l'Union démocratique du centre. Plus de protection pour la population. Des mesures efficaces contre les demandeurs d'asile violents et criminels"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83712,
+     "meeting": 5321,
+     "items": [
+      {
+       "business": "16.4151",
+       "businessId": 20164151,
+       "title": {
+        "de": "Motion CVP-Fraktion. Monitoring über die Wirkung der Umsetzung der Masseneinwanderungs-Initiative",
+        "fr": "Motion groupe PDC. Initiative \"contre l'immigration de masse\". Mettre en place un suivi de l'efficacité de la loi d'application"
+       },
+       "note": "Frist - Délai"
+      }
+     ]
+    },
+    {
+     "subject": 83714,
+     "meeting": 5321,
+     "items": [
+      {
+       "business": "24.3949",
+       "businessId": 20243949,
+       "title": {
+        "de": "Motion FDP-Liberale Fraktion. Verhinderung von Sekundärmigration",
+        "fr": "Motion groupe libéral-radical. Prévention des migrations secondaires"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83713,
+     "meeting": 5321,
+     "items": [
+      {
+       "business": "25.4889",
+       "businessId": 20254889,
+       "title": {
+        "de": "Motion Kamerzin Sidney. Modernisierung der Schweizer Gesetzgebung zur wirksamen Bekämpfung der organisierten Kriminalität",
+        "fr": "Motion Kamerzin Sidney. Moderniser la législation suisse pour lutter efficacement contre la criminalité organisée"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83716,
+     "meeting": 5321,
+     "items": [
+      {
+       "business": "26.3576",
+       "businessId": 20263576,
+       "title": {
+        "de": "Motion Stark Jakob. Beteiligung der Schweiz an Rückkehrzentren in Drittstaaten",
+        "fr": "Motion Stark Jakob. Participation de la Suisse à la création de centres de retour dans des Etats tiers"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83715,
+     "meeting": 5321,
+     "items": [
+      {
+       "business": "26.3679",
+       "businessId": 20263679,
+       "title": {
+        "de": "Motion Brüngger Severin. Asyljustiz entlasten. Vorgelagerte Zulassungsprüfung für offensichtlich aussichtslose Asylbeschwerden",
+        "fr": "Motion Brüngger Severin. Asile. Soulager le système judiciaire en écartant les recours manifestement voués à l'échec"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83717,
+     "meeting": 5321,
+     "items": [
+      {
+       "business": "26.3743",
+       "businessId": 20263743,
+       "title": {
+        "de": "Motion Z'graggen Heidi. Zuwanderungsabgabe. Ein Instrument für Kostenwahrheit und Steuerungsfähigkeit im Bereich der Migration",
+        "fr": "Motion Z'graggen Heidi. Taxe d'immigration. Un instrument pour renforcer la transparence des coûts et gérer la migration"
+       },
+       "note": null
+      },
+      {
+       "business": "26.4044",
+       "businessId": 20264044,
+       "title": {
+        "de": "Motion Caroni Andrea. Zuwanderungsabgabe. Ein liberales Instrument der Zuwanderungssteuerung",
+        "fr": "Motion Caroni Andrea. Taxe d'immigration. Un instrument libéral pour gérer l'immigration"
+       },
+       "note": null
+      }
+     ]
+    }
+   ],
+   "meetings": [
+    {
+     "id": 5319,
+     "begin": "08:30"
+    },
+    {
+     "id": 5321,
+     "begin": "15:00"
+    }
+   ],
+   "speeches": [
+    {
+     "subject": 83680,
+     "start": "08:35",
+     "end": "08:35",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83680,
+     "start": "08:35",
+     "end": "08:36",
+     "name": "Chiesa Marco",
+     "role": "Mit-M",
+     "group": null,
+     "canton": null
+    },
+    {
+     "subject": 83680,
+     "start": "08:36",
+     "end": "08:37",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83683,
+     "start": "08:39",
+     "end": "08:42",
+     "name": "Sommaruga Carlo",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "GE"
+    },
+    {
+     "subject": 83683,
+     "start": "08:43",
+     "end": "08:44",
+     "name": "Cassis Ignazio",
+     "role": "VPBR-M",
+     "group": null,
+     "canton": "TI"
+    },
+    {
+     "subject": 83683,
+     "start": "08:44",
+     "end": "08:44",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83685,
+     "start": "08:44",
+     "end": "08:45",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83685,
+     "start": "08:45",
+     "end": "08:53",
+     "name": "Herzog Eva",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83685,
+     "start": "08:53",
+     "end": "08:58",
+     "name": "Sommaruga Carlo",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "GE"
+    },
+    {
+     "subject": 83685,
+     "start": "08:58",
+     "end": "09:12",
+     "name": "Cassis Ignazio",
+     "role": "VPBR-M",
+     "group": null,
+     "canton": "TI"
+    },
+    {
+     "subject": 83685,
+     "start": "09:12",
+     "end": "09:13",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83692,
+     "start": "09:13",
+     "end": "09:27",
+     "name": "Moser Tiana Angelina",
+     "role": "Mit-F",
+     "group": "GLP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83692,
+     "start": "09:27",
+     "end": "09:39",
+     "name": "Schwander Pirmin",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SZ"
+    },
+    {
+     "subject": 83692,
+     "start": "09:39",
+     "end": "09:53",
+     "name": "Sommaruga Carlo",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "GE"
+    },
+    {
+     "subject": 83692,
+     "start": "09:53",
+     "end": "09:58",
+     "name": "Broulis Pascal",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "VD"
+    },
+    {
+     "subject": 83692,
+     "start": "09:58",
+     "end": "10:02",
+     "name": "Maillard Pierre-Yves",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "VD"
+    },
+    {
+     "subject": 83692,
+     "start": "10:02",
+     "end": "10:09",
+     "name": "Binder-Keller Marianne",
+     "role": "Mit-F",
+     "group": "MITTE",
+     "canton": "AG"
+    },
+    {
+     "subject": 83692,
+     "start": "10:09",
+     "end": "10:18",
+     "name": "Friedli Esther",
+     "role": "Mit-F",
+     "group": "SVP",
+     "canton": "SG"
+    },
+    {
+     "subject": 83692,
+     "start": "10:18",
+     "end": "10:24",
+     "name": "Z'graggen Heidi",
+     "role": "Mit-F",
+     "group": "MITTE",
+     "canton": "UR"
+    },
+    {
+     "subject": 83692,
+     "start": "10:24",
+     "end": "10:26",
+     "name": "Moser Tiana Angelina",
+     "role": "Mit-F",
+     "group": "GLP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83692,
+     "start": "10:26",
+     "end": "10:42",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83692,
+     "start": "10:42",
+     "end": "10:43",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83692,
+     "start": "10:43",
+     "end": "10:43",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83695,
+     "start": "10:44",
+     "end": "10:44",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83695,
+     "start": "10:44",
+     "end": "10:56",
+     "name": "Fässler Daniel",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "AI"
+    },
+    {
+     "subject": 83695,
+     "start": "10:56",
+     "end": "11:01",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83695,
+     "start": "11:01",
+     "end": "11:03",
+     "name": "Michel Matthias",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "ZG"
+    },
+    {
+     "subject": 83695,
+     "start": "11:03",
+     "end": "11:09",
+     "name": "Rieder Beat",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "VS"
+    },
+    {
+     "subject": 83695,
+     "start": "11:09",
+     "end": "11:10",
+     "name": "Fässler Daniel",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "AI"
+    },
+    {
+     "subject": 83695,
+     "start": "11:10",
+     "end": "11:17",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83695,
+     "start": "11:17",
+     "end": "11:17",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83698,
+     "start": "11:18",
+     "end": "11:24",
+     "name": "Sommaruga Carlo",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "GE"
+    },
+    {
+     "subject": 83698,
+     "start": "11:24",
+     "end": "11:29",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83698,
+     "start": "11:29",
+     "end": "11:29",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83699,
+     "start": "11:30",
+     "end": "11:32",
+     "name": "Caroni Andrea",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "AR"
+    },
+    {
+     "subject": 83699,
+     "start": "11:32",
+     "end": "11:35",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83699,
+     "start": "11:35",
+     "end": "11:35",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83699,
+     "start": "11:35",
+     "end": "11:37",
+     "name": "Caroni Andrea",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "AR"
+    },
+    {
+     "subject": 83699,
+     "start": "11:37",
+     "end": "11:41",
+     "name": "Schwander Pirmin",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SZ"
+    },
+    {
+     "subject": 83699,
+     "start": "11:41",
+     "end": "11:43",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83699,
+     "start": "11:44",
+     "end": "11:44",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83699,
+     "start": "11:44",
+     "end": "11:45",
+     "name": "Caroni Andrea",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "AR"
+    },
+    {
+     "subject": 83699,
+     "start": "11:45",
+     "end": "11:47",
+     "name": "Fivaz Fabien",
+     "role": "Mit-M",
+     "group": "GPS",
+     "canton": "NE"
+    },
+    {
+     "subject": 83699,
+     "start": "11:47",
+     "end": "11:48",
+     "name": "Chassot Isabelle",
+     "role": "Mit-F",
+     "group": "MITTE",
+     "canton": "FR"
+    },
+    {
+     "subject": 83699,
+     "start": "11:48",
+     "end": "11:49",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83699,
+     "start": "11:50",
+     "end": "11:50",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83699,
+     "start": "11:50",
+     "end": "11:51",
+     "name": "Caroni Andrea",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "AR"
+    },
+    {
+     "subject": 83699,
+     "start": "11:51",
+     "end": "11:52",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83699,
+     "start": "11:52",
+     "end": "11:52",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83699,
+     "start": "11:53",
+     "end": "11:53",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83699,
+     "start": "11:53",
+     "end": "11:53",
+     "name": "Caroni Andrea",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "AR"
+    },
+    {
+     "subject": 83699,
+     "start": "11:53",
+     "end": "11:54",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83699,
+     "start": "11:54",
+     "end": "11:54",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83699,
+     "start": "11:54",
+     "end": "11:55",
+     "name": "Caroni Andrea",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "AR"
+    },
+    {
+     "subject": 83699,
+     "start": "11:55",
+     "end": "11:55",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83699,
+     "start": "11:55",
+     "end": "11:56",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83700,
+     "start": "11:56",
+     "end": "11:57",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83700,
+     "start": "11:57",
+     "end": "12:00",
+     "name": "Burkart Thierry",
+     "role": "2VP-M",
+     "group": "FDP",
+     "canton": "AG"
+    },
+    {
+     "subject": 83700,
+     "start": "12:00",
+     "end": "12:01",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83700,
+     "start": "12:01",
+     "end": "12:02",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83701,
+     "start": "12:02",
+     "end": "12:08",
+     "name": "Wasserfallen Flavia",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83701,
+     "start": "12:08",
+     "end": "12:10",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83701,
+     "start": "12:10",
+     "end": "12:10",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83702,
+     "start": "12:11",
+     "end": "12:11",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83702,
+     "start": "12:11",
+     "end": "12:16",
+     "name": "Jositsch Daniel",
+     "role": "Mit-M",
+     "group": null,
+     "canton": "ZH"
+    },
+    {
+     "subject": 83702,
+     "start": "12:16",
+     "end": "12:19",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83702,
+     "start": "12:19",
+     "end": "12:21",
+     "name": "Sommaruga Carlo",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "GE"
+    },
+    {
+     "subject": 83702,
+     "start": "12:21",
+     "end": "12:25",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83703,
+     "start": "12:27",
+     "end": "12:27",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83703,
+     "start": "12:27",
+     "end": "12:31",
+     "name": "Jositsch Daniel",
+     "role": "Mit-M",
+     "group": null,
+     "canton": "ZH"
+    },
+    {
+     "subject": 83703,
+     "start": "12:31",
+     "end": "12:37",
+     "name": "Friedli Esther",
+     "role": "Mit-F",
+     "group": "SVP",
+     "canton": "SG"
+    },
+    {
+     "subject": 83703,
+     "start": "12:38",
+     "end": "12:41",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83703,
+     "start": "12:41",
+     "end": "12:42",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83704,
+     "start": "12:42",
+     "end": "12:43",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83704,
+     "start": "12:43",
+     "end": "12:47",
+     "name": "Fässler Daniel",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "AI"
+    },
+    {
+     "subject": 83704,
+     "start": "12:47",
+     "end": "12:51",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83704,
+     "start": "12:51",
+     "end": "12:55",
+     "name": "Poggia Mauro",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "GE"
+    },
+    {
+     "subject": 83704,
+     "start": "12:55",
+     "end": "12:57",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83704,
+     "start": "12:57",
+     "end": "12:59",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83705,
+     "start": "15:00",
+     "end": "15:01",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83705,
+     "start": "15:01",
+     "end": "15:01",
+     "name": "Herzog Eva",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83705,
+     "start": "15:01",
+     "end": "15:02",
+     "name": "Keller-Sutter Karin",
+     "role": "BR-F",
+     "group": null,
+     "canton": "SG"
+    },
+    {
+     "subject": 83705,
+     "start": "15:02",
+     "end": "15:03",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83706,
+     "start": "15:03",
+     "end": "15:03",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83706,
+     "start": "15:03",
+     "end": "15:05",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83706,
+     "start": "15:06",
+     "end": "15:06",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83706,
+     "start": "15:06",
+     "end": "15:06",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83708,
+     "start": "15:06",
+     "end": "15:07",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83708,
+     "start": "15:07",
+     "end": "15:11",
+     "name": "Chassot Isabelle",
+     "role": "Mit-F",
+     "group": "MITTE",
+     "canton": "FR"
+    },
+    {
+     "subject": 83708,
+     "start": "15:11",
+     "end": "15:12",
+     "name": "Maret Marianne",
+     "role": "Mit-F",
+     "group": "MITTE",
+     "canton": "VS"
+    },
+    {
+     "subject": 83708,
+     "start": "15:12",
+     "end": "15:13",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83708,
+     "start": "15:13",
+     "end": "15:14",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83709,
+     "start": "15:14",
+     "end": "15:14",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83709,
+     "start": "15:14",
+     "end": "15:20",
+     "name": "Binder-Keller Marianne",
+     "role": "Mit-F",
+     "group": "MITTE",
+     "canton": "AG"
+    },
+    {
+     "subject": 83709,
+     "start": "15:20",
+     "end": "15:21",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83709,
+     "start": "15:21",
+     "end": "15:21",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83710,
+     "start": "15:21",
+     "end": "15:22",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83710,
+     "start": "15:22",
+     "end": "15:28",
+     "name": "Fässler Daniel",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "AI"
+    },
+    {
+     "subject": 83710,
+     "start": "15:28",
+     "end": "15:33",
+     "name": "Friedli Esther",
+     "role": "Mit-F",
+     "group": "SVP",
+     "canton": "SG"
+    },
+    {
+     "subject": 83710,
+     "start": "15:33",
+     "end": "15:34",
+     "name": "Fässler Daniel",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "AI"
+    },
+    {
+     "subject": 83710,
+     "start": "15:34",
+     "end": "15:37",
+     "name": "Stark Jakob",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TG"
+    },
+    {
+     "subject": 83710,
+     "start": "15:37",
+     "end": "15:38",
+     "name": "Fässler Daniel",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "AI"
+    },
+    {
+     "subject": 83710,
+     "start": "15:38",
+     "end": "15:43",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83710,
+     "start": "15:44",
+     "end": "15:44",
+     "name": "Stark Jakob",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TG"
+    },
+    {
+     "subject": 83710,
+     "start": "15:44",
+     "end": "15:44",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83710,
+     "start": "15:44",
+     "end": "15:45",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83710,
+     "start": "15:45",
+     "end": "15:46",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83710,
+     "start": "15:46",
+     "end": "15:46",
+     "name": "Stark Jakob",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TG"
+    },
+    {
+     "subject": 83710,
+     "start": "15:47",
+     "end": "15:48",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83711,
+     "start": "15:48",
+     "end": "15:48",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83711,
+     "start": "15:50",
+     "end": "15:51",
+     "name": "Binder-Keller Marianne",
+     "role": "Mit-F",
+     "group": "MITTE",
+     "canton": "AG"
+    },
+    {
+     "subject": 83711,
+     "start": "15:51",
+     "end": "15:52",
+     "name": "Schwander Pirmin",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SZ"
+    },
+    {
+     "subject": 83711,
+     "start": "15:54",
+     "end": "15:55",
+     "name": "Zopfi Mathias",
+     "role": "Mit-M",
+     "group": "GPS",
+     "canton": "GL"
+    },
+    {
+     "subject": 83711,
+     "start": "15:55",
+     "end": "15:59",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83712,
+     "start": "16:00",
+     "end": "16:00",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83712,
+     "start": "16:00",
+     "end": "16:02",
+     "name": "Z'graggen Heidi",
+     "role": "Mit-F",
+     "group": "MITTE",
+     "canton": "UR"
+    },
+    {
+     "subject": 83712,
+     "start": "16:02",
+     "end": "16:02",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83712,
+     "start": "16:02",
+     "end": "16:02",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83714,
+     "start": "16:02",
+     "end": "16:03",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83714,
+     "start": "16:03",
+     "end": "16:06",
+     "name": "Binder-Keller Marianne",
+     "role": "Mit-F",
+     "group": "MITTE",
+     "canton": "AG"
+    },
+    {
+     "subject": 83714,
+     "start": "16:06",
+     "end": "16:09",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83714,
+     "start": "16:09",
+     "end": "16:09",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83713,
+     "start": "16:09",
+     "end": "16:10",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83713,
+     "start": "16:10",
+     "end": "16:13",
+     "name": "Chassot Isabelle",
+     "role": "Mit-F",
+     "group": "MITTE",
+     "canton": "FR"
+    },
+    {
+     "subject": 83713,
+     "start": "16:13",
+     "end": "16:14",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83713,
+     "start": "16:14",
+     "end": "16:14",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83716,
+     "start": "16:14",
+     "end": "16:15",
+     "name": "Maillard Pierre-Yves",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "VD"
+    },
+    {
+     "subject": 83716,
+     "start": "16:16",
+     "end": "16:16",
+     "name": "Stark Jakob",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TG"
+    },
+    {
+     "subject": 83715,
+     "start": "16:18",
+     "end": "16:19",
+     "name": "Brüngger Severin",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "SH"
+    },
+    {
+     "subject": 83717,
+     "start": "16:23",
+     "end": "16:25",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    }
+   ]
+  },
+  "N": {
+   "agenda": [
+    {
+     "subject": 83681,
+     "meeting": 5320,
+     "items": [
+      {
+       "business": "26.042",
+       "businessId": 20260042,
+       "title": {
+        "de": "Voranschlag 2026. Nachtrag II",
+        "fr": "Budget 2026. Supplément II"
+       },
+       "note": "Differenzen - Divergences"
+      }
+     ]
+    },
+    {
+     "subject": 83682,
+     "meeting": 5320,
+     "items": [
+      {
+       "business": "25.078",
+       "businessId": 20250078,
+       "title": {
+        "de": "Ja zur tierversuchsfreien Zukunft. Volksinitiative",
+        "fr": "Oui à un avenir sans expérimentation animale. Initiative populaire"
+       },
+       "note": "Erstrat - Premier Conseil"
+      }
+     ]
+    },
+    {
+     "subject": 83696,
+     "meeting": 5320,
+     "items": [
+      {
+       "business": "26.9002",
+       "businessId": 20269002,
+       "title": {
+        "de": "Mitteilungen der Präsidentin",
+        "fr": "Communications de la présidente"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83697,
+     "meeting": 5320,
+     "items": [
+      {
+       "business": "26.023",
+       "businessId": 20260023,
+       "title": {
+        "de": "Paket \"Stabilisierung und Weiterentwicklung der Beziehungen Schweiz-EU (Bilaterale III)\"",
+        "fr": "Paquet \"Stabilisation et développement des relations Suisse-UE (Bilatérales III)\""
+       },
+       "note": "Fortsetzung - Suite"
+      }
+     ]
+    },
+    {
+     "subject": 83707,
+     "meeting": 5322,
+     "items": [
+      {
+       "business": "26.023",
+       "businessId": 20260023,
+       "title": {
+        "de": "Paket \"Stabilisierung und Weiterentwicklung der Beziehungen Schweiz-EU (Bilaterale III)\"",
+        "fr": "Paquet \"Stabilisation et développement des relations Suisse-UE (Bilatérales III)\""
+       },
+       "note": null
+      }
+     ]
+    }
+   ],
+   "meetings": [
+    {
+     "id": 5320,
+     "begin": "08:30"
+    },
+    {
+     "id": 5322,
+     "begin": "15:00"
+    }
+   ],
+   "speeches": [
+    {
+     "subject": 83681,
+     "start": "08:26",
+     "end": "08:27",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83681,
+     "start": "08:27",
+     "end": "08:30",
+     "name": "Guggisberg Lars",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83681,
+     "start": "08:30",
+     "end": "08:30",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83681,
+     "start": "08:30",
+     "end": "08:31",
+     "name": "Keller-Sutter Karin",
+     "role": "BR-F",
+     "group": null,
+     "canton": "SG"
+    },
+    {
+     "subject": 83681,
+     "start": "08:31",
+     "end": "08:32",
+     "name": "Wyss Sarah",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83681,
+     "start": "08:32",
+     "end": "08:34",
+     "name": "Farinelli Alex",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "TI"
+    },
+    {
+     "subject": 83681,
+     "start": "08:34",
+     "end": "08:36",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83682,
+     "start": "08:36",
+     "end": "08:37",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83682,
+     "start": "08:37",
+     "end": "08:40",
+     "name": "Huber Alois",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "AG"
+    },
+    {
+     "subject": 83682,
+     "start": "08:41",
+     "end": "08:50",
+     "name": "Rosenwasser Anna",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83682,
+     "start": "08:51",
+     "end": "08:56",
+     "name": "Gantenbein Laura",
+     "role": "Mit-F",
+     "group": "GPS",
+     "canton": "SO"
+    },
+    {
+     "subject": 83682,
+     "start": "08:56",
+     "end": "08:56",
+     "name": "Hübscher Martin",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83682,
+     "start": "08:56",
+     "end": "08:57",
+     "name": "Gantenbein Laura",
+     "role": "Mit-F",
+     "group": "GPS",
+     "canton": "SO"
+    },
+    {
+     "subject": 83682,
+     "start": "08:57",
+     "end": "09:02",
+     "name": "Balmer Bettina",
+     "role": "Mit-F",
+     "group": "FDP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83682,
+     "start": "09:02",
+     "end": "09:04",
+     "name": "Locher Miriam",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BL"
+    },
+    {
+     "subject": 83682,
+     "start": "09:05",
+     "end": "09:08",
+     "name": "Brenzikofer Florence",
+     "role": "Mit-F",
+     "group": "GPS",
+     "canton": "BL"
+    },
+    {
+     "subject": 83682,
+     "start": "09:08",
+     "end": "09:12",
+     "name": "Meier Andreas",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "AG"
+    },
+    {
+     "subject": 83682,
+     "start": "09:12",
+     "end": "09:16",
+     "name": "Stämpfli Fabienne",
+     "role": "Mit-F",
+     "group": "GLP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83682,
+     "start": "09:17",
+     "end": "09:23",
+     "name": "Rüegsegger Hans Jörg",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83682,
+     "start": "09:24",
+     "end": "09:24",
+     "name": "Schneider Meret",
+     "role": "Mit-F",
+     "group": "GPS",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83682,
+     "start": "09:24",
+     "end": "09:24",
+     "name": "Rüegsegger Hans Jörg",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83682,
+     "start": "09:33",
+     "end": "09:36",
+     "name": "Reimann Lukas",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SG"
+    },
+    {
+     "subject": 83682,
+     "start": "09:36",
+     "end": "09:39",
+     "name": "Prelicz-Huber Katharina",
+     "role": "Mit-F",
+     "group": "GPS",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83682,
+     "start": "09:39",
+     "end": "09:43",
+     "name": "de Montmollin Simone",
+     "role": "Mit-F",
+     "group": "FDP",
+     "canton": "GE"
+    },
+    {
+     "subject": 83682,
+     "start": "09:43",
+     "end": "09:46",
+     "name": "Hübscher Martin",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83682,
+     "start": "09:47",
+     "end": "09:47",
+     "name": "Schneider Meret",
+     "role": "Mit-F",
+     "group": "GPS",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83682,
+     "start": "09:47",
+     "end": "09:48",
+     "name": "Hübscher Martin",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83682,
+     "start": "09:48",
+     "end": "09:51",
+     "name": "Page Pierre-André",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "FR"
+    },
+    {
+     "subject": 83682,
+     "start": "09:51",
+     "end": "09:54",
+     "name": "Schneider Meret",
+     "role": "Mit-F",
+     "group": "GPS",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83682,
+     "start": "09:54",
+     "end": "09:57",
+     "name": "Pahud Yvan",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "VD"
+    },
+    {
+     "subject": 83682,
+     "start": "09:57",
+     "end": "10:00",
+     "name": "Freymond Sylvain",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "VD"
+    },
+    {
+     "subject": 83682,
+     "start": "10:00",
+     "end": "10:03",
+     "name": "Durrer-Knobel Regina",
+     "role": "Mit-F",
+     "group": "MITTE",
+     "canton": "NW"
+    },
+    {
+     "subject": 83682,
+     "start": "10:03",
+     "end": "10:07",
+     "name": "Gafner Andreas",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83682,
+     "start": "10:07",
+     "end": "10:10",
+     "name": "Knutti Thomas",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83682,
+     "start": "10:10",
+     "end": "10:13",
+     "name": "Schläpfer Therese",
+     "role": "Mit-F",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83682,
+     "start": "10:13",
+     "end": "10:16",
+     "name": "Roduit Benjamin",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "VS"
+    },
+    {
+     "subject": 83682,
+     "start": "10:16",
+     "end": "10:19",
+     "name": "Schmaltz Anna-Béatrice",
+     "role": "Mit-F",
+     "group": "GPS",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83682,
+     "start": "10:19",
+     "end": "10:22",
+     "name": "Gartmann Walter",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SG"
+    },
+    {
+     "subject": 83682,
+     "start": "10:22",
+     "end": "10:25",
+     "name": "Rüegsegger Hans Jörg",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83682,
+     "start": "10:25",
+     "end": "10:28",
+     "name": "Quadri Lorenzo",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TI"
+    },
+    {
+     "subject": 83682,
+     "start": "10:28",
+     "end": "10:31",
+     "name": "Gugger Niklaus-Samuel",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83682,
+     "start": "10:31",
+     "end": "10:34",
+     "name": "Glur Christian",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "AG"
+    },
+    {
+     "subject": 83682,
+     "start": "10:34",
+     "end": "10:37",
+     "name": "Porchet Léonore",
+     "role": "Mit-F",
+     "group": "GPS",
+     "canton": "VD"
+    },
+    {
+     "subject": 83682,
+     "start": "10:37",
+     "end": "10:39",
+     "name": "Wyssmann Rémy",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SO"
+    },
+    {
+     "subject": 83682,
+     "start": "10:40",
+     "end": "10:49",
+     "name": "Baume-Schneider Elisabeth",
+     "role": "BR-F",
+     "group": null,
+     "canton": "JU"
+    },
+    {
+     "subject": 83682,
+     "start": "10:49",
+     "end": "10:50",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83696,
+     "start": "10:51",
+     "end": "10:52",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "10:52",
+     "end": "10:52",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "10:52",
+     "end": "11:02",
+     "name": "Molina Fabian",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83697,
+     "start": "11:03",
+     "end": "11:03",
+     "name": "Wyssmann Rémy",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SO"
+    },
+    {
+     "subject": 83697,
+     "start": "11:03",
+     "end": "11:03",
+     "name": "Molina Fabian",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83697,
+     "start": "11:04",
+     "end": "11:15",
+     "name": "Wehrli Laurent",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "VD"
+    },
+    {
+     "subject": 83697,
+     "start": "11:15",
+     "end": "11:16",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "11:16",
+     "end": "11:17",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "11:17",
+     "end": "11:18",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "11:18",
+     "end": "11:19",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "11:19",
+     "end": "11:19",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "11:19",
+     "end": "11:21",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "11:25",
+     "end": "11:26",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "11:26",
+     "end": "11:27",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "11:27",
+     "end": "11:28",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "11:30",
+     "end": "11:31",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "11:32",
+     "end": "11:33",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "11:33",
+     "end": "11:34",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "11:34",
+     "end": "11:34",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "11:34",
+     "end": "11:35",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "11:35",
+     "end": "11:35",
+     "name": "Cottier Damien",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "NE"
+    },
+    {
+     "subject": 83697,
+     "start": "11:35",
+     "end": "11:36",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "11:36",
+     "end": "11:37",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "11:37",
+     "end": "11:38",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "11:38",
+     "end": "11:40",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "11:43",
+     "end": "11:44",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "11:44",
+     "end": "11:46",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "11:47",
+     "end": "11:48",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "11:48",
+     "end": "11:49",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "11:49",
+     "end": "11:50",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "11:50",
+     "end": "11:51",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "11:51",
+     "end": "11:51",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "11:51",
+     "end": "11:53",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "11:55",
+     "end": "11:56",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "11:57",
+     "end": "12:00",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "12:03",
+     "end": "12:05",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "12:06",
+     "end": "12:07",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "12:07",
+     "end": "12:10",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "12:13",
+     "end": "12:14",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "12:15",
+     "end": "12:16",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "12:16",
+     "end": "12:17",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "12:17",
+     "end": "12:18",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "12:19",
+     "end": "12:20",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "12:20",
+     "end": "12:21",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "12:21",
+     "end": "12:22",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "12:22",
+     "end": "12:23",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "12:23",
+     "end": "12:23",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "12:23",
+     "end": "12:24",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "12:24",
+     "end": "12:25",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "12:25",
+     "end": "12:25",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "12:25",
+     "end": "12:26",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "12:26",
+     "end": "12:26",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "12:26",
+     "end": "12:27",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "12:27",
+     "end": "12:27",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "12:28",
+     "end": "12:29",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83697,
+     "start": "12:29",
+     "end": "12:36",
+     "name": "Paganini Nicolò",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "SG"
+    },
+    {
+     "subject": 83697,
+     "start": "12:36",
+     "end": "12:37",
+     "name": "Wyssmann Rémy",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SO"
+    },
+    {
+     "subject": 83697,
+     "start": "12:37",
+     "end": "12:37",
+     "name": "Paganini Nicolò",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "SG"
+    },
+    {
+     "subject": 83697,
+     "start": "12:37",
+     "end": "12:45",
+     "name": "Soldati Roberta",
+     "role": "Mit-F",
+     "group": "SVP",
+     "canton": "TI"
+    },
+    {
+     "subject": 83697,
+     "start": "12:45",
+     "end": "12:50",
+     "name": "Rutz Gregor",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83697,
+     "start": "12:50",
+     "end": "12:51",
+     "name": "Wyssmann Rémy",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SO"
+    },
+    {
+     "subject": 83697,
+     "start": "12:51",
+     "end": "12:51",
+     "name": "Rutz Gregor",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83697,
+     "start": "12:51",
+     "end": "12:51",
+     "name": "Vontobel Erich",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83697,
+     "start": "12:51",
+     "end": "12:52",
+     "name": "Rutz Gregor",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83697,
+     "start": "12:52",
+     "end": "12:53",
+     "name": "Pamini Paolo",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TI"
+    },
+    {
+     "subject": 83697,
+     "start": "12:53",
+     "end": "12:53",
+     "name": "Rutz Gregor",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83697,
+     "start": "12:53",
+     "end": "12:54",
+     "name": "Martullo-Blocher Magdalena",
+     "role": "Mit-F",
+     "group": "SVP",
+     "canton": "GR"
+    },
+    {
+     "subject": 83697,
+     "start": "12:54",
+     "end": "12:54",
+     "name": "Rutz Gregor",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83697,
+     "start": "12:54",
+     "end": "12:55",
+     "name": "Portmann Hans-Peter",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83697,
+     "start": "12:55",
+     "end": "12:56",
+     "name": "Rutz Gregor",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83697,
+     "start": "12:56",
+     "end": "12:56",
+     "name": "Egger Mike",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SG"
+    },
+    {
+     "subject": 83697,
+     "start": "12:56",
+     "end": "12:56",
+     "name": "Rutz Gregor",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83697,
+     "start": "12:56",
+     "end": "12:57",
+     "name": "Schmid Pascal",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TG"
+    },
+    {
+     "subject": 83697,
+     "start": "12:57",
+     "end": "12:57",
+     "name": "Rutz Gregor",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83697,
+     "start": "12:57",
+     "end": "12:58",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83707,
+     "start": "15:00",
+     "end": "15:00",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83707,
+     "start": "15:00",
+     "end": "15:04",
+     "name": "Tschopp Jean",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "VD"
+    },
+    {
+     "subject": 83707,
+     "start": "15:04",
+     "end": "15:04",
+     "name": "Bühler Manfred",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83707,
+     "start": "15:04",
+     "end": "15:05",
+     "name": "Tschopp Jean",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "VD"
+    },
+    {
+     "subject": 83707,
+     "start": "15:05",
+     "end": "15:08",
+     "name": "Pfister Gerhard",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "ZG"
+    },
+    {
+     "subject": 83707,
+     "start": "15:08",
+     "end": "15:13",
+     "name": "Schmid Pascal",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TG"
+    },
+    {
+     "subject": 83707,
+     "start": "15:14",
+     "end": "15:14",
+     "name": "Wyssmann Rémy",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SO"
+    },
+    {
+     "subject": 83707,
+     "start": "15:14",
+     "end": "15:14",
+     "name": "Schmid Pascal",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TG"
+    },
+    {
+     "subject": 83707,
+     "start": "15:14",
+     "end": "15:15",
+     "name": "Knutti Thomas",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83707,
+     "start": "15:15",
+     "end": "15:15",
+     "name": "Schmid Pascal",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TG"
+    },
+    {
+     "subject": 83707,
+     "start": "15:15",
+     "end": "15:16",
+     "name": "Pult Jon",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "GR"
+    },
+    {
+     "subject": 83707,
+     "start": "15:16",
+     "end": "15:16",
+     "name": "Schmid Pascal",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TG"
+    },
+    {
+     "subject": 83707,
+     "start": "15:16",
+     "end": "15:17",
+     "name": "Martullo-Blocher Magdalena",
+     "role": "Mit-F",
+     "group": "SVP",
+     "canton": "GR"
+    },
+    {
+     "subject": 83707,
+     "start": "15:17",
+     "end": "15:17",
+     "name": "Schmid Pascal",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TG"
+    },
+    {
+     "subject": 83707,
+     "start": "15:18",
+     "end": "15:27",
+     "name": "Gredig Corina",
+     "role": "Mit-F",
+     "group": "GLP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83707,
+     "start": "15:28",
+     "end": "15:28",
+     "name": "Grüter Franz",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "LU"
+    },
+    {
+     "subject": 83707,
+     "start": "15:28",
+     "end": "15:28",
+     "name": "Gredig Corina",
+     "role": "Mit-F",
+     "group": "GLP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83707,
+     "start": "15:28",
+     "end": "15:29",
+     "name": "Egger Mike",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SG"
+    },
+    {
+     "subject": 83707,
+     "start": "15:29",
+     "end": "15:29",
+     "name": "Gredig Corina",
+     "role": "Mit-F",
+     "group": "GLP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83707,
+     "start": "15:29",
+     "end": "15:30",
+     "name": "Bühler Manfred",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83707,
+     "start": "15:30",
+     "end": "15:30",
+     "name": "Gredig Corina",
+     "role": "Mit-F",
+     "group": "GLP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83707,
+     "start": "15:30",
+     "end": "15:30",
+     "name": "Schmid Pascal",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TG"
+    },
+    {
+     "subject": 83707,
+     "start": "15:30",
+     "end": "15:31",
+     "name": "Gredig Corina",
+     "role": "Mit-F",
+     "group": "GLP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83707,
+     "start": "15:31",
+     "end": "15:31",
+     "name": "Martullo-Blocher Magdalena",
+     "role": "Mit-F",
+     "group": "SVP",
+     "canton": "GR"
+    },
+    {
+     "subject": 83707,
+     "start": "15:31",
+     "end": "15:32",
+     "name": "Gredig Corina",
+     "role": "Mit-F",
+     "group": "GLP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83707,
+     "start": "15:32",
+     "end": "15:32",
+     "name": "Portmann Hans-Peter",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83707,
+     "start": "15:32",
+     "end": "15:32",
+     "name": "Gredig Corina",
+     "role": "Mit-F",
+     "group": "GLP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83707,
+     "start": "15:32",
+     "end": "15:32",
+     "name": "Rutz Gregor",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83707,
+     "start": "15:32",
+     "end": "15:33",
+     "name": "Gredig Corina",
+     "role": "Mit-F",
+     "group": "GLP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83707,
+     "start": "15:33",
+     "end": "15:33",
+     "name": "Wyssmann Rémy",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SO"
+    },
+    {
+     "subject": 83707,
+     "start": "15:33",
+     "end": "15:33",
+     "name": "Gredig Corina",
+     "role": "Mit-F",
+     "group": "GLP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83707,
+     "start": "15:33",
+     "end": "15:38",
+     "name": "Badertscher Christine",
+     "role": "Mit-F",
+     "group": "GPS",
+     "canton": "BE"
+    },
+    {
+     "subject": 83707,
+     "start": "15:38",
+     "end": "15:38",
+     "name": "Guggisberg Lars",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83707,
+     "start": "15:38",
+     "end": "15:39",
+     "name": "Badertscher Christine",
+     "role": "Mit-F",
+     "group": "GPS",
+     "canton": "BE"
+    },
+    {
+     "subject": 83707,
+     "start": "15:39",
+     "end": "15:44",
+     "name": "Mahaim Raphaël",
+     "role": "Mit-M",
+     "group": "GPS",
+     "canton": "VD"
+    },
+    {
+     "subject": 83707,
+     "start": "15:44",
+     "end": "15:45",
+     "name": "Bühler Manfred",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83707,
+     "start": "15:45",
+     "end": "15:45",
+     "name": "Mahaim Raphaël",
+     "role": "Mit-M",
+     "group": "GPS",
+     "canton": "VD"
+    },
+    {
+     "subject": 83707,
+     "start": "15:45",
+     "end": "15:49",
+     "name": "Pfister Gerhard",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "ZG"
+    },
+    {
+     "subject": 83707,
+     "start": "15:49",
+     "end": "15:55",
+     "name": "Schneider-Schneiter Elisabeth",
+     "role": "Mit-F",
+     "group": "MITTE",
+     "canton": "BL"
+    },
+    {
+     "subject": 83707,
+     "start": "15:55",
+     "end": "15:56",
+     "name": "Martullo-Blocher Magdalena",
+     "role": "Mit-F",
+     "group": "SVP",
+     "canton": "GR"
+    },
+    {
+     "subject": 83707,
+     "start": "15:56",
+     "end": "15:56",
+     "name": "Schneider-Schneiter Elisabeth",
+     "role": "Mit-F",
+     "group": "MITTE",
+     "canton": "BL"
+    },
+    {
+     "subject": 83707,
+     "start": "15:56",
+     "end": "15:57",
+     "name": "Stettler Thomas",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83707,
+     "start": "15:57",
+     "end": "15:57",
+     "name": "Schneider-Schneiter Elisabeth",
+     "role": "Mit-F",
+     "group": "MITTE",
+     "canton": "BL"
+    },
+    {
+     "subject": 83707,
+     "start": "15:57",
+     "end": "15:58",
+     "name": "Knutti Thomas",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83707,
+     "start": "15:58",
+     "end": "15:58",
+     "name": "Schneider-Schneiter Elisabeth",
+     "role": "Mit-F",
+     "group": "MITTE",
+     "canton": "BL"
+    },
+    {
+     "subject": 83707,
+     "start": "15:58",
+     "end": "15:59",
+     "name": "Schmid Pascal",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TG"
+    },
+    {
+     "subject": 83707,
+     "start": "15:59",
+     "end": "15:59",
+     "name": "Schneider-Schneiter Elisabeth",
+     "role": "Mit-F",
+     "group": "MITTE",
+     "canton": "BL"
+    },
+    {
+     "subject": 83707,
+     "start": "15:59",
+     "end": "15:59",
+     "name": "Büchel Roland Rino",
+     "role": "2VP-M",
+     "group": "SVP",
+     "canton": "SG"
+    },
+    {
+     "subject": 83707,
+     "start": "15:59",
+     "end": "15:59",
+     "name": "Schneider-Schneiter Elisabeth",
+     "role": "Mit-F",
+     "group": "MITTE",
+     "canton": "BL"
+    },
+    {
+     "subject": 83707,
+     "start": "15:59",
+     "end": "16:00",
+     "name": "Pamini Paolo",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TI"
+    },
+    {
+     "subject": 83707,
+     "start": "16:00",
+     "end": "16:00",
+     "name": "Schneider-Schneiter Elisabeth",
+     "role": "Mit-F",
+     "group": "MITTE",
+     "canton": "BL"
+    },
+    {
+     "subject": 83707,
+     "start": "16:00",
+     "end": "16:01",
+     "name": "Matter Thomas",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83707,
+     "start": "16:01",
+     "end": "16:01",
+     "name": "Schneider-Schneiter Elisabeth",
+     "role": "Mit-F",
+     "group": "MITTE",
+     "canton": "BL"
+    },
+    {
+     "subject": 83707,
+     "start": "16:01",
+     "end": "16:01",
+     "name": "Wyssmann Rémy",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SO"
+    },
+    {
+     "subject": 83707,
+     "start": "16:01",
+     "end": "16:02",
+     "name": "Schneider-Schneiter Elisabeth",
+     "role": "Mit-F",
+     "group": "MITTE",
+     "canton": "BL"
+    },
+    {
+     "subject": 83707,
+     "start": "16:05",
+     "end": "16:07",
+     "name": "Marti Samira",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BL"
+    },
+    {
+     "subject": 83707,
+     "start": "16:07",
+     "end": "16:07",
+     "name": "Fischer Benjamin",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83707,
+     "start": "16:07",
+     "end": "16:08",
+     "name": "Marti Samira",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BL"
+    },
+    {
+     "subject": 83707,
+     "start": "16:13",
+     "end": "16:13",
+     "name": "Pult Jon",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "GR"
+    },
+    {
+     "subject": 83707,
+     "start": "16:14",
+     "end": "16:14",
+     "name": "Tuena Mauro",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83707,
+     "start": "16:14",
+     "end": "16:15",
+     "name": "Pult Jon",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "GR"
+    },
+    {
+     "subject": 83707,
+     "start": "16:27",
+     "end": "16:31",
+     "name": "Pamini Paolo",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TI"
+    },
+    {
+     "subject": 83707,
+     "start": "16:31",
+     "end": "16:32",
+     "name": "Bläsi Thomas",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "GE"
+    }
+   ],
+   "votes": [
+    {
+     "id": 39473,
+     "time": "09:26",
+     "business": "26.042",
+     "businessId": 20260042,
+     "bill": 1,
+     "billTitle": {
+      "de": "Voranschlag 2026. Nachtrag II",
+      "fr": "Budget 2026. Supplément II",
+      "it": "Preventivo 2026. Aggiunta II"
+     },
+     "subject": "Eidg. Departement für Umwelt, Verkehr, Energie und Kommunikation Bundesamt für Verkehr / Einlage Bahninfrastrukturfonds",
+     "meaning": {
+      "yes": "Antrag der Mehrheit (festhalten)",
+      "no": "Antrag der Minderheit Guggisberg (= gemäss Ständerat = kein Nachtragskredit)"
+     },
+     "tally": {
+      "yes": 120,
+      "no": 64,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 24,
+       "no": 1,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 1,
+       "no": 62,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 31,
+       "no": 0,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 8,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 20,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 36,
+       "no": 1,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39478,
+     "time": "10:51",
+     "business": "25.078",
+     "businessId": 20250078,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Volksinitiative «Ja zur tierversuchsfreien Zukunft»",
+      "fr": "Arrêté fédéral relatif à l’initiative populaire «Oui à un avenir sans expérimentation animale»",
+      "it": "Decreto federale concernente l’iniziativa popolare federale «Sì a un futuro senza esperimenti sugli animali»"
+     },
+     "subject": "Art. 2",
+     "meaning": {
+      "yes": "Antrag der Mehrheit (Empfehlung zur Ablehnung der Initiative)",
+      "no": "Antrag der Minderheit Gantenbein (Empfehlung zur Annahme der Initiative)"
+     },
+     "tally": {
+      "yes": 159,
+      "no": 13,
+      "abstain": 11
+     },
+     "byParty": {
+      "SVP": {
+       "yes": 59,
+       "no": 0,
+       "abstain": 1
+      },
+      "MITTE": {
+       "yes": 30,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 0,
+       "no": 12,
+       "abstain": 8
+      },
+      "SP": {
+       "yes": 37,
+       "no": 1,
+       "abstain": 2
+      },
+      "GLP": {
+       "yes": 8,
+       "no": 0,
+       "abstain": 0
+      },
+      "FDP": {
+       "yes": 25,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39392,
+     "time": "11:16",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": "Anhang 3 - Bundesgesetz über die Beiträge der Schweiz zur Stärkung der Kohäsion in Europa Art. 1",
+     "meaning": {
+      "yes": "Antrag der Mehrheit",
+      "no": "Antrag der Minderheit Haab"
+     },
+     "tally": {
+      "yes": 96,
+      "no": 95,
+      "abstain": 1
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 0,
+       "no": 26,
+       "abstain": 1
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 63,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 25,
+       "no": 6,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 10,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 21,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 40,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39393,
+     "time": "11:17",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": "Anhang 3 - Bundesgesetz über die Beiträge der Schweiz zur Stärkung der Kohäsion in Europa Art. 2 Abs. 3 Bst. b",
+     "meaning": {
+      "yes": "Antrag der Mehrheit",
+      "no": "Antrag der Minderheit Rüegger"
+     },
+     "tally": {
+      "yes": 128,
+      "no": 64,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 27,
+       "no": 0,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 64,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 31,
+       "no": 0,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 21,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 40,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39394,
+     "time": "11:18",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": "Anhang 3 - Bundesgesetz über die Beiträge der Schweiz zur Stärkung der Kohäsion in Europa Art. 3a",
+     "meaning": {
+      "yes": "Annahme des Antrages Wyssmann Nr. 16",
+      "no": "Ablehnung des Antrages"
+     },
+     "tally": {
+      "yes": 64,
+      "no": 130,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 0,
+       "no": 27,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 64,
+       "no": 0,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 0,
+       "no": 31,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 0,
+       "no": 9,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 0,
+       "no": 22,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 0,
+       "no": 41,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39395,
+     "time": "11:19",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": "Anhang 3 - Bundesgesetz über die Beiträge der Schweiz zur Stärkung der Kohäsion in Europa Art. 3b",
+     "meaning": {
+      "yes": "Annahme des Antrages Fehr Düsel Nr. 21",
+      "no": "Ablehnung des Antrages"
+     },
+     "tally": {
+      "yes": 64,
+      "no": 130,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 0,
+       "no": 27,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 64,
+       "no": 0,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 0,
+       "no": 31,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 0,
+       "no": 9,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 0,
+       "no": 22,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 0,
+       "no": 41,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39396,
+     "time": "11:20",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": "Anhang 3 - Bundesgesetz über die Beiträge der Schweiz zur Stärkung der Kohäsion in Europa Art. 9 Abs. 2",
+     "meaning": {
+      "yes": "Antrag der Mehrheit",
+      "no": "Antrag der Minderheit Rüegger"
+     },
+     "tally": {
+      "yes": 115,
+      "no": 79,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 19,
+       "no": 8,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 64,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 24,
+       "no": 7,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39399,
+     "time": "11:21",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": "Anhang 6 - Bundesgesetz über die Mitwirkung der Kantone an der Aussenpolitik des Bundes Art. 5a Abs. 1 - 3",
+     "meaning": {
+      "yes": "Antrag der Mehrheit der SPK und der Minderheit Rutz Gregor",
+      "no": "Antrag der Minderheit Weber der SPK"
+     },
+     "tally": {
+      "yes": 118,
+      "no": 74,
+      "abstain": 1
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 27,
+       "no": 0,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 63,
+       "no": 0,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 28,
+       "no": 2,
+       "abstain": 1
+      },
+      "GLP": {
+       "yes": 0,
+       "no": 9,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 0,
+       "no": 22,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 0,
+       "no": 41,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39400,
+     "time": "11:22",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": "Anhang 6 - Bundesgesetz über die Mitwirkung der Kantone an der Aussenpolitik des Bundes Art. 5a Abs. 1 - 3",
+     "meaning": {
+      "yes": "Antrag der Mehrheit der APK",
+      "no": "Antrag der Mehrheit SPK und der Minderheit Rutz Gregor"
+     },
+     "tally": {
+      "yes": 101,
+      "no": 91,
+      "abstain": 2
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 16,
+       "no": 10,
+       "abstain": 1
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 64,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 13,
+       "no": 17,
+       "abstain": 1
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39401,
+     "time": "11:24",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": "Anhang 6 - Bundesgesetz über die Mitwirkung der Kantone an der Aussenpolitik des Bundes Art. 5a Abs. 4",
+     "meaning": {
+      "yes": "Antrag der Mehrheit der SPK",
+      "no": "Antrag der Minderheit Rutz Gregor"
+     },
+     "tally": {
+      "yes": 94,
+      "no": 101,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 0,
+       "no": 27,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 65,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 22,
+       "no": 9,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39402,
+     "time": "11:24",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": "Anhang 6 - Bundesgesetz über die Mitwirkung der Kantone an der Aussenpolitik des Bundes Art. 5a Abs. 4",
+     "meaning": {
+      "yes": "Antrag der Mehrheit der APK und der Minderheit Weber der SPK",
+      "no": "Antrag der Minderheit Rutz Gregor"
+     },
+     "tally": {
+      "yes": 102,
+      "no": 93,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 16,
+       "no": 11,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 65,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 14,
+       "no": 17,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39403,
+     "time": "11:25",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": "Anhang 6 - Bundesgesetz über die Mitwirkung der Kantone an der Aussenpolitik des Bundes Art. 5a Abs. 5",
+     "meaning": {
+      "yes": "Antrag der Mehrheit der APK und der Minderheit Weber",
+      "no": "Antrag der Mehrheit der SPK und der Minderheit Rutz Gregor"
+     },
+     "tally": {
+      "yes": 99,
+      "no": 96,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 13,
+       "no": 14,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 65,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 14,
+       "no": 17,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39404,
+     "time": "11:26",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": "Anhang 6 - Ziff. 2 Parlamentsgesetz Art. 64 Abs. 3",
+     "meaning": {
+      "yes": "Antrag der Mehrheit der APK und der Mehrheit der SPK",
+      "no": "Antrag der Minderheit Büchel Roland und der Minderheit Soldati der SPK"
+     },
+     "tally": {
+      "yes": 124,
+      "no": 68,
+      "abstain": 2
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 23,
+       "no": 4,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 64,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 29,
+       "no": 0,
+       "abstain": 2
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39405,
+     "time": "11:27",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": "Anhang 6 - Ziff. 2 Parlamentsgesetz Art. 152 Abs. 3quater",
+     "meaning": {
+      "yes": "Annahme des Antrages Knutti Nr. 14",
+      "no": "Ablehnung des Antrages"
+     },
+     "tally": {
+      "yes": 65,
+      "no": 130,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 0,
+       "no": 27,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 65,
+       "no": 0,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 0,
+       "no": 31,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 0,
+       "no": 9,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 0,
+       "no": 22,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 0,
+       "no": 41,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39406,
+     "time": "11:28",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": "Anhang 6 - Ziff. 2 Parlamentsgesetz Art. 152b Abs. 2",
+     "meaning": {
+      "yes": "Antrag der APK und der Mehrheit der SPK",
+      "no": "Antrag der Minderheit Fischer Benjamin der SPK"
+     },
+     "tally": {
+      "yes": 128,
+      "no": 66,
+      "abstain": 1
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 26,
+       "no": 0,
+       "abstain": 1
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 65,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 30,
+       "no": 1,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39407,
+     "time": "11:29",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": "Anhang 6 - Ziff. 2 Parlamentsgesetz Art. 152b Abs. 6",
+     "meaning": {
+      "yes": "Annahme des Antrages Wyssmann Nr. 4",
+      "no": "Ablehnung des Antrages"
+     },
+     "tally": {
+      "yes": 65,
+      "no": 130,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 0,
+       "no": 27,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 65,
+       "no": 0,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 0,
+       "no": 31,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 0,
+       "no": 9,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 0,
+       "no": 22,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 0,
+       "no": 41,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39408,
+     "time": "11:29",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": "Anhang 6 - Ziff. 2 Parlamentsgesetz Art. 152b Abs. 7",
+     "meaning": {
+      "yes": "Annahme des Antrages Wyssmann Nr. 10",
+      "no": "Ablehnung des Antrages"
+     },
+     "tally": {
+      "yes": 65,
+      "no": 130,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 0,
+       "no": 27,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 65,
+       "no": 0,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 0,
+       "no": 31,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 0,
+       "no": 9,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 0,
+       "no": 22,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 0,
+       "no": 41,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39409,
+     "time": "11:30",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": "Anhang 6 - Ziff. 2 Parlamentsgesetz Art. 152b Abs. 8",
+     "meaning": {
+      "yes": "Annahme des Antrtages Bischof Edgar Nr. 5",
+      "no": "Ablehnung des Antrages"
+     },
+     "tally": {
+      "yes": 65,
+      "no": 130,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 0,
+       "no": 27,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 65,
+       "no": 0,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 0,
+       "no": 31,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 0,
+       "no": 9,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 0,
+       "no": 22,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 0,
+       "no": 41,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39410,
+     "time": "11:31",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": "Anhang 6 - Ziff. 2 Parlamentsgesetz Art. 152c Abs. 1bis",
+     "meaning": {
+      "yes": "Annahme des Antrages Gafner Nr. 18",
+      "no": "Ablehnung des Antrages"
+     },
+     "tally": {
+      "yes": 80,
+      "no": 113,
+      "abstain": 2
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 0,
+       "no": 27,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 65,
+       "no": 0,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 15,
+       "no": 14,
+       "abstain": 2
+      },
+      "GLP": {
+       "yes": 0,
+       "no": 9,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 0,
+       "no": 22,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 0,
+       "no": 41,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39411,
+     "time": "11:32",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": "Anhang 6 - Ziff. 2 Parlamentsgesetz Art. 152c Abs. 4",
+     "meaning": {
+      "yes": "Annahme des Antrages Bischof Edgar Nr. 6",
+      "no": "Ablehnung des Antrages"
+     },
+     "tally": {
+      "yes": 65,
+      "no": 129,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 0,
+       "no": 27,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 65,
+       "no": 0,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 0,
+       "no": 31,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 0,
+       "no": 22,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 0,
+       "no": 41,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 0,
+       "no": 8,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39412,
+     "time": "11:32",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": "Anhang 6 - Ziff. 2 Parlamentsgesetz Art. 152c Abs. 5",
+     "meaning": {
+      "yes": "Annahme des Antrages Wyssmann Nr. 8",
+      "no": "Ablehnung des Antrages"
+     },
+     "tally": {
+      "yes": 65,
+      "no": 130,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 0,
+       "no": 27,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 65,
+       "no": 0,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 0,
+       "no": 31,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 0,
+       "no": 9,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 0,
+       "no": 22,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 0,
+       "no": 41,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39413,
+     "time": "11:33",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": "Anhang 6 - Ziff. 3 Regierungs- und Verwaltungsorganisationsgesetz Art. 7",
+     "meaning": {
+      "yes": "Annahme des Antrages Bürgi Roman Nr. 11",
+      "no": "Ablehnung des Antrages"
+     },
+     "tally": {
+      "yes": 76,
+      "no": 117,
+      "abstain": 1
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 0,
+       "no": 26,
+       "abstain": 1
+      },
+      "SVP": {
+       "yes": 65,
+       "no": 0,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 11,
+       "no": 19,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 0,
+       "no": 9,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 0,
+       "no": 22,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 0,
+       "no": 41,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39414,
+     "time": "11:34",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": "Anhang 6 - Ziff. 3 Regierungs- und Verwaltungsorganisationsgesetz Art. 7a Abs. 5",
+     "meaning": {
+      "yes": "Antrag der APK und der SPK",
+      "no": "Antrag Wyssmann Nr. 13"
+     },
+     "tally": {
+      "yes": 100,
+      "no": 93,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 17,
+       "no": 10,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 3,
+       "no": 60,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 9,
+       "no": 22,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 21,
+       "no": 1,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39415,
+     "time": "11:34",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": "Anhang 6 - Ziff. 3 Regierungs- und Verwaltungsorganisationsgesetz Art. 7abis",
+     "meaning": {
+      "yes": "Antrag der Mehrheit",
+      "no": "Antrag der Minderheit Page"
+     },
+     "tally": {
+      "yes": 128,
+      "no": 66,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 26,
+       "no": 1,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 65,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 30,
+       "no": 0,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39479,
+     "time": "11:36",
+     "business": "00.000",
+     "businessId": 1,
+     "bill": null,
+     "billTitle": {
+      "de": "Ordnungsantrag",
+      "fr": "Motion d'ordre",
+      "it": "(Italienisch:) Ordnungsantrag"
+     },
+     "subject": null,
+     "meaning": {
+      "yes": "",
+      "no": ""
+     },
+     "tally": {
+      "yes": 193,
+      "no": 0,
+      "abstain": 1
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 27,
+       "no": 0,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 65,
+       "no": 0,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 30,
+       "no": 0,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 21,
+       "no": 0,
+       "abstain": 1
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39467,
+     "time": "11:37",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": "Art. 7a Abs. 5",
+     "meaning": {
+      "yes": "Annahme des Antrages Nr. 13",
+      "no": "Ablehnung des Antrages"
+     },
+     "tally": {
+      "yes": 113,
+      "no": 82,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 23,
+       "no": 4,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 65,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 18,
+       "no": 13,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39416,
+     "time": "11:38",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": "Anhang 6 - Ziff. 3 Regierungs- und Verwaltungsorganisationsgesetz Art. 40a Abs. 3",
+     "meaning": {
+      "yes": "Antrag der Mehrheit der APK und der Mehrheit der SPK",
+      "no": "Antrag der Minderheit Rutz Gregor und der Minderheit Fischer Benjamin"
+     },
+     "tally": {
+      "yes": 129,
+      "no": 64,
+      "abstain": 1
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 26,
+       "no": 0,
+       "abstain": 1
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 64,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 31,
+       "no": 0,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39417,
+     "time": "11:40",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": "Anhang 6 - Ziff. 6 Eisenbahngesetz Art. 9b Abs. 4, 4bis und 4ter",
+     "meaning": {
+      "yes": "Antrag der Mehrheit der APK und der Mehrheit der KVF",
+      "no": "Antrag der Minderheit II Imark der KVF"
+     },
+     "tally": {
+      "yes": 130,
+      "no": 65,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 27,
+       "no": 0,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 65,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 31,
+       "no": 0,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39418,
+     "time": "11:41",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": "Anhang 6 - Ziff. 6 Eisenbahngesetz Art. 9b Abs. 4, 4bis und 4ter",
+     "meaning": {
+      "yes": "Antrag der Mehrheit der APK und der Mehrheit der KVF",
+      "no": "Antrag der Minderheit Haab und der Minderheit I Giezendanner der KVF"
+     },
+     "tally": {
+      "yes": 129,
+      "no": 65,
+      "abstain": 1
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 27,
+       "no": 0,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 65,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 30,
+       "no": 0,
+       "abstain": 1
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39419,
+     "time": "11:42",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": "Anhang 6 - Ziff. 6 Eisenbahngesetz Art. 9b Abs. 5",
+     "meaning": {
+      "yes": "Antrag der Mehrheit der APK und der Mehrheit der KVF",
+      "no": "Antrag der Minderheit II Haab und der Minderheit II Imark der KVF"
+     },
+     "tally": {
+      "yes": 130,
+      "no": 65,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 27,
+       "no": 0,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 65,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 31,
+       "no": 0,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39420,
+     "time": "11:43",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": "Anhang 6 - Ziff. 6 Eisenbahngesetz Art. 9b Abs. 5",
+     "meaning": {
+      "yes": "Antrag der Mehrheit der APK und der Mehrheit der KVF",
+      "no": "Antrag der Minderheit I Haab und der Minderheit I Giezendanner"
+     },
+     "tally": {
+      "yes": 128,
+      "no": 65,
+      "abstain": 2
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 27,
+       "no": 0,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 65,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 29,
+       "no": 0,
+       "abstain": 2
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39421,
+     "time": "11:44",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": "Anhang 6 - Ziff. 6 Eisenbahngesetz Art. 40ater Abs. 2bis",
+     "meaning": {
+      "yes": "Antrag der Mehrheit der APK und der Mehrheit der KVF",
+      "no": "Antrag der Minderheit Haab und der Minderheit Schnyder Markus der KVF"
+     },
+     "tally": {
+      "yes": 129,
+      "no": 65,
+      "abstain": 1
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 27,
+       "no": 0,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 65,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 30,
+       "no": 0,
+       "abstain": 1
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39422,
+     "time": "11:46",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": "Anhang 6 - Ziff. 7 Personenbeförderungsgesetz Art. 6 Abs. 6",
+     "meaning": {
+      "yes": "Antrag der Mehrheit der APK und der Minderheit I Candinas der KVF",
+      "no": "Antrag der Mehrheit der KVF"
+     },
+     "tally": {
+      "yes": 120,
+      "no": 74,
+      "abstain": 1
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 27,
+       "no": 0,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 65,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 30,
+       "no": 0,
+       "abstain": 1
+      },
+      "GLP": {
+       "yes": 0,
+       "no": 9,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39423,
+     "time": "11:47",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": "Anhang 6 - Ziff. 7 Personenbeförderungsgesetz Art. 6 Abs. 6",
+     "meaning": {
+      "yes": "Antrag der Mehrheit der APK und der Minderheit I Candinas der KVF",
+      "no": "Antrag der Minderheit Büchel Roland und der Minderheit II Quadri der KVF"
+     },
+     "tally": {
+      "yes": 123,
+      "no": 71,
+      "abstain": 1
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 26,
+       "no": 0,
+       "abstain": 1
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 65,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 25,
+       "no": 6,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39424,
+     "time": "11:48",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": "Anhang 6 - Ziff. 7 Personenbeförderungsgesetz Art. 9 Abs. 2 Bst. e",
+     "meaning": {
+      "yes": "Antrag der APK und der Minderheit Candinas der KVF",
+      "no": "Antrag der Mehrheit der KVF"
+     },
+     "tally": {
+      "yes": 64,
+      "no": 131,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 27,
+       "no": 0,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 65,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 28,
+       "no": 3,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 0,
+       "no": 22,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 0,
+       "no": 41,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39425,
+     "time": "11:49",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": "Anhang 6 - Ziff. 7 Personenbeförderungsgesetz Art. 9a Abs. 1 und 2",
+     "meaning": {
+      "yes": "Antrag der Mehrheit der APK und der Mehrheit der KVF",
+      "no": "Antrag der Minderheit Haab und der Minderheit I Sollberger der KVF"
+     },
+     "tally": {
+      "yes": 130,
+      "no": 65,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 27,
+       "no": 0,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 65,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 31,
+       "no": 0,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39426,
+     "time": "11:50",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": "Anhang 6 - Ziff. 7 Personenbeförderungsgesetz Art. 31c Abs. 1 und 1bis und Art. 31d",
+     "meaning": {
+      "yes": "Antrag der Mehrheit der APK und der Mehrheit der KVF",
+      "no": "Antrag der Minderheit Büchel Roland und der Minderheit Tuena der KVF"
+     },
+     "tally": {
+      "yes": 130,
+      "no": 65,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 27,
+       "no": 0,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 65,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 31,
+       "no": 0,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39427,
+     "time": "11:51",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": "Anhang 6 - Ziff. 7 Personenbeförderungsgesetz Art. 32a Abs. 1",
+     "meaning": {
+      "yes": "Antrag der Mehrheit der APK und der Mehrheitt der KVF",
+      "no": "Antrag der Minderheit Haab und der Minderheit Umbricht Pieren der KVF"
+     },
+     "tally": {
+      "yes": 124,
+      "no": 71,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 27,
+       "no": 0,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 65,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 25,
+       "no": 6,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39428,
+     "time": "11:52",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": "Anhang 6 - Ziff. 8 Luftfahrtgesetz Rückweisung",
+     "meaning": {
+      "yes": "Antrag der Mehrheit der APK und Antrag der KVF (keine Rückweisung)",
+      "no": "Antrag der Minderheit Büchel Roland (Rückweisung an BR)"
+     },
+     "tally": {
+      "yes": 130,
+      "no": 64,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 27,
+       "no": 0,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 64,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 31,
+       "no": 0,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39429,
+     "time": "11:53",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": "Art. 1 Abs. 1 Bst. e - g",
+     "meaning": {
+      "yes": "Antrag der Mehrheit der APK und der Mehrheit der KVF",
+      "no": "Antrag der Minderheit Haab und der Minderheit Giezendanner der KVF"
+     },
+     "tally": {
+      "yes": 123,
+      "no": 71,
+      "abstain": 1
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 26,
+       "no": 1,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 65,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 25,
+       "no": 5,
+       "abstain": 1
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    }
+   ]
+  }
+ },
+ "decisions": [
+  {
+   "council": "N",
+   "business": "26.042",
+   "businessId": 20260042,
+   "bill": 1,
+   "text": {
+    "de": "Abweichung",
+    "fr": "Divergences",
+    "it": "Deroga"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.023",
+   "businessId": 20260023,
+   "bill": 1,
+   "text": {
+    "de": "Fortsetzung",
+    "fr": "Suite",
+    "it": "Continuazione"
+   }
+  }
+ ]
+}
