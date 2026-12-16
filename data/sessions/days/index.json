@@ -182,7 +182,7 @@
     "season": "winter",
     "year": 2026
    },
-   "fetchedAt": "2026-12-16T15:54:44+00:00",
+   "fetchedAt": "2026-12-16T23:00:17+00:00",
    "counts": {
     "V": {
      "items": 5,
@@ -191,19 +191,19 @@
      "votes": 0
     },
     "S": {
-     "items": 28,
-     "debated": 28,
-     "speeches": 130,
+     "items": 58,
+     "debated": 58,
+     "speeches": 233,
      "votes": 0
     },
     "N": {
-     "items": 5,
-     "debated": 5,
-     "speeches": 184,
-     "votes": 40
+     "items": 9,
+     "debated": 9,
+     "speeches": 289,
+     "votes": 80
     }
    },
-   "decisions": 2
+   "decisions": 10
   }
  ]
 }

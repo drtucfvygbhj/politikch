@@ -5,10 +5,10 @@
   "attribution": "Parliamentary Services of the Federal Assembly (parlament.ch)",
   "commercialReuse": "yes, with credit",
   "source": "Federal Assembly OData web service (ws.parlament.ch)",
-  "fetchedAt": "2026-12-16T15:54:44+00:00",
+  "fetchedAt": "2026-12-16T23:00:17+00:00",
   "probe": {
-   "transcripts": "/Date(1797440030673)/",
-   "lastVote": 39483,
+   "transcripts": "/Date(1797458628949)/",
+   "lastVote": 39493,
    "meetings": [
     [
      "5318",
@@ -24,11 +24,11 @@
     ],
     [
      "5321",
-     "/Date(1797439118233)/"
+     "/Date(1797449724001)/"
     ],
     [
      "5322",
-     "/Date(1797433834038)/"
+     "/Date(1797451822686)/"
     ]
    ]
   }
@@ -545,7 +545,22 @@
         "de": "Motion Stark Jakob. Beteiligung der Schweiz an Rückkehrzentren in Drittstaaten",
         "fr": "Motion Stark Jakob. Participation de la Suisse à la création de centres de retour dans des Etats tiers"
        },
-       "note": null
+       "note": "Ordnungsantrag - Motion d'ordre"
+      }
+     ]
+    },
+    {
+     "subject": 83721,
+     "meeting": 5321,
+     "items": [
+      {
+       "business": "26.3639",
+       "businessId": 20263639,
+       "title": {
+        "de": "Motion Müller Damian. Schutz ja - aber temporär. Paradigmenwechsel in der Schweizer Asylpolitik nach dänischem Vorbild",
+        "fr": "Motion Müller Damian. S'inspirer du modèle danois pour changer de paradigme dans la politique d'asile. Oui à une protection, mais temporaire"
+       },
+       "note": "Ordnungsantrag - Motion d'ordre"
       }
      ]
     },
@@ -560,7 +575,7 @@
         "de": "Motion Brüngger Severin. Asyljustiz entlasten. Vorgelagerte Zulassungsprüfung für offensichtlich aussichtslose Asylbeschwerden",
         "fr": "Motion Brüngger Severin. Asile. Soulager le système judiciaire en écartant les recours manifestement voués à l'échec"
        },
-       "note": null
+       "note": "Ordnungsantrag - Motion d'ordre"
       }
      ]
     },
@@ -583,6 +598,443 @@
        "title": {
         "de": "Motion Caroni Andrea. Zuwanderungsabgabe. Ein liberales Instrument der Zuwanderungssteuerung",
         "fr": "Motion Caroni Andrea. Taxe d'immigration. Un instrument libéral pour gérer l'immigration"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83718,
+     "meeting": 5321,
+     "items": [
+      {
+       "business": "26.3899",
+       "businessId": 20263899,
+       "title": {
+        "de": "Motion Binder-Keller Marianne. Barrieren abbauen. Zeitgemässe Bildung ermöglichen",
+        "fr": "Motion Binder-Keller Marianne. Suppression de barrières pour permettre une éducation adaptée à notre époque"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83719,
+     "meeting": 5321,
+     "items": [
+      {
+       "business": "26.4255",
+       "businessId": 20264255,
+       "title": {
+        "de": "Motion Müller Damian. Verbrechen darf sich nicht lohnen. Kriminelle Vermögenswerte rascher sichern und wirksamer einziehen",
+        "fr": "Motion Müller Damian. Le crime ne doit pas payer. Mettre en sûreté plus rapidement et confisquer plus efficacement les avoirs d'origine criminelle"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83728,
+     "meeting": 5321,
+     "items": [
+      {
+       "business": "26.4256",
+       "businessId": 20264256,
+       "title": {
+        "de": "Motion Müller Damian. Organisierte Kriminalität erkennen. Behördenübergreifenden Informationsaustausch und nationales Lagebild ermöglichen",
+        "fr": "Motion Müller Damian. Identifier la criminalité organisée. Permettre l'échange d'informations entre autorités et l'établissement d'une vue d'ensemble au niveau national"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83720,
+     "meeting": 5321,
+     "items": [
+      {
+       "business": "26.4288",
+       "businessId": 20264288,
+       "title": {
+        "de": "Motion Müller Damian. Moderne Strafverfolgung ermöglichen. Klare Rechtsgrundlagen für KI und automatisierte Datenanalysen schaffen",
+        "fr": "Motion Müller Damian. Faire entrer la poursuite pénale dans la modernité. Créer des bases légales claires pour le recours à l'IA et les analyses de données automatisées"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83722,
+     "meeting": 5321,
+     "items": [
+      {
+       "business": "26.4401",
+       "businessId": 20264401,
+       "title": {
+        "de": "Motion Regazzi Fabio. KI-Systeme zur Erstellung von Kinderpornografie nicht tolerieren",
+        "fr": "Motion Regazzi Fabio. Interdire les systèmes d'intelligence artificielle destinés à la génération de contenus pédopornographiques",
+        "it": "Mozione Regazzi Fabio. Non tollerare i sistemi di IA volti a generare materiale pedopornografico"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83729,
+     "meeting": 5321,
+     "items": [
+      {
+       "business": "26.4406",
+       "businessId": 20264406,
+       "title": {
+        "de": "Motion Moser Tiana Angelina. Nachhaltige Erwerbstätigkeit von Flüchtlingen zusammen mit der Wirtschaft stärken",
+        "fr": "Motion Moser Tiana Angelina. Renforcer la durabilité de l'activité lucrative des réfugiés en partenariat avec les entreprises"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83723,
+     "meeting": 5321,
+     "items": [
+      {
+       "business": "26.4476",
+       "businessId": 20264476,
+       "title": {
+        "de": "Motion Binder-Keller Marianne. Schutz der Demokratie vor den Risiken künstlicher Intelligenz",
+        "fr": "Motion Binder-Keller Marianne. Protection de la démocratie contre les risques de l'intelligence artificielle"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83725,
+     "meeting": 5321,
+     "items": [
+      {
+       "business": "26.4550",
+       "businessId": 20264550,
+       "title": {
+        "de": "Motion Regazzi Fabio. Schutzstatus S. Finanzielle Unterstützung gewährleisten, ohne Kantone und Gemeinden zu belasten",
+        "fr": "Motion Regazzi Fabio. Statut S. Garantir le soutien financier sans pénaliser les cantons et les communes",
+        "it": "Mozione Regazzi Fabio. Statuto S. Garantire il sostegno finanziario senza penalizzare Cantoni e Comuni"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83726,
+     "meeting": 5321,
+     "items": [
+      {
+       "business": "26.3892",
+       "businessId": 20263892,
+       "title": {
+        "de": "Postulat Fässler Daniel. Dem unverhältnismässig grossen Familiennachzug aus Drittstaaten sind Grenzen zu setzen",
+        "fr": "Postulat Fässler Daniel. Limiter le nombre disproportionné de migrants qui arrivent d'Etats tiers par le biais du regroupement familial"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83727,
+     "meeting": 5321,
+     "items": [
+      {
+       "business": "26.3658",
+       "businessId": 20263658,
+       "title": {
+        "de": "Postulat Gapany Johanna. Deepfakes. Widerstandsfähigkeit der Gesellschaft gegenüber synthetischen Inhalten stärken",
+        "fr": "Postulat Gapany Johanna. Hypertrucages (deepfakes). Renforcer la résilience de la société face aux contenus synthétiques"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83732,
+     "meeting": 5321,
+     "items": [
+      {
+       "business": "26.4704",
+       "businessId": 20264704,
+       "title": {
+        "de": "Postulat SPK-S. Schutz der kognitiven Integrität. Rechtsanpassung notwendig?",
+        "fr": "Postulat CIP-E. Protection de l'intégrité cognitive. Nécessité d'adapter le cadre légal ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83730,
+     "meeting": 5321,
+     "items": [
+      {
+       "business": "26.4173",
+       "businessId": 20264173,
+       "title": {
+        "de": "Postulat Broulis Pascal. Dublin-Überstellungen nach Italien. Wiederaufnahme sicherstellen, Pendenzen abbauen und Lehren aus der Vergangenheit ziehen",
+        "fr": "Postulat Broulis Pascal. Transferts au titre du règlement de Dublin vers l'Italie. Garantir la reprise, résorber l'arriéré et tirer les leçons de l'expérience passée"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83733,
+     "meeting": 5321,
+     "items": [
+      {
+       "business": "26.4367",
+       "businessId": 20264367,
+       "title": {
+        "de": "Postulat Gössi Petra. Vorgelagertes Zuständigkeitsverfahren. Gesuchstellende aus verfolgungssicheren Staaten automatisch zuweisen",
+        "fr": "Postulat Gössi Petra. Assigner directement les requérants provenant d'un Etat sûr à la procédure préliminaire de détermination des compétences"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83731,
+     "meeting": 5321,
+     "items": [
+      {
+       "business": "26.4375",
+       "businessId": 20264375,
+       "title": {
+        "de": "Postulat Zopfi Mathias. Kann mit einer Neuorganisation der Asylabteilungen des Bundesverwaltungsgerichts die Effizienz erhöht werden?",
+        "fr": "Postulat Zopfi Mathias. Peut-on gagner en efficacité en réorganisant les cours du TAF affectées au domaine de l'asile ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83734,
+     "meeting": 5321,
+     "items": [
+      {
+       "business": "26.4376",
+       "businessId": 20264376,
+       "title": {
+        "de": "Postulat Zopfi Mathias. Rückkehr zum Untersuchungsrichtermodell als wirksamste Entlastung der Strafbehörden prüfen",
+        "fr": "Postulat Zopfi Mathias. Retour au modèle du juge d'instruction, le plus efficace pour réduire la charge de travail des autorités de poursuite pénale"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83735,
+     "meeting": 5321,
+     "items": [
+      {
+       "business": "26.4379",
+       "businessId": 20264379,
+       "title": {
+        "de": "Postulat Zopfi Mathias. Nach der Aufhebung der Verjährung von Mord müssen cold cases besser aufgeklärt werden können",
+        "fr": "Postulat Zopfi Mathias. Suppression du délai de prescription des assassinats. Améliorer le taux d'élucidation des affaires gelées"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83737,
+     "meeting": 5321,
+     "items": [
+      {
+       "business": "26.4460",
+       "businessId": 20264460,
+       "title": {
+        "de": "Postulat Broulis Pascal. Homejacking. Tun der Bund und die Kantone etwas dagegen?",
+        "fr": "Postulat Broulis Pascal. Homejacking. La Confédération et les cantons agissent-ils ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83741,
+     "meeting": 5321,
+     "items": [
+      {
+       "business": "26.3582",
+       "businessId": 20263582,
+       "title": {
+        "de": "Interpellation Moser Tiana Angelina. Nachhaltige Erwerbstätigkeit im Asylbereich fördern dank Branchenzertifikat",
+        "fr": "Interpellation Moser Tiana Angelina. Certificats sectoriels pour promouvoir des emplois durables dans le domaine de l'asile"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83743,
+     "meeting": 5321,
+     "items": [
+      {
+       "business": "26.3575",
+       "businessId": 20263575,
+       "title": {
+        "de": "Interpellation Caroni Andrea. Return Hubs für abgewiesene Asylbewerber. Macht die Schweiz mit?",
+        "fr": "Interpellation Caroni Andrea. Centres de retour pour les requérants d'asile déboutés. La Suisse va-t-elle se joindre à l'effort ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83744,
+     "meeting": 5321,
+     "items": [
+      {
+       "business": "26.3640",
+       "businessId": 20263640,
+       "title": {
+        "de": "Interpellation Dittli Josef. Bekämpfung von Terrorismusfinanzierung und organisierter Kriminalität im Kryptobereich",
+        "fr": "Interpellation Dittli Josef. Lutte contre le financement du terrorisme et le crime organisé dans les cryptomonnaies"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83745,
+     "meeting": 5321,
+     "items": [
+      {
+       "business": "26.3583",
+       "businessId": 20263583,
+       "title": {
+        "de": "Interpellation Moser Tiana Angelina. Schnellere Arbeitsmarktintegration von Flüchtlingen dank kluger Verteilung auf die Kantone",
+        "fr": "Interpellation Moser Tiana Angelina. Intégrer les réfugiés plus rapidement dans le marché du travail grâce à une répartition judicieuse entre les cantons"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83738,
+     "meeting": 5321,
+     "items": [
+      {
+       "business": "26.3604",
+       "businessId": 20263604,
+       "title": {
+        "de": "Interpellation Müller Damian. Strafprozessordnung. Wann zieht der Bundesrat die Konsequenzen aus der zunehmenden Überlastung der Strafjustiz?",
+        "fr": "Interpellation Müller Damian. Code de procédure pénale. Quand le Conseil fédéral tirera-t-il les conséquences de la surcharge croissante de la justice pénale ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83748,
+     "meeting": 5321,
+     "items": [
+      {
+       "business": "26.3893",
+       "businessId": 20263893,
+       "title": {
+        "de": "Interpellation Gössi Petra. Steuerung der Zuwanderung und Vollzugsverbesserungen bei den Freizügigkeitsabkommen",
+        "fr": "Interpellation Gössi Petra. Gérer l'immigration et améliorer la mise en oeuvre de l'Accord sur la libre circulation des personnes"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83742,
+     "meeting": 5321,
+     "items": [
+      {
+       "business": "26.3625",
+       "businessId": 20263625,
+       "title": {
+        "de": "Interpellation Hegglin Peter. Wurde Artikel 14 Absatz 2 Asylgesetz auch für Schutzbedürftige vorgesehen?",
+        "fr": "Interpellation Hegglin Peter. Le législateur a-t-il voulu que l'article 14 alinéa 2 LAsi s'applique aussi aux personnes à protéger ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83749,
+     "meeting": 5321,
+     "items": [
+      {
+       "business": "26.3742",
+       "businessId": 20263742,
+       "title": {
+        "de": "Interpellation Poggia Mauro. Für eine faktenbasierte Diskussion über die Verantwortung von multinationalen Unternehmen",
+        "fr": "Interpellation Poggia Mauro. Pour un débat sur la responsabilité des multinationales fondé sur des faits"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83750,
+     "meeting": 5321,
+     "items": [
+      {
+       "business": "26.3677",
+       "businessId": 20263677,
+       "title": {
+        "de": "Interpellation Broulis Pascal. Homejacking. Welche Ansätze und Lösungen gibt es, um dieses Phänomen einzudämmen und das Sicherheitsgefühl aufrechtzuerhalten?",
+        "fr": "Interpellation Broulis Pascal. Home-jacking. Quelles pistes et solutions pour enrayer le phénomène et maintenir le sentiment de sécurité ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83747,
+     "meeting": 5321,
+     "items": [
+      {
+       "business": "26.4046",
+       "businessId": 20264046,
+       "title": {
+        "de": "Interpellation Sommaruga Carlo. Gefährdete Familien im Gazastreifen. Warum erteilt das Staatssekretariat für Migration keine Visa?",
+        "fr": "Interpellation Sommaruga Carlo. Familles en danger à Gaza. Pourquoi le SEM refuse-t-il d'accorder des visas ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83751,
+     "meeting": 5321,
+     "items": [
+      {
+       "business": "26.4188",
+       "businessId": 20264188,
+       "title": {
+        "de": "Interpellation Müller Damian. Ausländische Mehrfachstraftäter und Landesverweisungen. Wie konsequent handelt die Schweiz?",
+        "fr": "Interpellation Müller Damian. Expulsion des étrangers multirécidivistes. La Suisse agit-elle efficacement ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83752,
+     "meeting": 5321,
+     "items": [
+      {
+       "business": "26.4459",
+       "businessId": 20264459,
+       "title": {
+        "de": "Interpellation Burkart Thierry. Weshalb setzt der Bundesrat die Motion 22.4445 zur Familienstiftung nicht um?",
+        "fr": "Interpellation Burkart Thierry. Pourquoi le Conseil fédéral ne met-il pas en oeuvre la motion 22.4445 sur les fondations de famille ?"
        },
        "note": null
       }
@@ -1592,7 +2044,7 @@
     },
     {
      "subject": 83711,
-     "start": "15:50",
+     "start": "15:48",
      "end": "15:51",
      "name": "Binder-Keller Marianne",
      "role": "Mit-F",
@@ -1610,7 +2062,7 @@
     },
     {
      "subject": 83711,
-     "start": "15:54",
+     "start": "15:52",
      "end": "15:55",
      "name": "Zopfi Mathias",
      "role": "Mit-M",
@@ -1737,11 +2189,29 @@
     {
      "subject": 83716,
      "start": "16:14",
+     "end": "16:14",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83716,
+     "start": "16:14",
      "end": "16:15",
      "name": "Maillard Pierre-Yves",
      "role": "Mit-M",
      "group": "SP",
      "canton": "VD"
+    },
+    {
+     "subject": 83716,
+     "start": "16:15",
+     "end": "16:16",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
     },
     {
      "subject": 83716,
@@ -1753,6 +2223,51 @@
      "canton": "TG"
     },
     {
+     "subject": 83716,
+     "start": "16:16",
+     "end": "16:16",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83721,
+     "start": "16:16",
+     "end": "16:17",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83721,
+     "start": "16:17",
+     "end": "16:18",
+     "name": "Müller Damian",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "LU"
+    },
+    {
+     "subject": 83721,
+     "start": "16:18",
+     "end": "16:18",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83715,
+     "start": "16:18",
+     "end": "16:18",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
      "subject": 83715,
      "start": "16:18",
      "end": "16:19",
@@ -1762,6 +2277,42 @@
      "canton": "SH"
     },
     {
+     "subject": 83715,
+     "start": "16:19",
+     "end": "16:20",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83717,
+     "start": "16:20",
+     "end": "16:20",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83717,
+     "start": "16:20",
+     "end": "16:22",
+     "name": "Caroni Andrea",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "AR"
+    },
+    {
+     "subject": 83717,
+     "start": "16:23",
+     "end": "16:23",
+     "name": "Z'graggen Heidi",
+     "role": "Mit-F",
+     "group": "MITTE",
+     "canton": "UR"
+    },
+    {
      "subject": 83717,
      "start": "16:23",
      "end": "16:25",
@@ -1769,6 +2320,834 @@
      "role": "BR-M",
      "group": null,
      "canton": "BS"
+    },
+    {
+     "subject": 83717,
+     "start": "16:25",
+     "end": "16:25",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83718,
+     "start": "16:25",
+     "end": "16:26",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83718,
+     "start": "16:26",
+     "end": "16:32",
+     "name": "Binder-Keller Marianne",
+     "role": "Mit-F",
+     "group": "MITTE",
+     "canton": "AG"
+    },
+    {
+     "subject": 83718,
+     "start": "16:32",
+     "end": "16:35",
+     "name": "Fivaz Fabien",
+     "role": "Mit-M",
+     "group": "GPS",
+     "canton": "NE"
+    },
+    {
+     "subject": 83718,
+     "start": "16:36",
+     "end": "16:38",
+     "name": "Roth Franziska",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "SO"
+    },
+    {
+     "subject": 83718,
+     "start": "16:39",
+     "end": "16:43",
+     "name": "Binder-Keller Marianne",
+     "role": "Mit-F",
+     "group": "MITTE",
+     "canton": "AG"
+    },
+    {
+     "subject": 83718,
+     "start": "16:43",
+     "end": "16:44",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83718,
+     "start": "16:44",
+     "end": "16:44",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83719,
+     "start": "16:44",
+     "end": "16:44",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83719,
+     "start": "16:44",
+     "end": "16:45",
+     "name": "Müller Damian",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "LU"
+    },
+    {
+     "subject": 83719,
+     "start": "16:46",
+     "end": "16:47",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83719,
+     "start": "16:47",
+     "end": "16:47",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83728,
+     "start": "16:47",
+     "end": "16:47",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83728,
+     "start": "16:47",
+     "end": "16:48",
+     "name": "Müller Damian",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "LU"
+    },
+    {
+     "subject": 83728,
+     "start": "16:49",
+     "end": "16:49",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83728,
+     "start": "16:49",
+     "end": "16:50",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83720,
+     "start": "16:50",
+     "end": "16:50",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83720,
+     "start": "16:50",
+     "end": "16:56",
+     "name": "Müller Damian",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "LU"
+    },
+    {
+     "subject": 83720,
+     "start": "16:56",
+     "end": "16:57",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83722,
+     "start": "16:58",
+     "end": "16:58",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83722,
+     "start": "16:58",
+     "end": "17:02",
+     "name": "Regazzi Fabio",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "TI"
+    },
+    {
+     "subject": 83722,
+     "start": "17:02",
+     "end": "17:03",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83722,
+     "start": "17:03",
+     "end": "17:03",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83729,
+     "start": "17:03",
+     "end": "17:03",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83729,
+     "start": "17:03",
+     "end": "17:06",
+     "name": "Moser Tiana Angelina",
+     "role": "Mit-F",
+     "group": "GLP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83729,
+     "start": "17:07",
+     "end": "17:09",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83729,
+     "start": "17:09",
+     "end": "17:09",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83723,
+     "start": "17:09",
+     "end": "17:09",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83723,
+     "start": "17:09",
+     "end": "17:14",
+     "name": "Binder-Keller Marianne",
+     "role": "Mit-F",
+     "group": "MITTE",
+     "canton": "AG"
+    },
+    {
+     "subject": 83723,
+     "start": "17:14",
+     "end": "17:16",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83725,
+     "start": "17:17",
+     "end": "17:17",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83725,
+     "start": "17:17",
+     "end": "17:22",
+     "name": "Regazzi Fabio",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "TI"
+    },
+    {
+     "subject": 83725,
+     "start": "17:22",
+     "end": "17:24",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83726,
+     "start": "17:25",
+     "end": "17:26",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83726,
+     "start": "17:26",
+     "end": "17:26",
+     "name": "Fässler Daniel",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "AI"
+    },
+    {
+     "subject": 83726,
+     "start": "17:26",
+     "end": "17:26",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83726,
+     "start": "17:26",
+     "end": "17:27",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83727,
+     "start": "17:27",
+     "end": "17:27",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83727,
+     "start": "17:27",
+     "end": "17:32",
+     "name": "Gapany Johanna",
+     "role": "Mit-F",
+     "group": "FDP",
+     "canton": "FR"
+    },
+    {
+     "subject": 83727,
+     "start": "17:32",
+     "end": "17:34",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83732,
+     "start": "17:35",
+     "end": "17:35",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83732,
+     "start": "17:35",
+     "end": "17:38",
+     "name": "Z'graggen Heidi",
+     "role": "Mit-F",
+     "group": "MITTE",
+     "canton": "UR"
+    },
+    {
+     "subject": 83732,
+     "start": "17:38",
+     "end": "17:38",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83730,
+     "start": "17:38",
+     "end": "17:39",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83730,
+     "start": "17:39",
+     "end": "17:40",
+     "name": "Broulis Pascal",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "VD"
+    },
+    {
+     "subject": 83730,
+     "start": "17:40",
+     "end": "17:42",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83730,
+     "start": "17:42",
+     "end": "17:42",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83733,
+     "start": "17:42",
+     "end": "17:42",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83733,
+     "start": "17:42",
+     "end": "17:44",
+     "name": "Gössi Petra",
+     "role": "Mit-F",
+     "group": "FDP",
+     "canton": "SZ"
+    },
+    {
+     "subject": 83733,
+     "start": "17:44",
+     "end": "17:46",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83733,
+     "start": "17:46",
+     "end": "17:46",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83731,
+     "start": "17:46",
+     "end": "17:46",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83731,
+     "start": "17:46",
+     "end": "17:48",
+     "name": "Zopfi Mathias",
+     "role": "Mit-M",
+     "group": "GPS",
+     "canton": "GL"
+    },
+    {
+     "subject": 83731,
+     "start": "17:48",
+     "end": "17:49",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83731,
+     "start": "17:49",
+     "end": "17:50",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83734,
+     "start": "17:50",
+     "end": "17:50",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83734,
+     "start": "17:50",
+     "end": "17:56",
+     "name": "Zopfi Mathias",
+     "role": "Mit-M",
+     "group": "GPS",
+     "canton": "GL"
+    },
+    {
+     "subject": 83734,
+     "start": "17:56",
+     "end": "18:01",
+     "name": "Jositsch Daniel",
+     "role": "Mit-M",
+     "group": null,
+     "canton": "ZH"
+    },
+    {
+     "subject": 83734,
+     "start": "18:01",
+     "end": "18:02",
+     "name": "Caroni Andrea",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "AR"
+    },
+    {
+     "subject": 83734,
+     "start": "18:02",
+     "end": "18:05",
+     "name": "Poggia Mauro",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "GE"
+    },
+    {
+     "subject": 83734,
+     "start": "18:05",
+     "end": "18:07",
+     "name": "Burkart Thierry",
+     "role": "2VP-M",
+     "group": "FDP",
+     "canton": "AG"
+    },
+    {
+     "subject": 83734,
+     "start": "18:07",
+     "end": "18:10",
+     "name": "Zopfi Mathias",
+     "role": "Mit-M",
+     "group": "GPS",
+     "canton": "GL"
+    },
+    {
+     "subject": 83734,
+     "start": "18:10",
+     "end": "18:14",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83735,
+     "start": "18:15",
+     "end": "18:15",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83735,
+     "start": "18:15",
+     "end": "18:18",
+     "name": "Zopfi Mathias",
+     "role": "Mit-M",
+     "group": "GPS",
+     "canton": "GL"
+    },
+    {
+     "subject": 83735,
+     "start": "18:18",
+     "end": "18:23",
+     "name": "Jositsch Daniel",
+     "role": "Mit-M",
+     "group": null,
+     "canton": "ZH"
+    },
+    {
+     "subject": 83735,
+     "start": "18:23",
+     "end": "18:26",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83737,
+     "start": "18:27",
+     "end": "18:28",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83737,
+     "start": "18:28",
+     "end": "18:30",
+     "name": "Broulis Pascal",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "VD"
+    },
+    {
+     "subject": 83737,
+     "start": "18:31",
+     "end": "18:32",
+     "name": "Ettlin Erich",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "OW"
+    },
+    {
+     "subject": 83737,
+     "start": "18:32",
+     "end": "18:39",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83741,
+     "start": "18:39",
+     "end": "18:40",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83743,
+     "start": "18:40",
+     "end": "18:40",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83744,
+     "start": "18:40",
+     "end": "18:41",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83745,
+     "start": "18:41",
+     "end": "18:41",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83738,
+     "start": "18:41",
+     "end": "18:41",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83738,
+     "start": "18:41",
+     "end": "18:42",
+     "name": "Müller Damian",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "LU"
+    },
+    {
+     "subject": 83738,
+     "start": "18:42",
+     "end": "18:42",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83738,
+     "start": "18:42",
+     "end": "18:42",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83748,
+     "start": "18:42",
+     "end": "18:43",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83742,
+     "start": "18:43",
+     "end": "18:43",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83742,
+     "start": "18:43",
+     "end": "18:46",
+     "name": "Hegglin Peter",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "ZG"
+    },
+    {
+     "subject": 83742,
+     "start": "18:47",
+     "end": "18:48",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83742,
+     "start": "18:48",
+     "end": "18:48",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83749,
+     "start": "18:48",
+     "end": "18:48",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83750,
+     "start": "18:48",
+     "end": "18:48",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83747,
+     "start": "18:48",
+     "end": "18:49",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83747,
+     "start": "18:49",
+     "end": "18:53",
+     "name": "Sommaruga Carlo",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "GE"
+    },
+    {
+     "subject": 83747,
+     "start": "18:53",
+     "end": "18:55",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83747,
+     "start": "18:55",
+     "end": "18:55",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83751,
+     "start": "18:55",
+     "end": "18:56",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83752,
+     "start": "18:56",
+     "end": "18:58",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
     }
    ]
   },
@@ -1844,6 +3223,66 @@
        "title": {
         "de": "Paket \"Stabilisierung und Weiterentwicklung der Beziehungen Schweiz-EU (Bilaterale III)\"",
         "fr": "Paquet \"Stabilisation et développement des relations Suisse-UE (Bilatérales III)\""
+       },
+       "note": "Fortsetzung - Suite"
+      }
+     ]
+    },
+    {
+     "subject": 83736,
+     "meeting": 5322,
+     "items": [
+      {
+       "business": "26.425",
+       "businessId": 20260425,
+       "title": {
+        "de": "Parlamentarische Initiative SPK-S. Verfassungsanpassung betreffend die Bilateralen III",
+        "fr": "Initiative parlementaire CIP-E. Modification de la Constitution concernant les Bilatérales III"
+       },
+       "note": "Zweitrat - Deuxième Conseil"
+      }
+     ]
+    },
+    {
+     "subject": 83753,
+     "meeting": 5322,
+     "items": [
+      {
+       "business": "24.472",
+       "businessId": 20240472,
+       "title": {
+        "de": "Parlamentarische Initiative Töngi Michael. Stärkung der Agglomerationsprogramme",
+        "fr": "Initiative parlementaire Töngi Michael. Renforcement des projets d'agglomération"
+       },
+       "note": "Vorprüfung - Examen préalable"
+      }
+     ]
+    },
+    {
+     "subject": 83739,
+     "meeting": 5322,
+     "items": [
+      {
+       "business": "24.478",
+       "businessId": 20240478,
+       "title": {
+        "de": "Parlamentarische Initiative Porchet Léonore. Wiederholte Lohngleichheitsanalysen durch die Unternehmen müssen die Norm sein",
+        "fr": "Initiative parlementaire Porchet Léonore. La répétition de l'analyse de l'égalité salariale par les entreprises doit être la norme"
+       },
+       "note": "Vorprüfung - Examen préalable"
+      }
+     ]
+    },
+    {
+     "subject": 83746,
+     "meeting": 5322,
+     "items": [
+      {
+       "business": "26.9002",
+       "businessId": 20269002,
+       "title": {
+        "de": "Mitteilungen der Präsidentin",
+        "fr": "Communications de la présidente"
        },
        "note": null
       }
@@ -3447,7 +4886,7 @@
     },
     {
      "subject": 83707,
-     "start": "16:05",
+     "start": "16:02",
      "end": "16:07",
      "name": "Marti Samira",
      "role": "Mit-F",
@@ -3474,7 +4913,7 @@
     },
     {
      "subject": 83707,
-     "start": "16:13",
+     "start": "16:08",
      "end": "16:13",
      "name": "Pult Jon",
      "role": "Mit-M",
@@ -3501,7 +4940,187 @@
     },
     {
      "subject": 83707,
-     "start": "16:27",
+     "start": "16:15",
+     "end": "16:16",
+     "name": "Graber Michael",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "VS"
+    },
+    {
+     "subject": 83707,
+     "start": "16:16",
+     "end": "16:16",
+     "name": "Pult Jon",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "GR"
+    },
+    {
+     "subject": 83707,
+     "start": "16:16",
+     "end": "16:16",
+     "name": "Büchel Roland Rino",
+     "role": "2VP-M",
+     "group": "SVP",
+     "canton": "SG"
+    },
+    {
+     "subject": 83707,
+     "start": "16:16",
+     "end": "16:17",
+     "name": "Pult Jon",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "GR"
+    },
+    {
+     "subject": 83707,
+     "start": "16:17",
+     "end": "16:18",
+     "name": "Martullo-Blocher Magdalena",
+     "role": "Mit-F",
+     "group": "SVP",
+     "canton": "GR"
+    },
+    {
+     "subject": 83707,
+     "start": "16:18",
+     "end": "16:18",
+     "name": "Pult Jon",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "GR"
+    },
+    {
+     "subject": 83707,
+     "start": "16:18",
+     "end": "16:18",
+     "name": "Martullo-Blocher Magdalena",
+     "role": "Mit-F",
+     "group": "SVP",
+     "canton": "GR"
+    },
+    {
+     "subject": 83707,
+     "start": "16:18",
+     "end": "16:18",
+     "name": "Pult Jon",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "GR"
+    },
+    {
+     "subject": 83707,
+     "start": "16:18",
+     "end": "16:19",
+     "name": "Glarner Andreas",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "AG"
+    },
+    {
+     "subject": 83707,
+     "start": "16:19",
+     "end": "16:20",
+     "name": "Pult Jon",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "GR"
+    },
+    {
+     "subject": 83707,
+     "start": "16:20",
+     "end": "16:20",
+     "name": "Knutti Thomas",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83707,
+     "start": "16:20",
+     "end": "16:21",
+     "name": "Pult Jon",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "GR"
+    },
+    {
+     "subject": 83707,
+     "start": "16:21",
+     "end": "16:21",
+     "name": "Wermuth Cédric",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "AG"
+    },
+    {
+     "subject": 83707,
+     "start": "16:21",
+     "end": "16:22",
+     "name": "Pult Jon",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "GR"
+    },
+    {
+     "subject": 83707,
+     "start": "16:22",
+     "end": "16:23",
+     "name": "Hug Roman",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "GR"
+    },
+    {
+     "subject": 83707,
+     "start": "16:23",
+     "end": "16:23",
+     "name": "Pult Jon",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "GR"
+    },
+    {
+     "subject": 83707,
+     "start": "16:24",
+     "end": "16:24",
+     "name": "Wyssmann Rémy",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SO"
+    },
+    {
+     "subject": 83707,
+     "start": "16:24",
+     "end": "16:25",
+     "name": "Pult Jon",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "GR"
+    },
+    {
+     "subject": 83707,
+     "start": "16:25",
+     "end": "16:25",
+     "name": "Matter Thomas",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83707,
+     "start": "16:25",
+     "end": "16:25",
+     "name": "Pult Jon",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "GR"
+    },
+    {
+     "subject": 83707,
+     "start": "16:25",
      "end": "16:31",
      "name": "Pamini Paolo",
      "role": "Mit-M",
@@ -3516,6 +5135,771 @@
      "role": "Mit-M",
      "group": "SVP",
      "canton": "GE"
+    },
+    {
+     "subject": 83707,
+     "start": "16:32",
+     "end": "16:32",
+     "name": "Pamini Paolo",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TI"
+    },
+    {
+     "subject": 83707,
+     "start": "16:32",
+     "end": "16:35",
+     "name": "Rutz Gregor",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83707,
+     "start": "16:36",
+     "end": "16:41",
+     "name": "Portmann Hans-Peter",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83707,
+     "start": "16:41",
+     "end": "16:42",
+     "name": "Wyssmann Rémy",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SO"
+    },
+    {
+     "subject": 83707,
+     "start": "16:42",
+     "end": "16:42",
+     "name": "Portmann Hans-Peter",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83707,
+     "start": "16:42",
+     "end": "16:47",
+     "name": "Cottier Damien",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "NE"
+    },
+    {
+     "subject": 83707,
+     "start": "16:47",
+     "end": "16:48",
+     "name": "Pamini Paolo",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TI"
+    },
+    {
+     "subject": 83707,
+     "start": "16:48",
+     "end": "16:49",
+     "name": "Cottier Damien",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "NE"
+    },
+    {
+     "subject": 83707,
+     "start": "16:49",
+     "end": "16:49",
+     "name": "Addor Jean-Luc",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "VS"
+    },
+    {
+     "subject": 83707,
+     "start": "16:49",
+     "end": "16:50",
+     "name": "Cottier Damien",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "NE"
+    },
+    {
+     "subject": 83707,
+     "start": "16:50",
+     "end": "16:50",
+     "name": "Rumy Farah",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "SO"
+    },
+    {
+     "subject": 83707,
+     "start": "16:50",
+     "end": "16:50",
+     "name": "Cottier Damien",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "NE"
+    },
+    {
+     "subject": 83707,
+     "start": "16:50",
+     "end": "16:50",
+     "name": "Pahud Yvan",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "VD"
+    },
+    {
+     "subject": 83707,
+     "start": "16:50",
+     "end": "16:51",
+     "name": "Cottier Damien",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "NE"
+    },
+    {
+     "subject": 83707,
+     "start": "16:51",
+     "end": "16:51",
+     "name": "Rumy Farah",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "SO"
+    },
+    {
+     "subject": 83707,
+     "start": "16:51",
+     "end": "17:07",
+     "name": "Cassis Ignazio",
+     "role": "VPBR-M",
+     "group": null,
+     "canton": "TI"
+    },
+    {
+     "subject": 83707,
+     "start": "17:07",
+     "end": "17:07",
+     "name": "Martullo-Blocher Magdalena",
+     "role": "Mit-F",
+     "group": "SVP",
+     "canton": "GR"
+    },
+    {
+     "subject": 83707,
+     "start": "17:07",
+     "end": "17:08",
+     "name": "Cassis Ignazio",
+     "role": "VPBR-M",
+     "group": null,
+     "canton": "TI"
+    },
+    {
+     "subject": 83707,
+     "start": "17:08",
+     "end": "17:09",
+     "name": "Grüter Franz",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "LU"
+    },
+    {
+     "subject": 83707,
+     "start": "17:09",
+     "end": "17:09",
+     "name": "Cassis Ignazio",
+     "role": "VPBR-M",
+     "group": null,
+     "canton": "TI"
+    },
+    {
+     "subject": 83707,
+     "start": "17:09",
+     "end": "17:09",
+     "name": "Pamini Paolo",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TI"
+    },
+    {
+     "subject": 83707,
+     "start": "17:09",
+     "end": "17:11",
+     "name": "Cassis Ignazio",
+     "role": "VPBR-M",
+     "group": null,
+     "canton": "TI"
+    },
+    {
+     "subject": 83707,
+     "start": "17:11",
+     "end": "17:12",
+     "name": "Tuena Mauro",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83707,
+     "start": "17:12",
+     "end": "17:12",
+     "name": "Cassis Ignazio",
+     "role": "VPBR-M",
+     "group": null,
+     "canton": "TI"
+    },
+    {
+     "subject": 83707,
+     "start": "17:12",
+     "end": "17:13",
+     "name": "Ritter Markus",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "SG"
+    },
+    {
+     "subject": 83707,
+     "start": "17:13",
+     "end": "17:13",
+     "name": "Cassis Ignazio",
+     "role": "VPBR-M",
+     "group": null,
+     "canton": "TI"
+    },
+    {
+     "subject": 83707,
+     "start": "17:13",
+     "end": "17:14",
+     "name": "Roduit Benjamin",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "VS"
+    },
+    {
+     "subject": 83707,
+     "start": "17:14",
+     "end": "17:16",
+     "name": "Cassis Ignazio",
+     "role": "VPBR-M",
+     "group": null,
+     "canton": "TI"
+    },
+    {
+     "subject": 83707,
+     "start": "17:16",
+     "end": "17:16",
+     "name": "Kolly Nicolas",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "FR"
+    },
+    {
+     "subject": 83707,
+     "start": "17:16",
+     "end": "17:17",
+     "name": "Cassis Ignazio",
+     "role": "VPBR-M",
+     "group": null,
+     "canton": "TI"
+    },
+    {
+     "subject": 83707,
+     "start": "17:17",
+     "end": "17:18",
+     "name": "Guggisberg Lars",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83707,
+     "start": "17:18",
+     "end": "17:19",
+     "name": "Cassis Ignazio",
+     "role": "VPBR-M",
+     "group": null,
+     "canton": "TI"
+    },
+    {
+     "subject": 83707,
+     "start": "17:19",
+     "end": "17:19",
+     "name": "Wyssmann Rémy",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SO"
+    },
+    {
+     "subject": 83707,
+     "start": "17:19",
+     "end": "17:21",
+     "name": "Cassis Ignazio",
+     "role": "VPBR-M",
+     "group": null,
+     "canton": "TI"
+    },
+    {
+     "subject": 83707,
+     "start": "17:21",
+     "end": "17:21",
+     "name": "Pahud Yvan",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "VD"
+    },
+    {
+     "subject": 83707,
+     "start": "17:21",
+     "end": "17:22",
+     "name": "Cassis Ignazio",
+     "role": "VPBR-M",
+     "group": null,
+     "canton": "TI"
+    },
+    {
+     "subject": 83707,
+     "start": "17:22",
+     "end": "17:23",
+     "name": "Wasserfallen Christian",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83707,
+     "start": "17:23",
+     "end": "17:26",
+     "name": "Cassis Ignazio",
+     "role": "VPBR-M",
+     "group": null,
+     "canton": "TI"
+    },
+    {
+     "subject": 83707,
+     "start": "17:26",
+     "end": "17:26",
+     "name": "Egger Mike",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SG"
+    },
+    {
+     "subject": 83707,
+     "start": "17:26",
+     "end": "17:26",
+     "name": "Cassis Ignazio",
+     "role": "VPBR-M",
+     "group": null,
+     "canton": "TI"
+    },
+    {
+     "subject": 83707,
+     "start": "17:26",
+     "end": "17:27",
+     "name": "Schmid Pascal",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TG"
+    },
+    {
+     "subject": 83707,
+     "start": "17:27",
+     "end": "17:30",
+     "name": "Cassis Ignazio",
+     "role": "VPBR-M",
+     "group": null,
+     "canton": "TI"
+    },
+    {
+     "subject": 83707,
+     "start": "17:30",
+     "end": "17:31",
+     "name": "Müller Leo",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "LU"
+    },
+    {
+     "subject": 83707,
+     "start": "17:31",
+     "end": "17:32",
+     "name": "Cassis Ignazio",
+     "role": "VPBR-M",
+     "group": null,
+     "canton": "TI"
+    },
+    {
+     "subject": 83707,
+     "start": "17:32",
+     "end": "17:33",
+     "name": "Bühler Manfred",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83707,
+     "start": "17:33",
+     "end": "17:33",
+     "name": "Cassis Ignazio",
+     "role": "VPBR-M",
+     "group": null,
+     "canton": "TI"
+    },
+    {
+     "subject": 83707,
+     "start": "17:33",
+     "end": "17:34",
+     "name": "Rüegsegger Hans Jörg",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83707,
+     "start": "17:34",
+     "end": "17:37",
+     "name": "Cassis Ignazio",
+     "role": "VPBR-M",
+     "group": null,
+     "canton": "TI"
+    },
+    {
+     "subject": 83707,
+     "start": "17:37",
+     "end": "17:37",
+     "name": "Steinemann Barbara",
+     "role": "Mit-F",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83707,
+     "start": "17:37",
+     "end": "17:40",
+     "name": "Cassis Ignazio",
+     "role": "VPBR-M",
+     "group": null,
+     "canton": "TI"
+    },
+    {
+     "subject": 83707,
+     "start": "17:40",
+     "end": "17:40",
+     "name": "Riner Christoph",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "AG"
+    },
+    {
+     "subject": 83707,
+     "start": "17:40",
+     "end": "17:40",
+     "name": "Cassis Ignazio",
+     "role": "VPBR-M",
+     "group": null,
+     "canton": "TI"
+    },
+    {
+     "subject": 83707,
+     "start": "17:40",
+     "end": "17:41",
+     "name": "Matter Thomas",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83707,
+     "start": "17:41",
+     "end": "17:42",
+     "name": "Cassis Ignazio",
+     "role": "VPBR-M",
+     "group": null,
+     "canton": "TI"
+    },
+    {
+     "subject": 83707,
+     "start": "17:42",
+     "end": "17:42",
+     "name": "Büchel Roland Rino",
+     "role": "2VP-M",
+     "group": "SVP",
+     "canton": "SG"
+    },
+    {
+     "subject": 83707,
+     "start": "17:42",
+     "end": "17:43",
+     "name": "Cassis Ignazio",
+     "role": "VPBR-M",
+     "group": null,
+     "canton": "TI"
+    },
+    {
+     "subject": 83707,
+     "start": "17:43",
+     "end": "17:43",
+     "name": "Schnyder Markus",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "GL"
+    },
+    {
+     "subject": 83707,
+     "start": "17:43",
+     "end": "17:44",
+     "name": "Cassis Ignazio",
+     "role": "VPBR-M",
+     "group": null,
+     "canton": "TI"
+    },
+    {
+     "subject": 83707,
+     "start": "17:44",
+     "end": "17:44",
+     "name": "Aeschi Thomas",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "ZG"
+    },
+    {
+     "subject": 83707,
+     "start": "17:44",
+     "end": "17:45",
+     "name": "Cassis Ignazio",
+     "role": "VPBR-M",
+     "group": null,
+     "canton": "TI"
+    },
+    {
+     "subject": 83707,
+     "start": "17:45",
+     "end": "17:46",
+     "name": "Knutti Thomas",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83707,
+     "start": "17:46",
+     "end": "17:47",
+     "name": "Cassis Ignazio",
+     "role": "VPBR-M",
+     "group": null,
+     "canton": "TI"
+    },
+    {
+     "subject": 83707,
+     "start": "17:47",
+     "end": "17:48",
+     "name": "Cottier Damien",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "NE"
+    },
+    {
+     "subject": 83707,
+     "start": "17:48",
+     "end": "17:49",
+     "name": "Cassis Ignazio",
+     "role": "VPBR-M",
+     "group": null,
+     "canton": "TI"
+    },
+    {
+     "subject": 83707,
+     "start": "17:49",
+     "end": "17:50",
+     "name": "Rutz Gregor",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83707,
+     "start": "17:50",
+     "end": "17:52",
+     "name": "Cassis Ignazio",
+     "role": "VPBR-M",
+     "group": null,
+     "canton": "TI"
+    },
+    {
+     "subject": 83707,
+     "start": "17:52",
+     "end": "17:52",
+     "name": "Rumy Farah",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "SO"
+    },
+    {
+     "subject": 83707,
+     "start": "17:52",
+     "end": "18:02",
+     "name": "Molina Fabian",
+     "role": "Mit-M",
+     "group": "SP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83707,
+     "start": "18:02",
+     "end": "18:12",
+     "name": "Wehrli Laurent",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "VD"
+    },
+    {
+     "subject": 83707,
+     "start": "18:12",
+     "end": "18:16",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83707,
+     "start": "18:16",
+     "end": "18:17",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83707,
+     "start": "18:17",
+     "end": "18:19",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83707,
+     "start": "18:21",
+     "end": "18:22",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83736,
+     "start": "18:22",
+     "end": "18:23",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83736,
+     "start": "18:23",
+     "end": "18:24",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83753,
+     "start": "18:24",
+     "end": "18:25",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83753,
+     "start": "18:25",
+     "end": "18:25",
+     "name": "Töngi Michael",
+     "role": "Mit-M",
+     "group": "GPS",
+     "canton": "LU"
+    },
+    {
+     "subject": 83753,
+     "start": "18:26",
+     "end": "18:30",
+     "name": "Kutter Philipp",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83753,
+     "start": "18:31",
+     "end": "18:33",
+     "name": "Umbricht Pieren Nadja",
+     "role": "Mit-F",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83739,
+     "start": "18:33",
+     "end": "18:34",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83739,
+     "start": "18:34",
+     "end": "18:37",
+     "name": "Porchet Léonore",
+     "role": "Mit-F",
+     "group": "GPS",
+     "canton": "VD"
+    },
+    {
+     "subject": 83739,
+     "start": "18:37",
+     "end": "18:40",
+     "name": "Rüegsegger Hans Jörg",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83739,
+     "start": "18:40",
+     "end": "18:44",
+     "name": "Roth Pasquier Marie-France",
+     "role": "Mit-F",
+     "group": "MITTE",
+     "canton": "FR"
+    },
+    {
+     "subject": 83739,
+     "start": "18:44",
+     "end": "18:47",
+     "name": "Marti Min Li",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83746,
+     "start": "18:48",
+     "end": "18:54",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
     }
    ],
    "votes": [
@@ -5678,11 +8062,2215 @@
        "abstain": 0
       }
      }
+    },
+    {
+     "id": 39430,
+     "time": "11:54",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": "Art. 1 Abs. 1 Bst. h - j",
+     "meaning": {
+      "yes": "Antrag der Mehrheit der APK und der Mehrheit der KVF",
+      "no": "Antrag der Minderheit Büchel Roland und der Minderheit Schnyder Markus der KVF"
+     },
+     "tally": {
+      "yes": 124,
+      "no": 70,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 26,
+       "no": 1,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 64,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 26,
+       "no": 5,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39431,
+     "time": "11:55",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": "Art. 1 Abs. 1 Bst. n",
+     "meaning": {
+      "yes": "Antrag der Mehrheit",
+      "no": "Antrag der Minderheit Grüter"
+     },
+     "tally": {
+      "yes": 123,
+      "no": 72,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 26,
+       "no": 1,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 65,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 25,
+       "no": 6,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39432,
+     "time": "11:56",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 6,
+     "billTitle": {
+      "de": "Bundesbeschluss über den Verpflichtungskredit für den Bereich der Kohäsion im Rahmen des Schweizer Beitrags zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten in der EU für die Jahre 2030–2036",
+      "fr": "Arrêté fédéral sur le crédit d’engagement relatif au domaine de la cohésion dans le cadre de la contribution de la Suisse visant à réduire les disparités économiques et sociales au sein de l’UE pour les années 2030 à 2036",
+      "it": "Decreto federale che stanzia un credito d’impegno nel settore della coesione nell’ambito del contributo svizzero per la riduzione delle disparità economiche e sociali nell’UE per il periodo 2030–2036"
+     },
+     "subject": "Eintreten",
+     "meaning": {
+      "yes": "Antrag der Mehrheit der APK und der Mehrheit der FK (Eintreten)",
+      "no": "Antrag der Minderheit Grüter und der Minderheit Guggisberg der FK (Nichteintreten)"
+     },
+     "tally": {
+      "yes": 121,
+      "no": 69,
+      "abstain": 5
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 22,
+       "no": 4,
+       "abstain": 1
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 65,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 27,
+       "no": 0,
+       "abstain": 4
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39482,
+     "time": "11:57",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 6,
+     "billTitle": {
+      "de": "Bundesbeschluss über den Verpflichtungskredit für den Bereich der Kohäsion im Rahmen des Schweizer Beitrags zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten in der EU für die Jahre 2030–2036",
+      "fr": "Arrêté fédéral sur le crédit d’engagement relatif au domaine de la cohésion dans le cadre de la contribution de la Suisse visant à réduire les disparités économiques et sociales au sein de l’UE pour les années 2030 à 2036",
+      "it": "Decreto federale che stanzia un credito d’impegno nel settore della coesione nell’ambito del contributo svizzero per la riduzione delle disparità economiche e sociali nell’UE per il periodo 2030–2036"
+     },
+     "subject": "Eintreten",
+     "meaning": {
+      "yes": "Antrag der Mehrheit der APK und der Mehrheit der FK (Eintreten)",
+      "no": "Antrag der Minderheit Grüter und der Minderheit Guggisberg der FK (Nichteintreten)"
+     },
+     "tally": {
+      "yes": 119,
+      "no": 68,
+      "abstain": 6
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 22,
+       "no": 3,
+       "abstain": 2
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 65,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 27,
+       "no": 0,
+       "abstain": 4
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 39,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39433,
+     "time": "12:00",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 6,
+     "billTitle": {
+      "de": "Bundesbeschluss über den Verpflichtungskredit für den Bereich der Kohäsion im Rahmen des Schweizer Beitrags zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten in der EU für die Jahre 2030–2036",
+      "fr": "Arrêté fédéral sur le crédit d’engagement relatif au domaine de la cohésion dans le cadre de la contribution de la Suisse visant à réduire les disparités économiques et sociales au sein de l’UE pour les années 2030 à 2036",
+      "it": "Decreto federale che stanzia un credito d’impegno nel settore della coesione nell’ambito del contributo svizzero per la riduzione delle disparità economiche e sociali nell’UE per il periodo 2030–2036"
+     },
+     "subject": "Art. 1 Abs. 1",
+     "meaning": {
+      "yes": "Antrag der APK und der FK",
+      "no": "Antrag Heimgartner Nr. 113"
+     },
+     "tally": {
+      "yes": 124,
+      "no": 69,
+      "abstain": 2
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 24,
+       "no": 3,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 65,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 28,
+       "no": 1,
+       "abstain": 2
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39434,
+     "time": "12:01",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 6,
+     "billTitle": {
+      "de": "Bundesbeschluss über den Verpflichtungskredit für den Bereich der Kohäsion im Rahmen des Schweizer Beitrags zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten in der EU für die Jahre 2030–2036",
+      "fr": "Arrêté fédéral sur le crédit d’engagement relatif au domaine de la cohésion dans le cadre de la contribution de la Suisse visant à réduire les disparités économiques et sociales au sein de l’UE pour les années 2030 à 2036",
+      "it": "Decreto federale che stanzia un credito d’impegno nel settore della coesione nell’ambito del contributo svizzero per la riduzione delle disparità economiche e sociali nell’UE per il periodo 2030–2036"
+     },
+     "subject": "Art. 1 Abs. 1",
+     "meaning": {
+      "yes": "Antrag der APK und der FK",
+      "no": "Antrag Gartmann Nr. 114"
+     },
+     "tally": {
+      "yes": 125,
+      "no": 66,
+      "abstain": 4
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 26,
+       "no": 1,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 65,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 27,
+       "no": 0,
+       "abstain": 4
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39435,
+     "time": "12:01",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 6,
+     "billTitle": {
+      "de": "Bundesbeschluss über den Verpflichtungskredit für den Bereich der Kohäsion im Rahmen des Schweizer Beitrags zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten in der EU für die Jahre 2030–2036",
+      "fr": "Arrêté fédéral sur le crédit d’engagement relatif au domaine de la cohésion dans le cadre de la contribution de la Suisse visant à réduire les disparités économiques et sociales au sein de l’UE pour les années 2030 à 2036",
+      "it": "Decreto federale che stanzia un credito d’impegno nel settore della coesione nell’ambito del contributo svizzero per la riduzione delle disparità economiche e sociali nell’UE per il periodo 2030–2036"
+     },
+     "subject": "Art. 1 Abs. 1",
+     "meaning": {
+      "yes": "Antrag der APK und der FK",
+      "no": "Antrag Knutti Nr. 116"
+     },
+     "tally": {
+      "yes": 124,
+      "no": 67,
+      "abstain": 4
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 25,
+       "no": 2,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 65,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 27,
+       "no": 0,
+       "abstain": 4
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39436,
+     "time": "12:02",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 6,
+     "billTitle": {
+      "de": "Bundesbeschluss über den Verpflichtungskredit für den Bereich der Kohäsion im Rahmen des Schweizer Beitrags zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten in der EU für die Jahre 2030–2036",
+      "fr": "Arrêté fédéral sur le crédit d’engagement relatif au domaine de la cohésion dans le cadre de la contribution de la Suisse visant à réduire les disparités économiques et sociales au sein de l’UE pour les années 2030 à 2036",
+      "it": "Decreto federale che stanzia un credito d’impegno nel settore della coesione nell’ambito del contributo svizzero per la riduzione delle disparità economiche e sociali nell’UE per il periodo 2030–2036"
+     },
+     "subject": "Art. 1 Abs. 1",
+     "meaning": {
+      "yes": "Antrag der APK und der FK",
+      "no": "Antrag Fischer Benjamin Nr. 117"
+     },
+     "tally": {
+      "yes": 122,
+      "no": 67,
+      "abstain": 5
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 25,
+       "no": 2,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 65,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 25,
+       "no": 0,
+       "abstain": 5
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39483,
+     "time": "12:03",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 6,
+     "billTitle": {
+      "de": "Bundesbeschluss über den Verpflichtungskredit für den Bereich der Kohäsion im Rahmen des Schweizer Beitrags zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten in der EU für die Jahre 2030–2036",
+      "fr": "Arrêté fédéral sur le crédit d’engagement relatif au domaine de la cohésion dans le cadre de la contribution de la Suisse visant à réduire les disparités économiques et sociales au sein de l’UE pour les années 2030 à 2036",
+      "it": "Decreto federale che stanzia un credito d’impegno nel settore della coesione nell’ambito del contributo svizzero per la riduzione delle disparità economiche e sociali nell’UE per il periodo 2030–2036"
+     },
+     "subject": "Art. 1 Abs. 1",
+     "meaning": {
+      "yes": "Antrag der APK und der FK",
+      "no": "Antrag Egger Mike Nr. 115"
+     },
+     "tally": {
+      "yes": 123,
+      "no": 67,
+      "abstain": 5
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 25,
+       "no": 2,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 65,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 26,
+       "no": 0,
+       "abstain": 5
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39438,
+     "time": "12:04",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 6,
+     "billTitle": {
+      "de": "Bundesbeschluss über den Verpflichtungskredit für den Bereich der Kohäsion im Rahmen des Schweizer Beitrags zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten in der EU für die Jahre 2030–2036",
+      "fr": "Arrêté fédéral sur le crédit d’engagement relatif au domaine de la cohésion dans le cadre de la contribution de la Suisse visant à réduire les disparités économiques et sociales au sein de l’UE pour les années 2030 à 2036",
+      "it": "Decreto federale che stanzia un credito d’impegno nel settore della coesione nell’ambito del contributo svizzero per la riduzione delle disparità economiche e sociali nell’UE per il periodo 2030–2036"
+     },
+     "subject": "Art. 1 Abs. 4",
+     "meaning": {
+      "yes": "Antrag der Mehrheit",
+      "no": "Antrag der Minderheit Vontobel"
+     },
+     "tally": {
+      "yes": 127,
+      "no": 66,
+      "abstain": 2
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 27,
+       "no": 0,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 65,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 28,
+       "no": 1,
+       "abstain": 2
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39439,
+     "time": "12:05",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 6,
+     "billTitle": {
+      "de": "Bundesbeschluss über den Verpflichtungskredit für den Bereich der Kohäsion im Rahmen des Schweizer Beitrags zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten in der EU für die Jahre 2030–2036",
+      "fr": "Arrêté fédéral sur le crédit d’engagement relatif au domaine de la cohésion dans le cadre de la contribution de la Suisse visant à réduire les disparités économiques et sociales au sein de l’UE pour les années 2030 à 2036",
+      "it": "Decreto federale che stanzia un credito d’impegno nel settore della coesione nell’ambito del contributo svizzero per la riduzione delle disparità economiche e sociali nell’UE per il periodo 2030–2036"
+     },
+     "subject": "Art. 2",
+     "meaning": {
+      "yes": "Antrag der Mehrheit",
+      "no": "Antrag der Minderheit Rutz Gregor"
+     },
+     "tally": {
+      "yes": 130,
+      "no": 64,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 27,
+       "no": 0,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 64,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 31,
+       "no": 0,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39440,
+     "time": "12:06",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 6,
+     "billTitle": {
+      "de": "Bundesbeschluss über den Verpflichtungskredit für den Bereich der Kohäsion im Rahmen des Schweizer Beitrags zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten in der EU für die Jahre 2030–2036",
+      "fr": "Arrêté fédéral sur le crédit d’engagement relatif au domaine de la cohésion dans le cadre de la contribution de la Suisse visant à réduire les disparités économiques et sociales au sein de l’UE pour les années 2030 à 2036",
+      "it": "Decreto federale che stanzia un credito d’impegno nel settore della coesione nell’ambito del contributo svizzero per la riduzione delle disparità economiche e sociali nell’UE per il periodo 2030–2036"
+     },
+     "subject": "Gesamtabstimmung",
+     "meaning": {
+      "yes": "Annahme der Vorlage",
+      "no": "Ablehnung der Vorlage"
+     },
+     "tally": {
+      "yes": 118,
+      "no": 76,
+      "abstain": 1
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 22,
+       "no": 4,
+       "abstain": 1
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 65,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 24,
+       "no": 7,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39441,
+     "time": "12:07",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 7,
+     "billTitle": {
+      "de": "Bundesbeschluss über den Verpflichtungskredit für den Bereich der Migration im Rahmen des Schweizer Beitrags zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten in der EU für die Jahre 2030–2036",
+      "fr": "Arrêté fédéral sur le crédit d’engagement relatif au domaine de la migration dans le cadre de la contribution de la Suisse visant à réduire les disparités économiques et sociales au sein l’UE pour les années 2030 à 2036",
+      "it": "Decreto federale che stanzia un credito d’impegno nel settore della migrazione nell’ambito del contributo svizzero per la riduzione delle disparità economiche e sociali nell’UE per il periodo 2030–2036"
+     },
+     "subject": "Eintreten",
+     "meaning": {
+      "yes": "Antrag der Mehrheit der APK und der Mehrheit der FK",
+      "no": "Antrag der Minderheit Schmid Pascall und der Minderheit Guggisberg der FK"
+     },
+     "tally": {
+      "yes": 120,
+      "no": 69,
+      "abstain": 6
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 22,
+       "no": 4,
+       "abstain": 1
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 65,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 26,
+       "no": 0,
+       "abstain": 5
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39442,
+     "time": "12:10",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 7,
+     "billTitle": {
+      "de": "Bundesbeschluss über den Verpflichtungskredit für den Bereich der Migration im Rahmen des Schweizer Beitrags zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten in der EU für die Jahre 2030–2036",
+      "fr": "Arrêté fédéral sur le crédit d’engagement relatif au domaine de la migration dans le cadre de la contribution de la Suisse visant à réduire les disparités économiques et sociales au sein l’UE pour les années 2030 à 2036",
+      "it": "Decreto federale che stanzia un credito d’impegno nel settore della migrazione nell’ambito del contributo svizzero per la riduzione delle disparità economiche e sociali nell’UE per il periodo 2030–2036"
+     },
+     "subject": "Art. 1 Abs. 1",
+     "meaning": {
+      "yes": "Antrag der Mehrheit der APK und Antrag der FK",
+      "no": "Antrag Hess Erich Nr. 119"
+     },
+     "tally": {
+      "yes": 122,
+      "no": 69,
+      "abstain": 4
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 23,
+       "no": 4,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 65,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 27,
+       "no": 0,
+       "abstain": 4
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39443,
+     "time": "12:11",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 7,
+     "billTitle": {
+      "de": "Bundesbeschluss über den Verpflichtungskredit für den Bereich der Migration im Rahmen des Schweizer Beitrags zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten in der EU für die Jahre 2030–2036",
+      "fr": "Arrêté fédéral sur le crédit d’engagement relatif au domaine de la migration dans le cadre de la contribution de la Suisse visant à réduire les disparités économiques et sociales au sein l’UE pour les années 2030 à 2036",
+      "it": "Decreto federale che stanzia un credito d’impegno nel settore della migrazione nell’ambito del contributo svizzero per la riduzione delle disparità economiche e sociali nell’UE per il periodo 2030–2036"
+     },
+     "subject": "Art. 1 Abs. 1",
+     "meaning": {
+      "yes": "Antrag der Mehrheit der APK und Antrag der FK",
+      "no": "Antrag Knutti Nr. 121"
+     },
+     "tally": {
+      "yes": 123,
+      "no": 67,
+      "abstain": 5
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 24,
+       "no": 2,
+       "abstain": 1
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 65,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 27,
+       "no": 0,
+       "abstain": 4
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39444,
+     "time": "12:11",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 7,
+     "billTitle": {
+      "de": "Bundesbeschluss über den Verpflichtungskredit für den Bereich der Migration im Rahmen des Schweizer Beitrags zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten in der EU für die Jahre 2030–2036",
+      "fr": "Arrêté fédéral sur le crédit d’engagement relatif au domaine de la migration dans le cadre de la contribution de la Suisse visant à réduire les disparités économiques et sociales au sein l’UE pour les années 2030 à 2036",
+      "it": "Decreto federale che stanzia un credito d’impegno nel settore della migrazione nell’ambito del contributo svizzero per la riduzione delle disparità economiche e sociali nell’UE per il periodo 2030–2036"
+     },
+     "subject": "Art. 1 Abs. 1",
+     "meaning": {
+      "yes": "Antrag der Mehrheit der APK und Antrag der FK",
+      "no": "Antrag der Minderheit Grüter"
+     },
+     "tally": {
+      "yes": 124,
+      "no": 66,
+      "abstain": 5
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 26,
+       "no": 1,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 65,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 26,
+       "no": 0,
+       "abstain": 5
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39445,
+     "time": "12:12",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 7,
+     "billTitle": {
+      "de": "Bundesbeschluss über den Verpflichtungskredit für den Bereich der Migration im Rahmen des Schweizer Beitrags zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten in der EU für die Jahre 2030–2036",
+      "fr": "Arrêté fédéral sur le crédit d’engagement relatif au domaine de la migration dans le cadre de la contribution de la Suisse visant à réduire les disparités économiques et sociales au sein l’UE pour les années 2030 à 2036",
+      "it": "Decreto federale che stanzia un credito d’impegno nel settore della migrazione nell’ambito del contributo svizzero per la riduzione delle disparità economiche e sociali nell’UE per il periodo 2030–2036"
+     },
+     "subject": "Art. 1 Abs. 1",
+     "meaning": {
+      "yes": "Antrag der Mehrheit der APK und Antrag der FK",
+      "no": "Antrag Heimgartner Nr. 118"
+     },
+     "tally": {
+      "yes": 124,
+      "no": 66,
+      "abstain": 5
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 26,
+       "no": 1,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 65,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 26,
+       "no": 0,
+       "abstain": 5
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39446,
+     "time": "12:13",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 7,
+     "billTitle": {
+      "de": "Bundesbeschluss über den Verpflichtungskredit für den Bereich der Migration im Rahmen des Schweizer Beitrags zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten in der EU für die Jahre 2030–2036",
+      "fr": "Arrêté fédéral sur le crédit d’engagement relatif au domaine de la migration dans le cadre de la contribution de la Suisse visant à réduire les disparités économiques et sociales au sein l’UE pour les années 2030 à 2036",
+      "it": "Decreto federale che stanzia un credito d’impegno nel settore della migrazione nell’ambito del contributo svizzero per la riduzione delle disparità economiche e sociali nell’UE per il periodo 2030–2036"
+     },
+     "subject": "Art. 1 Abs. 1",
+     "meaning": {
+      "yes": "Antrag der Mehrheit der APK und Antrag der FK",
+      "no": "Antrag Egger Mike Nr. 120"
+     },
+     "tally": {
+      "yes": 125,
+      "no": 66,
+      "abstain": 4
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 26,
+       "no": 1,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 65,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 27,
+       "no": 0,
+       "abstain": 4
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39447,
+     "time": "12:14",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 7,
+     "billTitle": {
+      "de": "Bundesbeschluss über den Verpflichtungskredit für den Bereich der Migration im Rahmen des Schweizer Beitrags zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten in der EU für die Jahre 2030–2036",
+      "fr": "Arrêté fédéral sur le crédit d’engagement relatif au domaine de la migration dans le cadre de la contribution de la Suisse visant à réduire les disparités économiques et sociales au sein l’UE pour les années 2030 à 2036",
+      "it": "Decreto federale che stanzia un credito d’impegno nel settore della migrazione nell’ambito del contributo svizzero per la riduzione delle disparità economiche e sociali nell’UE per il periodo 2030–2036"
+     },
+     "subject": "Art. 2",
+     "meaning": {
+      "yes": "Antrag der Mehrheit der APK und Antrag der FK",
+      "no": "Antrag der Minderheit Rutz Gregor"
+     },
+     "tally": {
+      "yes": 130,
+      "no": 64,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 27,
+       "no": 0,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 64,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 31,
+       "no": 0,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39448,
+     "time": "12:15",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 7,
+     "billTitle": {
+      "de": "Bundesbeschluss über den Verpflichtungskredit für den Bereich der Migration im Rahmen des Schweizer Beitrags zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten in der EU für die Jahre 2030–2036",
+      "fr": "Arrêté fédéral sur le crédit d’engagement relatif au domaine de la migration dans le cadre de la contribution de la Suisse visant à réduire les disparités économiques et sociales au sein l’UE pour les années 2030 à 2036",
+      "it": "Decreto federale che stanzia un credito d’impegno nel settore della migrazione nell’ambito del contributo svizzero per la riduzione delle disparità economiche e sociali nell’UE per il periodo 2030–2036"
+     },
+     "subject": "Gesamtabstimmung",
+     "meaning": {
+      "yes": "Annahme der Vorlage",
+      "no": "Ablehnung der Vorlage"
+     },
+     "tally": {
+      "yes": 118,
+      "no": 76,
+      "abstain": 1
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 22,
+       "no": 4,
+       "abstain": 1
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 65,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 24,
+       "no": 7,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39450,
+     "time": "12:16",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 8,
+     "billTitle": {
+      "de": "Bundesbeschluss über den Verpflichtungskredit für die einmalige zusätzliche finanzielle Verpflichtung im Bereich der Kohäsion im Rahmen des Abkommens über den regelmässigen finanziellen Beitrag der Schweiz zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten in der EU",
+      "fr": "Arrêté fédéral sur le crédit d’engagement relatif à l’engagement financier supplémentaire unique dans le domaine de la cohésion dans le cadre de l’accord relatif à la contribution financière régulière de la Suisse visant à réduire les disparités économiques et sociales au sein de l’UE",
+      "it": "Decreto federale che stanzia un credito d’impegno per l’impegno finanziario supplementare una tantum nel settore della coesione nell’ambito dell’Accordo sul contributo finanziario regolare della Svizzera per la riduzione delle disparità economiche e sociali nell’UE"
+     },
+     "subject": "Eintreten",
+     "meaning": {
+      "yes": "Antrag der Mehrheit der APK und der Mehrheit der FK (Eintreten)",
+      "no": "Antrag der Minderheit Büchel Roland und der Minderheit Guggisberg der FK"
+     },
+     "tally": {
+      "yes": 121,
+      "no": 69,
+      "abstain": 5
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 22,
+       "no": 4,
+       "abstain": 1
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 65,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 27,
+       "no": 0,
+       "abstain": 4
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39451,
+     "time": "12:17",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 8,
+     "billTitle": {
+      "de": "Bundesbeschluss über den Verpflichtungskredit für die einmalige zusätzliche finanzielle Verpflichtung im Bereich der Kohäsion im Rahmen des Abkommens über den regelmässigen finanziellen Beitrag der Schweiz zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten in der EU",
+      "fr": "Arrêté fédéral sur le crédit d’engagement relatif à l’engagement financier supplémentaire unique dans le domaine de la cohésion dans le cadre de l’accord relatif à la contribution financière régulière de la Suisse visant à réduire les disparités économiques et sociales au sein de l’UE",
+      "it": "Decreto federale che stanzia un credito d’impegno per l’impegno finanziario supplementare una tantum nel settore della coesione nell’ambito dell’Accordo sul contributo finanziario regolare della Svizzera per la riduzione delle disparità economiche e sociali nell’UE"
+     },
+     "subject": "Art. 1",
+     "meaning": {
+      "yes": "Antrag der APK und Antrag der FK",
+      "no": "Antrag Gartmann Nr. 122"
+     },
+     "tally": {
+      "yes": 121,
+      "no": 68,
+      "abstain": 6
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 23,
+       "no": 3,
+       "abstain": 1
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 65,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 26,
+       "no": 0,
+       "abstain": 5
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39452,
+     "time": "12:18",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 8,
+     "billTitle": {
+      "de": "Bundesbeschluss über den Verpflichtungskredit für die einmalige zusätzliche finanzielle Verpflichtung im Bereich der Kohäsion im Rahmen des Abkommens über den regelmässigen finanziellen Beitrag der Schweiz zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten in der EU",
+      "fr": "Arrêté fédéral sur le crédit d’engagement relatif à l’engagement financier supplémentaire unique dans le domaine de la cohésion dans le cadre de l’accord relatif à la contribution financière régulière de la Suisse visant à réduire les disparités économiques et sociales au sein de l’UE",
+      "it": "Decreto federale che stanzia un credito d’impegno per l’impegno finanziario supplementare una tantum nel settore della coesione nell’ambito dell’Accordo sul contributo finanziario regolare della Svizzera per la riduzione delle disparità economiche e sociali nell’UE"
+     },
+     "subject": "Art. 2",
+     "meaning": {
+      "yes": "Antrag der Mehrheit der APK und Antrag der FK",
+      "no": "Antrag der Minderheit Schmid Pascal"
+     },
+     "tally": {
+      "yes": 130,
+      "no": 64,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 27,
+       "no": 0,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 64,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 31,
+       "no": 0,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39453,
+     "time": "12:19",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 8,
+     "billTitle": {
+      "de": "Bundesbeschluss über den Verpflichtungskredit für die einmalige zusätzliche finanzielle Verpflichtung im Bereich der Kohäsion im Rahmen des Abkommens über den regelmässigen finanziellen Beitrag der Schweiz zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten in der EU",
+      "fr": "Arrêté fédéral sur le crédit d’engagement relatif à l’engagement financier supplémentaire unique dans le domaine de la cohésion dans le cadre de l’accord relatif à la contribution financière régulière de la Suisse visant à réduire les disparités économiques et sociales au sein de l’UE",
+      "it": "Decreto federale che stanzia un credito d’impegno per l’impegno finanziario supplementare una tantum nel settore della coesione nell’ambito dell’Accordo sul contributo finanziario regolare della Svizzera per la riduzione delle disparità economiche e sociali nell’UE"
+     },
+     "subject": "Gesamtabstimmung",
+     "meaning": {
+      "yes": "Annahme der Vorlage",
+      "no": "Ablehnung der Vorlage"
+     },
+     "tally": {
+      "yes": 118,
+      "no": 76,
+      "abstain": 1
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 22,
+       "no": 4,
+       "abstain": 1
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 65,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 24,
+       "no": 7,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39454,
+     "time": "12:20",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 5,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung des Protokolls zwischen der Schweiz und der EU über die parlamentarische Zusammenarbeit (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation du protocole entre la Suisse et l’UE sur la coopération parlementaire (Bilatérales III)",
+      "it": "Decreto federale che approva il Protocollo tra la Svizzera e l’UE riguardante la cooperazione parlamentare (Bilaterali III)"
+     },
+     "subject": "Eintreten",
+     "meaning": {
+      "yes": "Antrag der Mehrheit der APK und der Mehrheit der SPK (Eintreten)",
+      "no": "Antrag der Minderheit Rutz Gregor und der Minderheit Glarner der SPK (Nichteintreten)"
+     },
+     "tally": {
+      "yes": 121,
+      "no": 65,
+      "abstain": 9
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 23,
+       "no": 0,
+       "abstain": 4
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 65,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 26,
+       "no": 0,
+       "abstain": 5
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39455,
+     "time": "12:21",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 5,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung des Protokolls zwischen der Schweiz und der EU über die parlamentarische Zusammenarbeit (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation du protocole entre la Suisse et l’UE sur la coopération parlementaire (Bilatérales III)",
+      "it": "Decreto federale che approva il Protocollo tra la Svizzera e l’UE riguardante la cooperazione parlamentare (Bilaterali III)"
+     },
+     "subject": "Art. 2",
+     "meaning": {
+      "yes": "Antrag der Mehrheit der APK und der Mehrheit der SPK",
+      "no": "Antrag der Minderheit Steinemann und der Minderheit Glarner der SPK"
+     },
+     "tally": {
+      "yes": 128,
+      "no": 65,
+      "abstain": 2
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 27,
+       "no": 0,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 65,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 29,
+       "no": 0,
+       "abstain": 2
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39456,
+     "time": "12:22",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 5,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung des Protokolls zwischen der Schweiz und der EU über die parlamentarische Zusammenarbeit (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation du protocole entre la Suisse et l’UE sur la coopération parlementaire (Bilatérales III)",
+      "it": "Decreto federale che approva il Protocollo tra la Svizzera e l’UE riguardante la cooperazione parlamentare (Bilaterali III)"
+     },
+     "subject": "Gesamtabstimmung",
+     "meaning": {
+      "yes": "Annahme der Vorlage",
+      "no": "Ablehnung der Vorlage"
+     },
+     "tally": {
+      "yes": 119,
+      "no": 75,
+      "abstain": 1
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 23,
+       "no": 3,
+       "abstain": 1
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 65,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 24,
+       "no": 7,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39457,
+     "time": "12:22",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": null,
+     "meaning": {
+      "yes": "Annahme des Antrages Riner Nr. 103",
+      "no": "Ablehnung des Antrages"
+     },
+     "tally": {
+      "yes": 63,
+      "no": 118,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 1,
+       "no": 24,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 62,
+       "no": 0,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 0,
+       "no": 26,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 0,
+       "no": 7,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 0,
+       "no": 21,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 0,
+       "no": 40,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39458,
+     "time": "12:23",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": null,
+     "meaning": {
+      "yes": "Annahme des Antrages Riner Nr. 104",
+      "no": "Ablehnung des Antrages"
+     },
+     "tally": {
+      "yes": 64,
+      "no": 129,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 0,
+       "no": 27,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 64,
+       "no": 0,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 0,
+       "no": 30,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 0,
+       "no": 9,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 0,
+       "no": 22,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 0,
+       "no": 41,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39459,
+     "time": "12:24",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": null,
+     "meaning": {
+      "yes": "Annahme des Antrages Heimgartner Nr. 105",
+      "no": "Ablehnung des Antrages"
+     },
+     "tally": {
+      "yes": 66,
+      "no": 128,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 0,
+       "no": 27,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 65,
+       "no": 0,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 1,
+       "no": 29,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 0,
+       "no": 9,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 0,
+       "no": 22,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 0,
+       "no": 41,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39460,
+     "time": "12:24",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": null,
+     "meaning": {
+      "yes": "Annahme des Antrages Hess Erich Nr. 106",
+      "no": "Ablehnung des Antrages"
+     },
+     "tally": {
+      "yes": 65,
+      "no": 130,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 0,
+       "no": 27,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 65,
+       "no": 0,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 0,
+       "no": 31,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 0,
+       "no": 9,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 0,
+       "no": 22,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 0,
+       "no": 41,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39461,
+     "time": "12:25",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": null,
+     "meaning": {
+      "yes": "Annahme des Antrages Gartmann Nr. 107",
+      "no": "Ablehnung des Antrages"
+     },
+     "tally": {
+      "yes": 66,
+      "no": 129,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 0,
+       "no": 27,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 65,
+       "no": 0,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 0,
+       "no": 31,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 0,
+       "no": 9,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 1,
+       "no": 21,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 0,
+       "no": 41,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39462,
+     "time": "12:25",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": null,
+     "meaning": {
+      "yes": "Annahme des Antrages Gartmann Nr. 108",
+      "no": "Ablehnung des Antrages"
+     },
+     "tally": {
+      "yes": 65,
+      "no": 130,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 0,
+       "no": 27,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 65,
+       "no": 0,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 0,
+       "no": 31,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 0,
+       "no": 9,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 0,
+       "no": 22,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 0,
+       "no": 41,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39463,
+     "time": "12:26",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": null,
+     "meaning": {
+      "yes": "Annahme des Antrages Knutti Nr. 109",
+      "no": "Ablehnung des Antrages"
+     },
+     "tally": {
+      "yes": 65,
+      "no": 130,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 0,
+       "no": 27,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 65,
+       "no": 0,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 0,
+       "no": 31,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 0,
+       "no": 9,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 0,
+       "no": 22,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 0,
+       "no": 41,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39464,
+     "time": "12:26",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": null,
+     "meaning": {
+      "yes": "Annahme des Antrtages Knutti Nr. 110",
+      "no": "Ablehnung des Antrages"
+     },
+     "tally": {
+      "yes": 65,
+      "no": 130,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 0,
+       "no": 27,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 65,
+       "no": 0,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 0,
+       "no": 31,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 0,
+       "no": 9,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 0,
+       "no": 22,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 0,
+       "no": 41,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39465,
+     "time": "12:27",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": null,
+     "meaning": {
+      "yes": "Annahme des Antrages Knutti Nr. 111",
+      "no": "Ablehnung des Antrages"
+     },
+     "tally": {
+      "yes": 64,
+      "no": 131,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 0,
+       "no": 27,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 64,
+       "no": 1,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 0,
+       "no": 31,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 0,
+       "no": 9,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 0,
+       "no": 22,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 0,
+       "no": 41,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39466,
+     "time": "12:28",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": null,
+     "meaning": {
+      "yes": "Annahme des Antrages Fischer Benjamin Nr. 112",
+      "no": "Ablehnung des Antrages"
+     },
+     "tally": {
+      "yes": 63,
+      "no": 126,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 0,
+       "no": 27,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 63,
+       "no": 0,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 0,
+       "no": 30,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 0,
+       "no": 8,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 0,
+       "no": 21,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 0,
+       "no": 40,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39484,
+     "time": "18:16",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": "Art. 2a",
+     "meaning": {
+      "yes": "Annahme des Antrages Wyssmann Nr. 2",
+      "no": "Ablehnung des Antrages"
+     },
+     "tally": {
+      "yes": 66,
+      "no": 132,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 0,
+       "no": 27,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 66,
+       "no": 0,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 0,
+       "no": 31,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 0,
+       "no": 10,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 0,
+       "no": 23,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 0,
+       "no": 41,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39485,
+     "time": "18:17",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 10,
+     "billTitle": {
+      "de": "Paket «Stabilisierung und Weiterentwicklung der Beziehungen Schweiz–EU (Bilaterale III)»",
+      "fr": "Paquet « Stabilisation et développement des relations Suisse-UE (Bilatérales III) »",
+      "it": "Pacchetto «Stabilizzazione e sviluppo delle relazioni Svizzera–UE (Bilaterali III)»"
+     },
+     "subject": "Ziffer römisch IIa",
+     "meaning": {
+      "yes": "Annahme des Antrages Glur Nr. 3",
+      "no": "Ablehnung des Antrages"
+     },
+     "tally": {
+      "yes": 66,
+      "no": 132,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 0,
+       "no": 27,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 66,
+       "no": 0,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 0,
+       "no": 31,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 0,
+       "no": 10,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 0,
+       "no": 23,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 0,
+       "no": 41,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39486,
+     "time": "18:19",
+     "business": "26.023",
+     "businessId": 20260023,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung und die Umsetzung der Abkommen über die Stabilisierung der Beziehungen zwischen der Schweiz und der EU (Bilaterale III)",
+      "fr": "Arrêté fédéral portant approbation et mise en œuvre des accords relatifs à la stabilisation des relations entre la Suisse et l’UE (Bilatérales III)",
+      "it": "Decreto federale che approva e traspone nel diritto svizzero gli accordi relativi alla stabilizzazione delle relazioni Svizzera–UE (Bilaterali III)"
+     },
+     "subject": "Titel, Art. 1 Abs. 2, Art. 2 und 3 (und Entwürfe 10 und 15)",
+     "meaning": {
+      "yes": "Antrag der Mehrheit der APK und der Minderheit I Tschopp der SPK (fakultatives Referendum)",
+      "no": "Antrag der Mehrheit der SPK und der Minderheit Rutz Gregor (obligatorisches Referendum)"
+     },
+     "tally": {
+      "yes": 104,
+      "no": 93,
+      "abstain": 1
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 15,
+       "no": 12,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 66,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 15,
+       "no": 15,
+       "abstain": 1
+      },
+      "GLP": {
+       "yes": 10,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 23,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
     }
    ]
   }
  },
  "decisions": [
+  {
+   "council": "N",
+   "business": "25.078",
+   "businessId": 20250078,
+   "bill": 1,
+   "text": {
+    "de": "Beschluss gemäss Entwurf",
+    "fr": "Décision conforme au projet",
+    "it": "Decisione secondo il disegno (progetto)"
+   }
+  },
+  {
+   "council": "N",
+   "business": "24.472",
+   "businessId": 20240472,
+   "bill": 0,
+   "text": {
+    "de": "Folge gegeben",
+    "fr": "Donné suite",
+    "it": "È dato seguito"
+   }
+  },
+  {
+   "council": "N",
+   "business": "24.478",
+   "businessId": 20240478,
+   "bill": 0,
+   "text": {
+    "de": "Keine Folge gegeben",
+    "fr": "Refusé de donner suite",
+    "it": "Non è dato seguito"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.023",
+   "businessId": 20260023,
+   "bill": 6,
+   "text": {
+    "de": "Zustimmung",
+    "fr": "Adhésion",
+    "it": "Adesione"
+   }
+  },
   {
    "council": "N",
    "business": "26.042",
@@ -5698,11 +10286,55 @@
    "council": "N",
    "business": "26.023",
    "businessId": 20260023,
+   "bill": 8,
+   "text": {
+    "de": "Zustimmung",
+    "fr": "Adhésion",
+    "it": "Adesione"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.023",
+   "businessId": 20260023,
+   "bill": 5,
+   "text": {
+    "de": "Zustimmung",
+    "fr": "Adhésion",
+    "it": "Adesione"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.023",
+   "businessId": 20260023,
+   "bill": 7,
+   "text": {
+    "de": "Zustimmung",
+    "fr": "Adhésion",
+    "it": "Adesione"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.023",
+   "businessId": 20260023,
    "bill": 1,
    "text": {
-    "de": "Fortsetzung",
-    "fr": "Suite",
-    "it": "Continuazione"
+    "de": "Abweichung",
+    "fr": "Divergences",
+    "it": "Deroga"
+   }
+  },
+  {
+   "council": "S",
+   "business": "26.042",
+   "businessId": 20260042,
+   "bill": 1,
+   "text": {
+    "de": "Zustimmung",
+    "fr": "Adhésion",
+    "it": "Adesione"
    }
   }
  ]
