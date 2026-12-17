@@ -1,0 +1,2585 @@
+{
+ "_meta": {
+  "license": "LicenseRef-opendata.swiss-terms_by",
+  "licenseUrl": "https://opendata.swiss/en/terms-of-use",
+  "attribution": "Parliamentary Services of the Federal Assembly (parlament.ch)",
+  "commercialReuse": "yes, with credit",
+  "source": "Federal Assembly OData web service (ws.parlament.ch)",
+  "fetchedAt": "2026-12-17T11:34:43+00:00",
+  "probe": {
+   "transcripts": "/Date(1797510761674)/",
+   "lastVote": 39505,
+   "meetings": [
+    [
+     "5323",
+     "/Date(1797510457038)/"
+    ],
+    [
+     "5324",
+     "/Date(1797505552120)/"
+    ]
+   ]
+  }
+ },
+ "date": "2026-12-17",
+ "session": {
+  "id": 5216,
+  "season": "winter",
+  "year": 2026
+ },
+ "councils": {
+  "N": {
+   "agenda": [
+    {
+     "subject": 83754,
+     "meeting": 5323,
+     "items": [
+      {
+       "business": "26.424",
+       "businessId": 20260424,
+       "title": {
+        "de": "Parlamentarische Initiative RK-S. Anpassung der Lohnbestimmungen für von der Vereinigten Bundesversammlung gewählte Personen",
+        "fr": "Initiative parlementaire CAJ-E. Adaptation des dispositions salariales relatives aux personnes élues par l'Assemblée fédérale"
+       },
+       "note": "Zweitrat - Deuxième Conseil"
+      }
+     ]
+    },
+    {
+     "subject": 83755,
+     "meeting": 5323,
+     "items": [
+      {
+       "business": "26.051",
+       "businessId": 20260051,
+       "title": {
+        "de": "Finanzierung der Rüstungsausgaben der Armee durch Erhöhung des MWST-Satzes",
+        "fr": "Financement de dépenses d'armement de l'armée au moyen d'un relèvement de la TVA"
+       },
+       "note": "Differenzen - Divergences"
+      }
+     ]
+    },
+    {
+     "subject": 83762,
+     "meeting": 5323,
+     "items": [
+      {
+       "business": "26.4713",
+       "businessId": 20264713,
+       "title": {
+        "de": "Postulat RK-N. Zivilrechtliche Haftung im F-35-Dossier und künftiges Rechtsrisikomanagement bei Armasuisse",
+        "fr": "Postulat CAJ-N. Responsabilité civile dans le dossier du F-35 et gestion des risques juridiques à l'avenir au sein d'Armasuisse"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83757,
+     "meeting": 5323,
+     "items": [
+      {
+       "business": "26.048",
+       "businessId": 20260048,
+       "title": {
+        "de": "Weiterentwicklung des Schengen-Besitzstands. Genehmigung",
+        "fr": "Développement de l'acquis de Schengen. Approbation"
+       },
+       "note": "Zweitrat - Deuxième Conseil"
+      }
+     ]
+    },
+    {
+     "subject": 83761,
+     "meeting": 5323,
+     "items": [
+      {
+       "business": "25.100",
+       "businessId": 20250100,
+       "title": {
+        "de": "Änderung des Niederlassungsabkommens zwischen der Schweiz und dem Iran. Genehmigung",
+        "fr": "Protocole d'amendement à la Convention d'établissement conclue entre la Suisse et l'Iran. Approbation"
+       },
+       "note": "Zweitrat - Deuxième Conseil"
+      }
+     ]
+    },
+    {
+     "subject": 83770,
+     "meeting": 5323,
+     "items": [
+      {
+       "business": "25.500",
+       "businessId": 20250500,
+       "title": {
+        "de": "Parlamentarische Initiative Trede Aline. Zusammensetzung der Immunitätskommission anpassen",
+        "fr": "Initiative parlementaire Trede Aline. Modifier la composition de la Commission de l'immunité"
+       },
+       "note": "Vorprüfung - Examen préalable"
+      }
+     ]
+    },
+    {
+     "subject": 83766,
+     "meeting": 5323,
+     "items": [
+      {
+       "business": "25.470",
+       "businessId": 20250470,
+       "title": {
+        "de": "Parlamentarische Initiative Gysin Greta. Ausstandspflicht bei direktem persönlichem Interesse",
+        "fr": "Initiative parlementaire Gysin Greta. Obligation de se récuser en cas d'intérêt personnel direct",
+        "it": "Iniziativa parlamentare Gysin Greta. Obbligo di ricusa in caso di interessi personali diretti"
+       },
+       "note": "Vorprüfung - Examen préalable"
+      }
+     ]
+    },
+    {
+     "subject": 83768,
+     "meeting": 5323,
+     "items": [
+      {
+       "business": "25.471",
+       "businessId": 20250471,
+       "title": {
+        "de": "Parlamentarische Initiative Gysin Greta. Deklarationspflicht für Einkünfte aus ausserparlamentarischen Mandaten nach Einkommensklassen",
+        "fr": "Initiative parlementaire Gysin Greta. Déclaration obligatoire par fourchette des revenus provenant de mandats extraparlementaires",
+        "it": "Iniziativa parlamentare Gysin Greta. Obbligo di dichiarare i redditi derivanti da mandati extraparlamentari per categorie di importo"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83790,
+     "meeting": 5323,
+     "items": [
+      {
+       "business": "25.472",
+       "businessId": 20250472,
+       "title": {
+        "de": "Parlamentarische Initiative Flach Beat. Deine digitale Stimme zählt. Petition mit Wirkung. Einführung der digitalen Petition",
+        "fr": "Initiative parlementaire Flach Beat. Ta voix numérique compte ! Création de la pétition numérique, un instrument efficace"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83773,
+     "meeting": 5323,
+     "items": [
+      {
+       "business": "25.475",
+       "businessId": 20250475,
+       "title": {
+        "de": "Parlamentarische Initiative Grüne Fraktion. Für ein gerechtes KVG und die Entlastung der Spitäler, aber nicht auf dem Buckel der Patientinnen und Patienten",
+        "fr": "Initiative parlementaire groupe des Verts. Pour une LAMal équitable et un allègement de la charge des hôpitaux, mais pas sur le dos des patients"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83778,
+     "meeting": 5323,
+     "items": [
+      {
+       "business": "25.479",
+       "businessId": 20250479,
+       "title": {
+        "de": "Parlamentarische Initiative Golay Roger. Genug Bürokratie! Für einen Frühlingsputz der Gesetze und Verordnungen",
+        "fr": "Initiative parlementaire Golay Roger. Trop de bureaucratie ! Pour un grand ménage dans les lois et ordonnances"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83776,
+     "meeting": 5323,
+     "items": [
+      {
+       "business": "26.9009",
+       "businessId": 20269009,
+       "title": {
+        "de": "Gebündelte Abstimmungen",
+        "fr": "Votes groupés"
+       },
+       "note": null
+      }
+     ]
+    }
+   ],
+   "meetings": [
+    {
+     "id": 5323,
+     "begin": "08:00"
+    }
+   ],
+   "speeches": [
+    {
+     "subject": 83754,
+     "start": "08:01",
+     "end": "08:05",
+     "name": "Mahaim Raphaël",
+     "role": "Mit-M",
+     "group": "GPS",
+     "canton": "VD"
+    },
+    {
+     "subject": 83754,
+     "start": "08:06",
+     "end": "08:10",
+     "name": "Bregy Philipp Matthias",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "VS"
+    },
+    {
+     "subject": 83754,
+     "start": "08:10",
+     "end": "08:11",
+     "name": "Portmann Hans-Peter",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83754,
+     "start": "08:11",
+     "end": "08:11",
+     "name": "Bregy Philipp Matthias",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "VS"
+    },
+    {
+     "subject": 83754,
+     "start": "08:12",
+     "end": "08:14",
+     "name": "Keller-Sutter Karin",
+     "role": "BR-F",
+     "group": null,
+     "canton": "SG"
+    },
+    {
+     "subject": 83754,
+     "start": "08:14",
+     "end": "08:17",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83754,
+     "start": "08:17",
+     "end": "08:18",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83755,
+     "start": "08:18",
+     "end": "08:19",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83755,
+     "start": "08:19",
+     "end": "08:21",
+     "name": "Schilliger Peter",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "LU"
+    },
+    {
+     "subject": 83755,
+     "start": "08:21",
+     "end": "08:24",
+     "name": "Addor Jean-Luc",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "VS"
+    },
+    {
+     "subject": 83755,
+     "start": "08:24",
+     "end": "08:27",
+     "name": "Andrey Gerhard",
+     "role": "Mit-M",
+     "group": "GPS",
+     "canton": "FR"
+    },
+    {
+     "subject": 83755,
+     "start": "08:28",
+     "end": "08:29",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83762,
+     "start": "08:29",
+     "end": "08:30",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83757,
+     "start": "08:30",
+     "end": "08:30",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83757,
+     "start": "08:30",
+     "end": "08:34",
+     "name": "Chappuis Isabelle",
+     "role": "Mit-F",
+     "group": "MITTE",
+     "canton": "VD"
+    },
+    {
+     "subject": 83757,
+     "start": "08:34",
+     "end": "08:39",
+     "name": "Seiler Graf Priska",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83757,
+     "start": "08:40",
+     "end": "08:46",
+     "name": "Addor Jean-Luc",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "VS"
+    },
+    {
+     "subject": 83757,
+     "start": "08:46",
+     "end": "08:46",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83757,
+     "start": "08:46",
+     "end": "08:47",
+     "name": "Pahud Yvan",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "VD"
+    },
+    {
+     "subject": 83757,
+     "start": "08:47",
+     "end": "08:48",
+     "name": "Addor Jean-Luc",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "VS"
+    },
+    {
+     "subject": 83757,
+     "start": "08:48",
+     "end": "08:55",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83757,
+     "start": "08:56",
+     "end": "08:56",
+     "name": "Gredig Corina",
+     "role": "Mit-F",
+     "group": "GLP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83757,
+     "start": "08:56",
+     "end": "08:57",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83757,
+     "start": "08:57",
+     "end": "08:57",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83757,
+     "start": "08:57",
+     "end": "08:59",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83757,
+     "start": "08:59",
+     "end": "09:00",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83761,
+     "start": "09:00",
+     "end": "09:01",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83761,
+     "start": "09:01",
+     "end": "09:03",
+     "name": "Locher Miriam",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "BL"
+    },
+    {
+     "subject": 83761,
+     "start": "09:03",
+     "end": "09:06",
+     "name": "Bühler Manfred",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83761,
+     "start": "09:06",
+     "end": "09:08",
+     "name": "Jans Beat",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BS"
+    },
+    {
+     "subject": 83761,
+     "start": "09:08",
+     "end": "09:09",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83761,
+     "start": "09:09",
+     "end": "09:10",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83770,
+     "start": "09:10",
+     "end": "09:11",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83766,
+     "start": "09:11",
+     "end": "09:11",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83766,
+     "start": "09:11",
+     "end": "09:15",
+     "name": "Gysin Greta",
+     "role": "Mit-F",
+     "group": "GPS",
+     "canton": "TI"
+    },
+    {
+     "subject": 83766,
+     "start": "09:15",
+     "end": "09:16",
+     "name": "Wyssmann Rémy",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "SO"
+    },
+    {
+     "subject": 83766,
+     "start": "09:16",
+     "end": "09:16",
+     "name": "Gysin Greta",
+     "role": "Mit-F",
+     "group": "GPS",
+     "canton": "TI"
+    },
+    {
+     "subject": 83766,
+     "start": "09:17",
+     "end": "09:21",
+     "name": "Dünki-Bättig Michèle",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83766,
+     "start": "09:21",
+     "end": "09:22",
+     "name": "Portmann Hans-Peter",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83766,
+     "start": "09:22",
+     "end": "09:22",
+     "name": "Dünki-Bättig Michèle",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83766,
+     "start": "09:22",
+     "end": "09:26",
+     "name": "Weber Céline",
+     "role": "Mit-F",
+     "group": "GLP",
+     "canton": "VD"
+    },
+    {
+     "subject": 83766,
+     "start": "09:26",
+     "end": "09:31",
+     "name": "Riner Christoph",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "AG"
+    },
+    {
+     "subject": 83768,
+     "start": "09:32",
+     "end": "09:32",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83768,
+     "start": "09:32",
+     "end": "09:35",
+     "name": "Gysin Greta",
+     "role": "Mit-F",
+     "group": "GPS",
+     "canton": "TI"
+    },
+    {
+     "subject": 83768,
+     "start": "09:35",
+     "end": "09:36",
+     "name": "Bläsi Thomas",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "GE"
+    },
+    {
+     "subject": 83768,
+     "start": "09:36",
+     "end": "09:36",
+     "name": "Gysin Greta",
+     "role": "Mit-F",
+     "group": "GPS",
+     "canton": "TI"
+    },
+    {
+     "subject": 83768,
+     "start": "09:36",
+     "end": "09:40",
+     "name": "Kälin Irène",
+     "role": "Mit-F",
+     "group": "GPS",
+     "canton": "AG"
+    },
+    {
+     "subject": 83768,
+     "start": "09:40",
+     "end": "09:45",
+     "name": "Wasserfallen Christian",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83790,
+     "start": "09:45",
+     "end": "09:46",
+     "name": "Rumy Farah",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "SO"
+    },
+    {
+     "subject": 83773,
+     "start": "09:46",
+     "end": "09:46",
+     "name": "Rumy Farah",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "SO"
+    },
+    {
+     "subject": 83773,
+     "start": "09:46",
+     "end": "09:50",
+     "name": "Weichelt Manuela",
+     "role": "Mit-F",
+     "group": "GPS",
+     "canton": "ZG"
+    },
+    {
+     "subject": 83773,
+     "start": "09:51",
+     "end": "09:55",
+     "name": "Porchet Léonore",
+     "role": "Mit-F",
+     "group": "GPS",
+     "canton": "VD"
+    },
+    {
+     "subject": 83773,
+     "start": "09:55",
+     "end": "10:00",
+     "name": "Amaudruz Céline",
+     "role": "Mit-F",
+     "group": "SVP",
+     "canton": "GE"
+    },
+    {
+     "subject": 83778,
+     "start": "10:00",
+     "end": "10:06",
+     "name": "Golay Roger",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "GE"
+    },
+    {
+     "subject": 83778,
+     "start": "10:06",
+     "end": "10:10",
+     "name": "Glarner Andreas",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "AG"
+    },
+    {
+     "subject": 83778,
+     "start": "10:10",
+     "end": "10:13",
+     "name": "Gysin Greta",
+     "role": "Mit-F",
+     "group": "GPS",
+     "canton": "TI"
+    },
+    {
+     "subject": 83778,
+     "start": "10:13",
+     "end": "10:16",
+     "name": "Jost Marc",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "BE"
+    },
+    {
+     "subject": 83778,
+     "start": "10:17",
+     "end": "10:17",
+     "name": "Golay Roger",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "GE"
+    },
+    {
+     "subject": 83778,
+     "start": "10:17",
+     "end": "10:18",
+     "name": "Jost Marc",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "BE"
+    }
+   ],
+   "votes": [
+    {
+     "id": 39495,
+     "time": "08:17",
+     "business": "26.424",
+     "businessId": 20260424,
+     "bill": 1,
+     "billTitle": {
+      "de": "Verordnung der Bundesversammlung über die Anpassung der Lohnbestimmungen für von der Vereinigten Bundesversammlung gewählte Personen",
+      "fr": "Ordonnance de l’Assemblée fédérale concernant l’adaptation des dispositions salariales relatives aux personnes élues par l’Assemblée fédérale",
+      "it": "Ordinanza dell’Assemblea federale concernente l’adeguamento delle disposizioni salariali per le persone elette dall’Assemblea federale plenaria"
+     },
+     "subject": "Gesamtabstimmung",
+     "meaning": {
+      "yes": "Annahme der Vorlage",
+      "no": "Ablehnung der Vorlage"
+     },
+     "tally": {
+      "yes": 175,
+      "no": 0,
+      "abstain": 1
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 26,
+       "no": 0,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 56,
+       "no": 0,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 30,
+       "no": 0,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 8,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 18,
+       "no": 0,
+       "abstain": 1
+      },
+      "SP": {
+       "yes": 37,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39496,
+     "time": "08:28",
+     "business": "26.051",
+     "businessId": 20260051,
+     "bill": 3,
+     "billTitle": {
+      "de": "Bundesgesetz über den Rüstungsfonds (Rüstungsfondsgesetz, RüFG)",
+      "fr": "Loi fédérale sur le fonds pour l’armement (LFArm)",
+      "it": "Legge federale sul Fondo per gli armamenti (LFArm)"
+     },
+     "subject": "Art. 10 Abs. 1, 2, 3 und 4",
+     "meaning": {
+      "yes": "Annahme des Antrages der Einigungskonferenz",
+      "no": "Ablehnung des Antrages der Einigungskonferenz"
+     },
+     "tally": {
+      "yes": 121,
+      "no": 57,
+      "abstain": 3
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 27,
+       "no": 0,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 56,
+       "no": 0,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 30,
+       "no": 0,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 8,
+       "no": 0,
+       "abstain": 1
+      },
+      "GPS": {
+       "yes": 0,
+       "no": 21,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 0,
+       "no": 36,
+       "abstain": 2
+      }
+     }
+    },
+    {
+     "id": 39497,
+     "time": "08:58",
+     "business": "26.048",
+     "businessId": 20260048,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung des Notenaustauschs zwischen der Schweiz und der EU betreffend die Übernahme des Durchführungsbeschlusses K(2025) 2696 endg. zur Änderung des Durchführungsbeschlusses K(2022) 8993 endg. über das Volumen des Instruments für finanzielle Hilfe im Bereich Grenzverwaltung und Visumpolitik (Weiterentwicklung des Schengen-Besitzstands)",
+      "fr": "Arrêté fédéral portant approbation de l’échange de notes entre la Suisse et l’UE concernant la reprise de la décision d’exécution C(2025) 2696 final modifiant la décision d’exécution C(2022) 8993 final pour ce qui est de l’enveloppe de l’instrument de soutien financier à la gestion des frontières et à la politique des visas (Développement de l’acquis de Schengen)",
+      "it": "Decreto federale che approva lo scambio di note tra la Svizzera e l’UE concernente il recepimento della decisione di esecuzione C(2025) 2696 finale che modifica la decisione di esecuzione C(2022) 8993 finale relativa alla dotazione dello strumento di sostegno finanziario per la gestione delle frontiere e la politica dei visti (Sviluppo dell’acquis di Schengen)"
+     },
+     "subject": "Eintreten",
+     "meaning": {
+      "yes": "Antrag der Mehrheit (Eintreten)",
+      "no": "Antrag der Minderheit Addor (Nichteintreten)"
+     },
+     "tally": {
+      "yes": 129,
+      "no": 64,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 27,
+       "no": 0,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 64,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 30,
+       "no": 0,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39498,
+     "time": "09:00",
+     "business": "26.048",
+     "businessId": 20260048,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung des Notenaustauschs zwischen der Schweiz und der EU betreffend die Übernahme des Durchführungsbeschlusses K(2025) 2696 endg. zur Änderung des Durchführungsbeschlusses K(2022) 8993 endg. über das Volumen des Instruments für finanzielle Hilfe im Bereich Grenzverwaltung und Visumpolitik (Weiterentwicklung des Schengen-Besitzstands)",
+      "fr": "Arrêté fédéral portant approbation de l’échange de notes entre la Suisse et l’UE concernant la reprise de la décision d’exécution C(2025) 2696 final modifiant la décision d’exécution C(2022) 8993 final pour ce qui est de l’enveloppe de l’instrument de soutien financier à la gestion des frontières et à la politique des visas (Développement de l’acquis de Schengen)",
+      "it": "Decreto federale che approva lo scambio di note tra la Svizzera e l’UE concernente il recepimento della decisione di esecuzione C(2025) 2696 finale che modifica la decisione di esecuzione C(2022) 8993 finale relativa alla dotazione dello strumento di sostegno finanziario per la gestione delle frontiere e la politica dei visti (Sviluppo dell’acquis di Schengen)"
+     },
+     "subject": "Gesamtabstimmung",
+     "meaning": {
+      "yes": "Annahme der Vorlage",
+      "no": "Ablehnung der Vorlage"
+     },
+     "tally": {
+      "yes": 125,
+      "no": 64,
+      "abstain": 4
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 27,
+       "no": 0,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 64,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 30,
+       "no": 0,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 19,
+       "no": 0,
+       "abstain": 3
+      },
+      "SP": {
+       "yes": 40,
+       "no": 0,
+       "abstain": 1
+      }
+     }
+    },
+    {
+     "id": 39499,
+     "time": "09:10",
+     "business": "25.100",
+     "businessId": 20250100,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung des Änderungsprotokolls zum Niederlassungsabkommen zwischen der Schweiz und dem Iran",
+      "fr": "Arrêté fédéral portant approbation du protocole d’amendement à la Convention d’établissement conclue entre la Suisse et l’Iran",
+      "it": "Decreto federale che approva il Protocollo di modifica alla Convenzione di domicilio tra la Svizzera e l’Iran"
+     },
+     "subject": "Gesamtabstimmung",
+     "meaning": {
+      "yes": "Annahme der Vorlage",
+      "no": "Ablehnung der Vorlage"
+     },
+     "tally": {
+      "yes": 189,
+      "no": 0,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 27,
+       "no": 0,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 61,
+       "no": 0,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 29,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39500,
+     "time": "10:19",
+     "business": "25.500",
+     "businessId": 20250500,
+     "bill": null,
+     "billTitle": {
+      "de": "Zusammensetzung der Immunitätskommission anpassen",
+      "fr": "Modifier la composition de la Commission de l’immunité",
+      "it": "Adeguare la composizione della Commissione dell’immunità"
+     },
+     "subject": null,
+     "meaning": {
+      "yes": "Antrag des Büros (keine Folge geben)",
+      "no": "Antrag der Urheberin (Folge geben)"
+     },
+     "tally": {
+      "yes": 171,
+      "no": 23,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 27,
+       "no": 0,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 65,
+       "no": 0,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 29,
+       "no": 0,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 0,
+       "no": 23,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39501,
+     "time": "10:20",
+     "business": "25.470",
+     "businessId": 20250470,
+     "bill": null,
+     "billTitle": {
+      "de": "Ausstandspflicht bei direktem persönlichem Interesse",
+      "fr": "Obligation de se récuser en cas d'intérêt personnel direct",
+      "it": "Obbligo di ricusa in caso di interessi personali diretti"
+     },
+     "subject": null,
+     "meaning": {
+      "yes": "Antrag der Mehrheit (keine Folge geben)",
+      "no": "Antrag der Minderheit Dünki-Bättig (Folge geben)"
+     },
+     "tally": {
+      "yes": 125,
+      "no": 67,
+      "abstain": 2
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 27,
+       "no": 0,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 62,
+       "no": 2,
+       "abstain": 1
+      },
+      "MITTE": {
+       "yes": 28,
+       "no": 1,
+       "abstain": 1
+      },
+      "GLP": {
+       "yes": 8,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 0,
+       "no": 23,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 0,
+       "no": 41,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39502,
+     "time": "10:21",
+     "business": "25.471",
+     "businessId": 20250471,
+     "bill": null,
+     "billTitle": {
+      "de": "Deklarationspflicht für Einkünfte aus ausserparlamentarischen Mandaten nach Einkommensklassen",
+      "fr": "Déclaration obligatoire par fourchette des revenus provenant de mandats extraparlementaires",
+      "it": "Obbligo di dichiarare i redditi derivanti da mandati extraparlamentari per categorie di importo"
+     },
+     "subject": null,
+     "meaning": {
+      "yes": "Antrag der Mehrheit (keine Folge geben)",
+      "no": "Antrag der Minderheit Kälin (Folge geben)"
+     },
+     "tally": {
+      "yes": 111,
+      "no": 83,
+      "abstain": 1
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 27,
+       "no": 0,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 59,
+       "no": 5,
+       "abstain": 1
+      },
+      "MITTE": {
+       "yes": 23,
+       "no": 7,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 2,
+       "no": 7,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 0,
+       "no": 23,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 0,
+       "no": 41,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39504,
+     "time": "10:23",
+     "business": "25.475",
+     "businessId": 20250475,
+     "bill": null,
+     "billTitle": {
+      "de": "Für ein gerechtes KVG und die Entlastung der Spitäler, aber nicht auf dem Buckel der Patientinnen und Patienten",
+      "fr": "Pour une LAMal équitable et un allègement de la charge des hôpitaux, mais pas sur le dos des patients",
+      "it": "Per una LAMal equa e un alleggerimento degli ospedali, ma senza penalizzare i pazienti"
+     },
+     "subject": null,
+     "meaning": {
+      "yes": "Antrag der Mehrheit (keine Folge geben)",
+      "no": "Antrag der Minderheit Porchet (Folge geben)"
+     },
+     "tally": {
+      "yes": 129,
+      "no": 64,
+      "abstain": 2
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 26,
+       "no": 0,
+       "abstain": 1
+      },
+      "SVP": {
+       "yes": 64,
+       "no": 0,
+       "abstain": 1
+      },
+      "MITTE": {
+       "yes": 30,
+       "no": 0,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 0,
+       "no": 23,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 0,
+       "no": 41,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39505,
+     "time": "10:24",
+     "business": "25.479",
+     "businessId": 20250479,
+     "bill": null,
+     "billTitle": {
+      "de": "Genug Bürokratie! Für einen Frühlingsputz der Gesetze und Verordnungen",
+      "fr": "Trop de bureaucratie ! Pour un grand ménage dans les lois et ordonnances",
+      "it": "Stop alla burocrazia! Per una pulizia di primavera di leggi e ordinanze"
+     },
+     "subject": null,
+     "meaning": {
+      "yes": "Antrag der Mehrheit (keine Folge geben)",
+      "no": "Antrag der Minderheit Glarner (Folge geben)"
+     },
+     "tally": {
+      "yes": 111,
+      "no": 73,
+      "abstain": 9
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 15,
+       "no": 5,
+       "abstain": 7
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 64,
+       "abstain": 1
+      },
+      "MITTE": {
+       "yes": 25,
+       "no": 4,
+       "abstain": 1
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 21,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 41,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    }
+   ]
+  },
+  "S": {
+   "agenda": [
+    {
+     "subject": 83759,
+     "meeting": 5324,
+     "items": [
+      {
+       "business": "26.227",
+       "businessId": 20260227,
+       "title": {
+        "de": "Wahl eines Büromitglieds für 2026/27",
+        "fr": "Election d'un membre du Bureau pour 2026/27"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83756,
+     "meeting": 5324,
+     "items": [
+      {
+       "business": "26.051",
+       "businessId": 20260051,
+       "title": {
+        "de": "Finanzierung der Rüstungsausgaben der Armee durch Erhöhung des MWST-Satzes",
+        "fr": "Financement de dépenses d'armement de l'armée au moyen d'un relèvement de la TVA"
+       },
+       "note": "Differenzen - Divergences"
+      }
+     ]
+    },
+    {
+     "subject": 83758,
+     "meeting": 5324,
+     "items": [
+      {
+       "business": "24.3082",
+       "businessId": 20243082,
+       "title": {
+        "de": "Motion Kolly Nicolas. Bäuerinnen und Bauern und ihre Familien sollen auf ihrem Hof leben dürfen",
+        "fr": "Motion Kolly Nicolas. Autoriser le paysan et sa famille à vivre sur leur ferme"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83760,
+     "meeting": 5324,
+     "items": [
+      {
+       "business": "23.3717",
+       "businessId": 20233717,
+       "title": {
+        "de": "Motion Burgherr Thomas. Mehr Freiraum beim Umbau landwirtschaftlicher Bauten",
+        "fr": "Motion Burgherr Thomas. Transformation des bâtiments agricoles. Accroître la marge de manoeuvre"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83763,
+     "meeting": 5324,
+     "items": [
+      {
+       "business": "25.3113",
+       "businessId": 20253113,
+       "title": {
+        "de": "Motion Ruch Daniel. Änderung der Raumplanung zugunsten von bestehenden bewohnten und teilweise bewohnten Gebäuden ausserhalb der Bauzone",
+        "fr": "Motion Ruch Daniel. Modification de l'aménagement du territoire en faveur des bâtiments habités et partiellement habités existants situés hors zone à bâtir"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83764,
+     "meeting": 5324,
+     "items": [
+      {
+       "business": "25.4541",
+       "businessId": 20254541,
+       "title": {
+        "de": "Motion Maret Marianne. Anpassung der Prüfung und Anerkennung von Herdenschutzhunden",
+        "fr": "Motion Maret Marianne. Adapter l'évaluation et la reconnaissance des chiens de protection"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83765,
+     "meeting": 5324,
+     "items": [
+      {
+       "business": "26.4710",
+       "businessId": 20264710,
+       "title": {
+        "de": "Motion UREK-S. Nachtjagdregelungen bleiben Sache der Kantone",
+        "fr": "Motion CEATE-E. La chasse durant la nuit doit rester du ressort des cantons"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83767,
+     "meeting": 5324,
+     "items": [
+      {
+       "business": "23.3828",
+       "businessId": 20233828,
+       "title": {
+        "de": "Motion Regazzi Fabio. Schaffung der Rechtsgrundlagen für aktive Massnahmen zur Verhinderung von Wolfsangriffen in Alp- und Weidegebieten",
+        "fr": "Motion Regazzi Fabio. Créer les bases légales pour des mesures de prévention active des attaques de loups dans les zones d'estivage et de pâturage",
+        "it": "Mozione Regazzi Fabio. Creare le basi legali per misure attive per la prevenzione di attacchi dei lupi in zone di alpeggio e di pascolo"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83769,
+     "meeting": 5324,
+     "items": [
+      {
+       "business": "25.4472",
+       "businessId": 20254472,
+       "title": {
+        "de": "Motion Farinelli Alex. Einführung einer Gesetzesgrundlage für den regulierten Abschuss von Wölfen bei Überschreitung eines vordefinierten Schwellenwerts",
+        "fr": "Motion Farinelli Alex. Introduction d'une base légale réglant le tir des loups dès que leur nombre dépasse un certain seuil",
+        "it": "Mozione Farinelli Alex. Introduzione di una base legale per l'abbattimento regolato dei lupi al superamento di una soglia numerica definita"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83771,
+     "meeting": 5324,
+     "items": [
+      {
+       "business": "26.307",
+       "businessId": 20260307,
+       "title": {
+        "de": "Standesinitiative Tessin. Wolfsregulierung. Paradigmenwechsel durch die Festlegung eines Höchstbestands auf nationaler und infolgedessen auch auf kantonaler Ebene",
+        "fr": "Initiative déposée par le canton du Tessin. Gestion du loup. Changement de paradigme par la fixation d'un nombre maximal de loups sur le territoire national et cantonal",
+        "it": "Iniziativa cantonale Ticino. Lupo. Cambio di paradigma mediante la fissazione di un numero massimo di lupi sul territorio nazionale e conseguentemente cantonale"
+       },
+       "note": "Vorprüfung - Examen préalable"
+      }
+     ]
+    },
+    {
+     "subject": 83772,
+     "meeting": 5324,
+     "items": [
+      {
+       "business": "26.4106",
+       "businessId": 20264106,
+       "title": {
+        "de": "Motion Broulis Pascal. Die Schweiz unterstützen, Hitzewellen zu trotzen",
+        "fr": "Motion Broulis Pascal. Aider la Suisse à affronter les canicules"
+       },
+       "note": "Ordnungsantrag - Motion d'ordre"
+      }
+     ]
+    },
+    {
+     "subject": 83774,
+     "meeting": 5324,
+     "items": [
+      {
+       "business": "26.4326",
+       "businessId": 20264326,
+       "title": {
+        "de": "Motion Binder-Keller Marianne. Wassersicherheit für die Schweiz gewährleisten mit neuen dezentralen und möglichst landschaftsverträglichen Wasserspeichern und Erarbeitung einer landesweiten Wasserbewahrungs- und und Wasserstrategie",
+        "fr": "Motion Binder-Keller Marianne. Sécurité de l'eau. Construire de nouveaux réservoirs décentralisés et aussi respectueux que possible du paysage et élaborer une stratégie nationale de préservation et de gestion de l'eau"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83775,
+     "meeting": 5324,
+     "items": [
+      {
+       "business": "26.3916",
+       "businessId": 20263916,
+       "title": {
+        "de": "Interpellation Crevoisier Crelier Mathilde. Gewährleistung des Betriebs der Opferhilfenummer 142 in der ganzen Schweiz",
+        "fr": "Interpellation Crevoisier Crelier Mathilde. Garantir le fonctionnement de la ligne d'aide aux victimes 142 sur l'ensemble du territoire"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83777,
+     "meeting": 5324,
+     "items": [
+      {
+       "business": "26.3890",
+       "businessId": 20263890,
+       "title": {
+        "de": "Interpellation Würth Benedikt. Transparenz bei systemkritischen Anschlüssen an das Höchstspannungsnetz",
+        "fr": "Interpellation Würth Benedikt. Transparence concernant les raccordements d'importance systémique au réseau à très haute tension"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83779,
+     "meeting": 5324,
+     "items": [
+      {
+       "business": "23.2007",
+       "businessId": 20232007,
+       "title": {
+        "de": "Petition Allianz Petition Nationalbank. Keine fossile Zerstörung mehr. Nationalbank muss Klima und Biodiversität schützen!",
+        "fr": "Pétition Allianz Petition Nationalbank. Stop aux énergies fossiles. Une banque nationale pro-climat et biodiversité !"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83780,
+     "meeting": 5324,
+     "items": [
+      {
+       "business": "23.2030",
+       "businessId": 20232030,
+       "title": {
+        "de": "Petition Ido Delshad, Ulm (D). Anerkennung des Völkermordes an den Jesiden (Ezîden) im Jahr 2014",
+        "fr": "Pétition Ido Delshad, Ulm (D). Reconnaissance du génocide des Yézidis (Ezîdîs) commis en 2014"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83781,
+     "meeting": 5324,
+     "items": [
+      {
+       "business": "25.2002",
+       "businessId": 20252002,
+       "title": {
+        "de": "Petition Kuduzovic Ajla, Genf. Situation in Bosnien und Herzegowina und Verfassungsentwurf der Republika Srpska. Intervention des Parlamentes",
+        "fr": "Pétition Kuduzovic Ajla, Genève. Intervention parlementaire concernant la situation en Bosnie et Herzégovine et le projet de constitution de la Republika Srpska"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83782,
+     "meeting": 5324,
+     "items": [
+      {
+       "business": "25.2005",
+       "businessId": 20252005,
+       "title": {
+        "de": "Petition EDU Schweiz. Die Schweiz soll aus der WHO austreten!",
+        "fr": "Pétition Union démocratique fédérale. La Suisse doit se retirer de l'OMS !"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83783,
+     "meeting": 5324,
+     "items": [
+      {
+       "business": "25.2013",
+       "businessId": 20252013,
+       "title": {
+        "de": "Petition Cornelia Braun, Neunkirch. Vollständige Steuerbefreiung von IV- und AHV-Renten",
+        "fr": "Pétition Cornelia Braun, Neunkirch. Exonération fiscale complète des rentes AI et AVS"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83784,
+     "meeting": 5324,
+     "items": [
+      {
+       "business": "26.2003",
+       "businessId": 20262003,
+       "title": {
+        "de": "Petition Beat Braun, Basel. Völkerrechtliche Bewertung und internationale Thematisierung der US-Operation gegen Venezuela prüfen",
+        "fr": "Pétition Beat Braun, Bâle. Opération des Etats-Unis contre le Venezuela. Evaluer la conformité au droit international et aborder la question au niveau international"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83785,
+     "meeting": 5324,
+     "items": [
+      {
+       "business": "26.2017",
+       "businessId": 20262017,
+       "title": {
+        "de": "Petition Pro Tell. Bundesverfassung respektieren - Eigentumsgarantie wahren. Schluss mit dem Generalverdacht gegen Waffenbesitzer",
+        "fr": "Pétition Pro Tell. Respecter la Constitution fédérale - Garantir le droit de propriété ! Stop au soupçon généralisé contre les propriétaires d'armes"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83786,
+     "meeting": 5324,
+     "items": [
+      {
+       "business": "26.2034",
+       "businessId": 20262034,
+       "title": {
+        "de": "Petition Kommunistische Jugend. Holen wir uns unser Geld zurück. Schaffen wir die Wehrpflichtersatzabgabe ab!",
+        "fr": "Pétition Jeunes POP. Reprenons notre argent. Abolissons la taxe d'exemption du service militaire !"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83787,
+     "meeting": 5324,
+     "items": [
+      {
+       "business": "26.2037",
+       "businessId": 20262037,
+       "title": {
+        "de": "Petition Giovanni Nardacci, Bellinzona. Nicht humanitäre Schweizer Programme in der Ukraine für den Zeitraum 2029-2036. Demokratische Konditionalität und parlamentarische Prüfung",
+        "fr": "Pétition Giovanni Nardacci, Bellinzone. Respect des principes démocratiques et réexamen par le Parlement des programmes suisses non humanitaires à long terme en Ukraine pour la période 2029-2036"
+       },
+       "note": null
+      }
+     ]
+    }
+   ],
+   "meetings": [
+    {
+     "id": 5324,
+     "begin": "08:15"
+    }
+   ],
+   "speeches": [
+    {
+     "subject": 83759,
+     "start": "08:16",
+     "end": "08:26",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83756,
+     "start": "08:26",
+     "end": "08:26",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83756,
+     "start": "08:26",
+     "end": "08:31",
+     "name": "Zopfi Mathias",
+     "role": "Mit-M",
+     "group": "GPS",
+     "canton": "GL"
+    },
+    {
+     "subject": 83756,
+     "start": "08:31",
+     "end": "08:33",
+     "name": "Pfister Martin",
+     "role": "BR-M",
+     "group": null,
+     "canton": "ZG"
+    },
+    {
+     "subject": 83758,
+     "start": "08:34",
+     "end": "08:35",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83758,
+     "start": "08:35",
+     "end": "08:38",
+     "name": "Stark Jakob",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "TG"
+    },
+    {
+     "subject": 83758,
+     "start": "08:38",
+     "end": "08:42",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83758,
+     "start": "08:42",
+     "end": "08:45",
+     "name": "Rösti Albert",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BE"
+    },
+    {
+     "subject": 83760,
+     "start": "08:46",
+     "end": "08:46",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83760,
+     "start": "08:46",
+     "end": "08:49",
+     "name": "Würth Benedikt",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "SG"
+    },
+    {
+     "subject": 83760,
+     "start": "08:49",
+     "end": "08:53",
+     "name": "Graf Maya",
+     "role": "Mit-F",
+     "group": "GPS",
+     "canton": "BL"
+    },
+    {
+     "subject": 83760,
+     "start": "08:53",
+     "end": "09:00",
+     "name": "Fässler Daniel",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "AI"
+    },
+    {
+     "subject": 83760,
+     "start": "09:00",
+     "end": "09:03",
+     "name": "Binder-Keller Marianne",
+     "role": "Mit-F",
+     "group": "MITTE",
+     "canton": "AG"
+    },
+    {
+     "subject": 83760,
+     "start": "09:03",
+     "end": "09:08",
+     "name": "Rösti Albert",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BE"
+    },
+    {
+     "subject": 83763,
+     "start": "09:08",
+     "end": "09:09",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83763,
+     "start": "09:09",
+     "end": "09:11",
+     "name": "Müller Damian",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "LU"
+    },
+    {
+     "subject": 83763,
+     "start": "09:11",
+     "end": "09:12",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83764,
+     "start": "09:12",
+     "end": "09:12",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83764,
+     "start": "09:12",
+     "end": "09:15",
+     "name": "Rieder Beat",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "VS"
+    },
+    {
+     "subject": 83764,
+     "start": "09:16",
+     "end": "09:18",
+     "name": "Maret Marianne",
+     "role": "Mit-F",
+     "group": "MITTE",
+     "canton": "VS"
+    },
+    {
+     "subject": 83764,
+     "start": "09:18",
+     "end": "09:23",
+     "name": "Hegglin Peter",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "ZG"
+    },
+    {
+     "subject": 83764,
+     "start": "09:23",
+     "end": "09:25",
+     "name": "Rieder Beat",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "VS"
+    },
+    {
+     "subject": 83764,
+     "start": "09:25",
+     "end": "09:27",
+     "name": "Rösti Albert",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BE"
+    },
+    {
+     "subject": 83765,
+     "start": "09:28",
+     "end": "09:28",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83765,
+     "start": "09:28",
+     "end": "09:33",
+     "name": "Brüngger Severin",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "SH"
+    },
+    {
+     "subject": 83765,
+     "start": "09:33",
+     "end": "09:35",
+     "name": "Rösti Albert",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BE"
+    },
+    {
+     "subject": 83767,
+     "start": "09:35",
+     "end": "09:36",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83767,
+     "start": "09:36",
+     "end": "09:39",
+     "name": "Rieder Beat",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "VS"
+    },
+    {
+     "subject": 83767,
+     "start": "09:39",
+     "end": "09:42",
+     "name": "Engler Stefan",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "GR"
+    },
+    {
+     "subject": 83767,
+     "start": "09:42",
+     "end": "09:45",
+     "name": "Regazzi Fabio",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "TI"
+    },
+    {
+     "subject": 83767,
+     "start": "09:45",
+     "end": "09:46",
+     "name": "Rieder Beat",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "VS"
+    },
+    {
+     "subject": 83767,
+     "start": "09:46",
+     "end": "09:49",
+     "name": "Rösti Albert",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BE"
+    },
+    {
+     "subject": 83769,
+     "start": "09:49",
+     "end": "09:50",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83769,
+     "start": "09:50",
+     "end": "09:51",
+     "name": "Rieder Beat",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "VS"
+    },
+    {
+     "subject": 83769,
+     "start": "09:51",
+     "end": "09:53",
+     "name": "Engler Stefan",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "GR"
+    },
+    {
+     "subject": 83769,
+     "start": "09:53",
+     "end": "09:55",
+     "name": "Regazzi Fabio",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "TI"
+    },
+    {
+     "subject": 83769,
+     "start": "09:55",
+     "end": "10:00",
+     "name": "Rösti Albert",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BE"
+    },
+    {
+     "subject": 83769,
+     "start": "10:00",
+     "end": "10:00",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83771,
+     "start": "10:00",
+     "end": "10:00",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83771,
+     "start": "10:00",
+     "end": "10:03",
+     "name": "Engler Stefan",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "GR"
+    },
+    {
+     "subject": 83771,
+     "start": "10:03",
+     "end": "10:03",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83772,
+     "start": "10:03",
+     "end": "10:04",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83772,
+     "start": "10:04",
+     "end": "10:04",
+     "name": "Müller Damian",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "LU"
+    },
+    {
+     "subject": 83772,
+     "start": "10:04",
+     "end": "10:04",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83772,
+     "start": "10:04",
+     "end": "10:05",
+     "name": "Broulis Pascal",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "VD"
+    },
+    {
+     "subject": 83772,
+     "start": "10:05",
+     "end": "10:06",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83774,
+     "start": "10:06",
+     "end": "10:06",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83774,
+     "start": "10:06",
+     "end": "10:09",
+     "name": "Binder-Keller Marianne",
+     "role": "Mit-F",
+     "group": "MITTE",
+     "canton": "AG"
+    },
+    {
+     "subject": 83774,
+     "start": "10:09",
+     "end": "10:12",
+     "name": "Rösti Albert",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BE"
+    },
+    {
+     "subject": 83775,
+     "start": "10:12",
+     "end": "10:13",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83775,
+     "start": "10:13",
+     "end": "10:16",
+     "name": "Crevoisier Crelier Mathilde",
+     "role": "1VP-F",
+     "group": "SP",
+     "canton": "JU"
+    },
+    {
+     "subject": 83775,
+     "start": "10:16",
+     "end": "10:18",
+     "name": "Rösti Albert",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BE"
+    },
+    {
+     "subject": 83775,
+     "start": "10:18",
+     "end": "10:18",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83777,
+     "start": "10:18",
+     "end": "10:18",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83777,
+     "start": "10:21",
+     "end": "10:24",
+     "name": "Würth Benedikt",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "SG"
+    },
+    {
+     "subject": 83777,
+     "start": "10:24",
+     "end": "10:26",
+     "name": "Rösti Albert",
+     "role": "BR-M",
+     "group": null,
+     "canton": "BE"
+    },
+    {
+     "subject": 83777,
+     "start": "10:26",
+     "end": "10:26",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83779,
+     "start": "10:26",
+     "end": "10:26",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83780,
+     "start": "10:26",
+     "end": "10:27",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83781,
+     "start": "10:27",
+     "end": "10:27",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83782,
+     "start": "10:27",
+     "end": "10:27",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83783,
+     "start": "10:27",
+     "end": "10:28",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83784,
+     "start": "10:28",
+     "end": "10:28",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83785,
+     "start": "10:28",
+     "end": "10:28",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83786,
+     "start": "10:28",
+     "end": "10:29",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83787,
+     "start": "10:29",
+     "end": "10:29",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    }
+   ]
+  }
+ },
+ "decisions": [
+  {
+   "council": "N",
+   "business": "25.479",
+   "businessId": 20250479,
+   "bill": 0,
+   "text": {
+    "de": "Keine Folge gegeben",
+    "fr": "Refusé de donner suite",
+    "it": "Non è dato seguito"
+   }
+  },
+  {
+   "council": "N",
+   "business": "25.470",
+   "businessId": 20250470,
+   "bill": 0,
+   "text": {
+    "de": "Keine Folge gegeben",
+    "fr": "Refusé de donner suite",
+    "it": "Non è dato seguito"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4713",
+   "businessId": 20264713,
+   "bill": 0,
+   "text": {
+    "de": "Annahme",
+    "fr": "Adoption",
+    "it": "Adozione"
+   }
+  },
+  {
+   "council": "N",
+   "business": "25.471",
+   "businessId": 20250471,
+   "bill": 0,
+   "text": {
+    "de": "Keine Folge gegeben",
+    "fr": "Refusé de donner suite",
+    "it": "Non è dato seguito"
+   }
+  },
+  {
+   "council": "N",
+   "business": "25.475",
+   "businessId": 20250475,
+   "bill": 0,
+   "text": {
+    "de": "Keine Folge gegeben",
+    "fr": "Refusé de donner suite",
+    "it": "Non è dato seguito"
+   }
+  },
+  {
+   "council": "N",
+   "business": "25.472",
+   "businessId": 20250472,
+   "bill": 0,
+   "text": {
+    "de": "Keine Folge gegeben",
+    "fr": "Refusé de donner suite",
+    "it": "Non è dato seguito"
+   }
+  },
+  {
+   "council": "N",
+   "business": "25.100",
+   "businessId": 20250100,
+   "bill": 1,
+   "text": {
+    "de": "Zustimmung",
+    "fr": "Adhésion",
+    "it": "Adesione"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.048",
+   "businessId": 20260048,
+   "bill": 1,
+   "text": {
+    "de": "Zustimmung",
+    "fr": "Adhésion",
+    "it": "Adesione"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.424",
+   "businessId": 20260424,
+   "bill": 1,
+   "text": {
+    "de": "Zustimmung",
+    "fr": "Adhésion",
+    "it": "Adesione"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.051",
+   "businessId": 20260051,
+   "bill": 3,
+   "text": {
+    "de": "Beschluss gemäss Antrag der Einigungskonferenz",
+    "fr": "Décision conforme à la proposition de la conférence de conciliation",
+    "it": "Decisione secondo proposta della conferenza di conciliazione"
+   }
+  },
+  {
+   "council": "S",
+   "business": "26.4106",
+   "businessId": 20264106,
+   "bill": 0,
+   "text": {
+    "de": "Zuweisung an die zuständige Kommission zur Vorberatung",
+    "fr": "Transmis à la commission compétente pour examen préalable",
+    "it": "Trasmissione per esame alla commissione competente"
+   }
+  },
+  {
+   "council": "S",
+   "business": "26.4326",
+   "businessId": 20264326,
+   "bill": 0,
+   "text": {
+    "de": "Ablehnung",
+    "fr": "Rejet",
+    "it": "Reiezione"
+   }
+  },
+  {
+   "council": "S",
+   "business": "25.2013",
+   "businessId": 20252013,
+   "bill": 0,
+   "text": {
+    "de": "Keine Folge gegeben",
+    "fr": "Refusé de donner suite",
+    "it": "Non è dato seguito"
+   }
+  },
+  {
+   "council": "S",
+   "business": "26.2017",
+   "businessId": 20262017,
+   "bill": 0,
+   "text": {
+    "de": "Keine Folge gegeben",
+    "fr": "Refusé de donner suite",
+    "it": "Non è dato seguito"
+   }
+  },
+  {
+   "council": "S",
+   "business": "26.307",
+   "businessId": 20260307,
+   "bill": 0,
+   "text": {
+    "de": "Keine Folge gegeben",
+    "fr": "Refusé de donner suite",
+    "it": "Non è dato seguito"
+   }
+  },
+  {
+   "council": "S",
+   "business": "26.4710",
+   "businessId": 20264710,
+   "bill": 0,
+   "text": {
+    "de": "Annahme",
+    "fr": "Adoption",
+    "it": "Adozione"
+   }
+  },
+  {
+   "council": "S",
+   "business": "25.500",
+   "businessId": 20250500,
+   "bill": 0,
+   "text": {
+    "de": "Keine Folge gegeben",
+    "fr": "Refusé de donner suite",
+    "it": "Non è dato seguito"
+   }
+  },
+  {
+   "council": "S",
+   "business": "26.2034",
+   "businessId": 20262034,
+   "bill": 0,
+   "text": {
+    "de": "Keine Folge gegeben",
+    "fr": "Refusé de donner suite",
+    "it": "Non è dato seguito"
+   }
+  },
+  {
+   "council": "S",
+   "business": "26.2037",
+   "businessId": 20262037,
+   "bill": 0,
+   "text": {
+    "de": "Keine Folge gegeben",
+    "fr": "Refusé de donner suite",
+    "it": "Non è dato seguito"
+   }
+  },
+  {
+   "council": "S",
+   "business": "25.2005",
+   "businessId": 20252005,
+   "bill": 0,
+   "text": {
+    "de": "Keine Folge gegeben",
+    "fr": "Refusé de donner suite",
+    "it": "Non è dato seguito"
+   }
+  },
+  {
+   "council": "S",
+   "business": "25.4541",
+   "businessId": 20254541,
+   "bill": 0,
+   "text": {
+    "de": "Annahme",
+    "fr": "Adoption",
+    "it": "Adozione"
+   }
+  },
+  {
+   "council": "S",
+   "business": "25.2002",
+   "businessId": 20252002,
+   "bill": 0,
+   "text": {
+    "de": "Keine Folge gegeben",
+    "fr": "Refusé de donner suite",
+    "it": "Non è dato seguito"
+   }
+  },
+  {
+   "council": "S",
+   "business": "26.2003",
+   "businessId": 20262003,
+   "bill": 0,
+   "text": {
+    "de": "Keine Folge gegeben",
+    "fr": "Refusé de donner suite",
+    "it": "Non è dato seguito"
+   }
+  },
+  {
+   "council": "S",
+   "business": "23.2030",
+   "businessId": 20232030,
+   "bill": 0,
+   "text": {
+    "de": "Keine Folge gegeben",
+    "fr": "Refusé de donner suite",
+    "it": "Non è dato seguito"
+   }
+  },
+  {
+   "council": "S",
+   "business": "25.4472",
+   "businessId": 20254472,
+   "bill": 0,
+   "text": {
+    "de": "Annahme",
+    "fr": "Adoption",
+    "it": "Adozione"
+   }
+  },
+  {
+   "council": "S",
+   "business": "23.3717",
+   "businessId": 20233717,
+   "bill": 0,
+   "text": {
+    "de": "Annahme",
+    "fr": "Adoption",
+    "it": "Adozione"
+   }
+  },
+  {
+   "council": "S",
+   "business": "23.3828",
+   "businessId": 20233828,
+   "bill": 0,
+   "text": {
+    "de": "Annahme",
+    "fr": "Adoption",
+    "it": "Adozione"
+   }
+  },
+  {
+   "council": "S",
+   "business": "25.3113",
+   "businessId": 20253113,
+   "bill": 0,
+   "text": {
+    "de": "Annahme",
+    "fr": "Adoption",
+    "it": "Adozione"
+   }
+  },
+  {
+   "council": "S",
+   "business": "23.2007",
+   "businessId": 20232007,
+   "bill": 0,
+   "text": {
+    "de": "Keine Folge gegeben",
+    "fr": "Refusé de donner suite",
+    "it": "Non è dato seguito"
+   }
+  },
+  {
+   "council": "S",
+   "business": "26.051",
+   "businessId": 20260051,
+   "bill": 3,
+   "text": {
+    "de": "Beschluss gemäss Antrag der Einigungskonferenz",
+    "fr": "Décision conforme à la proposition de la conférence de conciliation",
+    "it": "Decisione secondo proposta della conferenza di conciliazione"
+   }
+  }
+ ]
+}
