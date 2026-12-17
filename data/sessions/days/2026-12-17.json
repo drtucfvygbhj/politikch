@@ -5,9 +5,9 @@
   "attribution": "Parliamentary Services of the Federal Assembly (parlament.ch)",
   "commercialReuse": "yes, with credit",
   "source": "Federal Assembly OData web service (ws.parlament.ch)",
-  "fetchedAt": "2026-12-17T11:34:43+00:00",
+  "fetchedAt": "2026-12-17T17:20:32+00:00",
   "probe": {
-   "transcripts": "/Date(1797510761674)/",
+   "transcripts": "/Date(1797527466945)/",
    "lastVote": 39505,
    "meetings": [
     [
@@ -148,7 +148,7 @@
         "fr": "Initiative parlementaire Gysin Greta. Déclaration obligatoire par fourchette des revenus provenant de mandats extraparlementaires",
         "it": "Iniziativa parlamentare Gysin Greta. Obbligo di dichiarare i redditi derivanti da mandati extraparlamentari per categorie di importo"
        },
-       "note": null
+       "note": "Vorprüfung - Examen préalable"
       }
      ]
     },
@@ -163,7 +163,7 @@
         "de": "Parlamentarische Initiative Flach Beat. Deine digitale Stimme zählt. Petition mit Wirkung. Einführung der digitalen Petition",
         "fr": "Initiative parlementaire Flach Beat. Ta voix numérique compte ! Création de la pétition numérique, un instrument efficace"
        },
-       "note": null
+       "note": "Vorprüfung - Examen préalable"
       }
      ]
     },
@@ -178,7 +178,7 @@
         "de": "Parlamentarische Initiative Grüne Fraktion. Für ein gerechtes KVG und die Entlastung der Spitäler, aber nicht auf dem Buckel der Patientinnen und Patienten",
         "fr": "Initiative parlementaire groupe des Verts. Pour une LAMal équitable et un allègement de la charge des hôpitaux, mais pas sur le dos des patients"
        },
-       "note": null
+       "note": "Vorprüfung - Examen préalable"
       }
      ]
     },
@@ -193,22 +193,7 @@
         "de": "Parlamentarische Initiative Golay Roger. Genug Bürokratie! Für einen Frühlingsputz der Gesetze und Verordnungen",
         "fr": "Initiative parlementaire Golay Roger. Trop de bureaucratie ! Pour un grand ménage dans les lois et ordonnances"
        },
-       "note": null
-      }
-     ]
-    },
-    {
-     "subject": 83776,
-     "meeting": 5323,
-     "items": [
-      {
-       "business": "26.9009",
-       "businessId": 20269009,
-       "title": {
-        "de": "Gebündelte Abstimmungen",
-        "fr": "Votes groupés"
-       },
-       "note": null
+       "note": "Vorprüfung - Examen préalable"
       }
      ]
     }
@@ -1519,7 +1504,7 @@
        "businessId": 20232007,
        "title": {
         "de": "Petition Allianz Petition Nationalbank. Keine fossile Zerstörung mehr. Nationalbank muss Klima und Biodiversität schützen!",
-        "fr": "Pétition Allianz Petition Nationalbank. Stop aux énergies fossiles. Une banque nationale pro-climat et biodiversité !"
+        "fr": "Pétition Allianz Petition Nationalbank. Stop aux énergies fossiles. Une banque nationale pro climat et biodiversité !"
        },
        "note": null
       }
@@ -2141,7 +2126,7 @@
     },
     {
      "subject": 83777,
-     "start": "10:21",
+     "start": "10:18",
      "end": "10:24",
      "name": "Würth Benedikt",
      "role": "Mit-M",

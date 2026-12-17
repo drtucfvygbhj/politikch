@@ -212,10 +212,10 @@
     "season": "winter",
     "year": 2026
    },
-   "fetchedAt": "2026-12-17T11:34:43+00:00",
+   "fetchedAt": "2026-12-17T17:20:32+00:00",
    "counts": {
     "N": {
-     "items": 12,
+     "items": 11,
      "debated": 11,
      "speeches": 59,
      "votes": 10
