@@ -5,14 +5,14 @@
   "attribution": "Parliamentary Services of the Federal Assembly (parlament.ch)",
   "commercialReuse": "yes, with credit",
   "source": "Federal Assembly OData web service (ws.parlament.ch)",
-  "fetchedAt": "2026-12-18T11:08:59+00:00",
+  "fetchedAt": "2026-12-18T16:51:10+00:00",
   "probe": {
-   "transcripts": "/Date(1797595704736)/",
+   "transcripts": "/Date(1797612637275)/",
    "lastVote": 39526,
    "meetings": [
     [
      "5325",
-     "/Date(1797595423327)/"
+     "/Date(1797601287758)/"
     ],
     [
      "5326",
@@ -134,7 +134,7 @@
         "de": "Parlamentarische Initiative Roduit Benjamin. Die Nichteinhaltung der obligatorischen Arbeitsbedingungen stellt einen qualifizierten unlauteren Wettbewerb dar und muss strafrechtlich verfolgt werden",
         "fr": "Initiative parlementaire Roduit Benjamin. La violation des conditions de travail obligatoires constitutive de concurrence déloyale qualifiée doit être poursuivie pénalement"
        },
-       "note": "Abschreibung - Classement"
+       "note": "Frist - Délai"
       }
      ]
     },
@@ -188,7 +188,7 @@
         "de": "Parlamentarische Initiative Binder-Keller Marianne. Aufrufe zu Hass und Gewalt aufgrund des Geschlechts müssen strafbar werden",
         "fr": "Initiative parlementaire Binder-Keller Marianne. Pénaliser les appels à la haine et à la violence en raison du sexe"
        },
-       "note": null
+       "note": "Frist - Délai"
       },
       {
        "business": "21.515",
@@ -197,7 +197,7 @@
         "de": "Parlamentarische Initiative de Quattro Jacqueline. Aufrufe zu Hass und Gewalt aufgrund des Geschlechts müssen strafbar werden",
         "fr": "Initiative parlementaire de Quattro Jacqueline. Pénaliser les appels à la haine et à la violence en raison du sexe"
        },
-       "note": null
+       "note": "Frist - Délai"
       },
       {
        "business": "21.516",
@@ -206,7 +206,7 @@
         "de": "Parlamentarische Initiative Arslan Sibel. Aufrufe zu Hass und Gewalt aufgrund des Geschlechts müssen strafbar werden",
         "fr": "Initiative parlementaire Arslan Sibel. Pénaliser les appels à la haine et à la violence en raison du sexe"
        },
-       "note": null
+       "note": "Frist - Délai"
       },
       {
        "business": "21.527",
@@ -215,7 +215,7 @@
         "de": "Parlamentarische Initiative Bertschy Kathrin. Aufrufe zu Hass und Gewalt aufgrund des Geschlechts müssen strafbar werden",
         "fr": "Initiative parlementaire Bertschy Kathrin. Pénaliser les appels à la haine et à la violence en raison du sexe"
        },
-       "note": null
+       "note": "Frist - Délai"
       }
      ]
     },
@@ -1960,21 +1960,6 @@
      ]
     },
     {
-     "subject": 83821,
-     "meeting": 5325,
-     "items": [
-      {
-       "business": "26.9002",
-       "businessId": 20269002,
-       "title": {
-        "de": "Mitteilungen der Präsidentin",
-        "fr": "Communications de la présidente"
-       },
-       "note": null
-      }
-     ]
-    },
-    {
      "subject": 83811,
      "meeting": 5325,
      "items": [
@@ -2121,6 +2106,356 @@
         "fr": "Initiative parlementaire CAJ-E. Adaptation des dispositions salariales relatives aux personnes élues par l'Assemblée fédérale"
        },
        "note": "Schlussabstimmung - Vote final"
+      }
+     ]
+    },
+    {
+     "subject": 83987,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.9002",
+       "businessId": 20269002,
+       "title": {
+        "de": "Mitteilungen der Präsidentin",
+        "fr": "Communications de la présidente"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83965,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.1037",
+       "businessId": 20261037,
+       "title": {
+        "de": "Anfrage Calame Didier. Frau della Valle oder Herr Abunimah. Auf wessen Seite steht der Bundesrat?",
+        "fr": "Question Calame Didier. Madame Della Valle ou Monsieur Abunimah, faite votre choix ..."
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83966,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.1041",
+       "businessId": 20261041,
+       "title": {
+        "de": "Anfrage Pamini Paolo. Zugang der Schweizer Banken zum italienischen Finanzmarkt",
+        "fr": "Question Pamini Paolo. Accès des banques suisses au marché financier italien",
+        "it": "Interrogazione Pamini Paolo. Accesso delle banche svizzere al mercato finanziario italiano"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83967,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.1042",
+       "businessId": 20261042,
+       "title": {
+        "de": "Anfrage Gaillard Benoît. Nachweise über Qualifikationen / Berechtigungen im Bereich Mobilität",
+        "fr": "Question Gaillard Benoît. Titres attestant des qualifications / autorisations de mobilité"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83968,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.1043",
+       "businessId": 20261043,
+       "title": {
+        "de": "Anfrage Feller Olivier. Die UBS spricht von einem Wegzug aus der Schweiz. Wann muss sie die Finma darüber informieren?",
+        "fr": "Question Feller Olivier. UBS évoque un départ de la Suisse. Quand doit-elle en informer la FINMA ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83969,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.1045",
+       "businessId": 20261045,
+       "title": {
+        "de": "Anfrage Wermuth Cédric. Artikel 92 FIDLEG. Welche Erfahrungen seit dem Inkrafttreten?",
+        "fr": "Question Wermuth Cédric. Article 92 LSFin. Quel bilan six ans après son entrée en vigueur ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83970,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.1049",
+       "businessId": 20261049,
+       "title": {
+        "de": "Anfrage Badran Jacqueline. Wirkung der Anlagevorschriften für die Pensionskasse des Bundes Publica",
+        "fr": "Question Badran Jacqueline. Règles d'évaluation des placements. Effets sur la caisse de pensions de la Confédération PUBLICA"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83971,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.1050",
+       "businessId": 20261050,
+       "title": {
+        "de": "Anfrage Masshardt Nadine. Schutz der parlamentarischen Redefreiheit. Schreiben der EMS-Chemie Holding AG an Nationalrat Fabian Molina",
+        "fr": "Question Masshardt Nadine. Lettre d'EMS-Chemie Holding AG au conseiller national Fabian Molina. Protéger la liberté d'expression des élus fédéraux"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83972,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.1039",
+       "businessId": 20261039,
+       "title": {
+        "de": "Anfrage Porchet Léonore. Wird bei der COP erneut der Bock zum Gärtner gemacht?",
+        "fr": "Question Porchet Léonore. Le loup sera-t-il à nouveau dans la bergerie de la COP?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83973,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.1044",
+       "businessId": 20261044,
+       "title": {
+        "de": "Anfrage Gysi Barbara. Sonderschau der Schweizer Armee an der Olma 2026. Interne und externe Kosten",
+        "fr": "Question Gysi Barbara. Présentation spéciale de l'armée suisse à l'Olma 2026. Coûts internes et externes"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83974,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.1046",
+       "businessId": 20261046,
+       "title": {
+        "de": "Anfrage Wyss Sarah. Ausstieg der Post aus dem EPD. Auswirkungen auf die Patientinnen und Patienten",
+        "fr": "Question Wyss Sarah. Abandon du DEP par la Poste. Quelles conséquences pour les patients ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83975,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.1047",
+       "businessId": 20261047,
+       "title": {
+        "de": "Anfrage Pamini Paolo. Modernisierung des Doppelbesteuerungsabkommens zwischen der Schweiz und Italien. Welche Vorteile ergeben sich daraus für Investitionen über die Grenzen hinweg und für das Tessin?",
+        "fr": "Question Pamini Paolo. Modernisation de la convention entre la Suisse et l'Italie contre les doubles impositions. Quels avantages pour les investissements transfrontaliers et pour le Tessin ?",
+        "it": "Interrogazione Pamini Paolo. Modernizzazione della Convenzione contro le doppie imposizioni tra Svizzera e Italia. Quali benefici per gli investimenti transfrontalieri e per il Ticino?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83976,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.1048",
+       "businessId": 20261048,
+       "title": {
+        "de": "Anfrage Roth Pasquier Marie-France. Warum hat der Bundesrat eine Erleichterung bei den Sanktionen für Importeure von Neufahrzeugen gewährt?",
+        "fr": "Question Roth Pasquier Marie-France. Pourquoi le Conseil fédéral a t'il allégé les sanctions aux importateurs de véhicules neufs ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83977,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.1053",
+       "businessId": 20261053,
+       "title": {
+        "de": "Anfrage Pamini Paolo. Doppelte Vergütung für italienische Ärztinnen und Ärzte bei verunglückten Grenzgängerinnen und Grenzgängern. Koordination zwischen UVG und dem italienischen Gesundheitsdienst",
+        "fr": "Question Pamini Paolo. Double rémunération pour les médecins italiens soignant des travailleurs frontaliers victimes d'accidents. Coordination entre la loi fédérale sur l'assurance-accidents et le service national de santé italien",
+        "it": "Interrogazione Pamini Paolo. Doppio compenso a medici italiani per frontalieri infortunati. Coordinamento LAINF e SSN italiano"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83978,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.1054",
+       "businessId": 20261054,
+       "title": {
+        "de": "Anfrage Pamini Paolo. Telefon-Spoofing. Verantwortung der Betreiber und Identifizierung ausländischer Kundinnen und Kunden",
+        "fr": "Question Pamini Paolo. Utilisation abusive des numéros de téléphone. Responsabilité des opérateurs et identification des clients étrangers",
+        "it": "Interrogazione Pamini Paolo. Spoofing telefonico. Responsabilità degli operatori e identificazione dei clienti esteri"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83979,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.1057",
+       "businessId": 20261057,
+       "title": {
+        "de": "Anfrage Badran Jacqueline. Finanzierung wichtiger öffentlichen Aufgaben",
+        "fr": "Question Badran Jacqueline. Financement de tâches publiques essentielles"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83980,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.1038",
+       "businessId": 20261038,
+       "title": {
+        "de": "Anfrage Hässig Patrick. Gesundheitsprogramme in Tansania",
+        "fr": "Question Hässig Patrick. Programmes de santé en Tanzanie"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83981,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.1040",
+       "businessId": 20261040,
+       "title": {
+        "de": "Anfrage Hurni Baptiste. Könnte sich die Einführung von Indikationscodes für Arzneimittel der Spezialitätenliste nachteilig auf die Patientinnen und Patienten auswirken?",
+        "fr": "Question Hurni Baptiste. l'introduction des codes d'indication pour les médicaments de la liste des spécialités pourrait-elle se retourner contre les patient-e-s?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83982,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.1051",
+       "businessId": 20261051,
+       "title": {
+        "de": "Anfrage Badran Jacqueline. Sicherheits- und Rechtsrisiken durch die Vergabe der definitiven Konzessions-Erteilung für Starlink-Antennen auf Schweizer Boden",
+        "fr": "Question Badran Jacqueline. Risques sécuritaires et juridiques liés à l'octroi de la concession définitive pour les antennes Starlink sur le territoire suisse"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83983,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.1052",
+       "businessId": 20261052,
+       "title": {
+        "de": "Anfrage Pamini Paolo. Neue Züchtungstechnologien. Rückverfolgbarkeit, Kontrolle und Wahlfreiheit",
+        "fr": "Question Pamini Paolo. Loi sur les technologies de sélection (LNTS). Traçabilité, contrôle et libre choix",
+        "it": "Interrogazione Pamini Paolo. Nuove tecnologie di selezione. Tracciabilità, controllo e libertà di scelta"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83984,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.1055",
+       "businessId": 20261055,
+       "title": {
+        "de": "Anfrage Töngi Michael. Automatisiertes Fahren. Sind Bewilligungen für Robotaxis möglich?",
+        "fr": "Question Töngi Michael. Conduite automatisée. Est-il possible de délivrer des autorisations pour les robotaxis ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83985,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.1056",
+       "businessId": 20261056,
+       "title": {
+        "de": "Anfrage Töngi Michael. Robotaxis. Wie garantiert der Bundesrat einen Nutzen für die Öffentlichkeit?",
+        "fr": "Question Töngi Michael. Comment le Conseil fédéral s'assure-t-il que les robotaxis répondront à un besoin pour la collectivité ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83986,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.1058",
+       "businessId": 20261058,
+       "title": {
+        "de": "Anfrage Molina Fabian. Beteiligungen der Schweizerischen Nationalbank an Elbit Systems. Vereinbarkeit mit dem Neutralitätsrecht und dem Völkerrecht",
+        "fr": "Question Molina Fabian. La Banque nationale suisse, actionnaire de Elbit Systems. Quid du droit de la neutralité et du droit international ?"
+       },
+       "note": null
       }
      ]
     }
@@ -2421,18 +2756,9 @@
      "canton": "BS"
     },
     {
-     "subject": 83821,
+     "subject": 83987,
      "start": "09:05",
      "end": "09:29",
-     "name": "Christ Katja",
-     "role": "P-F",
-     "group": "GLP",
-     "canton": "BS"
-    },
-    {
-     "subject": 83820,
-     "start": "09:38",
-     "end": "09:38",
      "name": "Christ Katja",
      "role": "P-F",
      "group": "GLP",
