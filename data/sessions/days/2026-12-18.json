@@ -1,0 +1,4748 @@
+{
+ "_meta": {
+  "license": "LicenseRef-opendata.swiss-terms_by",
+  "licenseUrl": "https://opendata.swiss/en/terms-of-use",
+  "attribution": "Parliamentary Services of the Federal Assembly (parlament.ch)",
+  "commercialReuse": "yes, with credit",
+  "source": "Federal Assembly OData web service (ws.parlament.ch)",
+  "fetchedAt": "2026-12-18T11:08:59+00:00",
+  "probe": {
+   "transcripts": "/Date(1797595704736)/",
+   "lastVote": 39526,
+   "meetings": [
+    [
+     "5325",
+     "/Date(1797595423327)/"
+    ],
+    [
+     "5326",
+     "/Date(1797583138494)/"
+    ]
+   ]
+  }
+ },
+ "date": "2026-12-18",
+ "session": {
+  "id": 5216,
+  "season": "winter",
+  "year": 2026
+ },
+ "councils": {
+  "N": {
+   "agenda": [
+    {
+     "subject": 83791,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.3502",
+       "businessId": 20263502,
+       "title": {
+        "de": "Postulat Rosenwasser Anna. Demokratie stärken. Mit einem Vertretungsreglement für den Nationalrat?",
+        "fr": "Postulat Rosenwasser Anna. Renforcer la démocratie en instaurant un régime de suppléance au Conseil national ?"
+       },
+       "note": null
+      },
+      {
+       "business": "26.3503",
+       "businessId": 20263503,
+       "title": {
+        "de": "Postulat Stämpfli Fabienne. Demokratie stärken. Mit einem Vertretungsreglement für den Nationalrat?",
+        "fr": "Postulat Stämpfli Fabienne. Renforcer la démocratie en instaurant un régime de suppléance au Conseil national ?"
+       },
+       "note": null
+      },
+      {
+       "business": "26.3504",
+       "businessId": 20263504,
+       "title": {
+        "de": "Postulat Gugger Niklaus-Samuel. Demokratie stärken. Mit einem Vertretungsreglement für den Nationalrat?",
+        "fr": "Postulat Gugger Niklaus-Samuel. Renforcer la démocratie en instaurant un régime de suppléance au Conseil national ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83822,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4711",
+       "businessId": 20264711,
+       "title": {
+        "de": "Motion SGK-N. Rabatte und Vergünstigungen in der OKP. Transparenz, Kontrolle und Weitergabe an die Versicherten",
+        "fr": "Motion CSSS-N. Rabais et avantages dans l'AOS. Transparence, contrôle et répercussion au bénéfice des assurés"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83823,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4715",
+       "businessId": 20264715,
+       "title": {
+        "de": "Motion SGK-N. Kostendämpfung bei der Mittel- und Gegenständeliste (MiGeL) verbindlich umsetzen",
+        "fr": "Motion CSSS-N. Mise en oeuvre obligatoire de la maîtrise des coûts dans la liste des moyens et appareils (LiMA)"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83824,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "16.4151",
+       "businessId": 20164151,
+       "title": {
+        "de": "Motion CVP-Fraktion. Monitoring über die Wirkung der Umsetzung der Masseneinwanderungs-Initiative",
+        "fr": "Motion groupe PDC. Initiative \"contre l'immigration de masse\". Mettre en place un suivi de l'efficacité de la loi d'application"
+       },
+       "note": "Frist - Délai"
+      }
+     ]
+    },
+    {
+     "subject": 83825,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "19.3743",
+       "businessId": 20193743,
+       "title": {
+        "de": "Motion Müller Damian. Die Eliminierung von Hepatitis gehört in ein nationales Programm zu sexuell und durch Blut übertragbaren Infektionskrankheiten",
+        "fr": "Motion Müller Damian. Eliminer l'hépatite. Inscription de la maladie dans un programme national de lutte contre les infections transmissibles sexuellement et par le sang"
+       },
+       "note": "Frist - Délai"
+      }
+     ]
+    },
+    {
+     "subject": 83802,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "21.470",
+       "businessId": 20210470,
+       "title": {
+        "de": "Parlamentarische Initiative Roduit Benjamin. Die Nichteinhaltung der obligatorischen Arbeitsbedingungen stellt einen qualifizierten unlauteren Wettbewerb dar und muss strafrechtlich verfolgt werden",
+        "fr": "Initiative parlementaire Roduit Benjamin. La violation des conditions de travail obligatoires constitutive de concurrence déloyale qualifiée doit être poursuivie pénalement"
+       },
+       "note": "Abschreibung - Classement"
+      }
+     ]
+    },
+    {
+     "subject": 83804,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "21.427",
+       "businessId": 20210427,
+       "title": {
+        "de": "Parlamentarische Initiative Gredig Corina. Bekämpfung von Zwangsarbeit durch die Ausweitung der Sorgfaltspflicht",
+        "fr": "Initiative parlementaire Gredig Corina. Lutter contre le travail forcé en étendant le devoir de diligence"
+       },
+       "note": "Abschreibung - Classement"
+      }
+     ]
+    },
+    {
+     "subject": 83805,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "24.454",
+       "businessId": 20240454,
+       "title": {
+        "de": "Parlamentarische Initiative Jost Marc. Palliative Pflege. Finanzierung klären",
+        "fr": "Initiative parlementaire Jost Marc. Clarification du financement des soins palliatifs"
+       },
+       "note": "Frist - Délai"
+      }
+     ]
+    },
+    {
+     "subject": 83806,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "21.513",
+       "businessId": 20210513,
+       "title": {
+        "de": "Parlamentarische Initiative Marti Min Li. Aufrufe zu Hass und Gewalt aufgrund des Geschlechts müssen strafbar werden",
+        "fr": "Initiative parlementaire Marti Min Li. Pénaliser les appels à la haine et à la violence en raison du sexe"
+       },
+       "note": "Frist - Délai"
+      },
+      {
+       "business": "21.514",
+       "businessId": 20210514,
+       "title": {
+        "de": "Parlamentarische Initiative Binder-Keller Marianne. Aufrufe zu Hass und Gewalt aufgrund des Geschlechts müssen strafbar werden",
+        "fr": "Initiative parlementaire Binder-Keller Marianne. Pénaliser les appels à la haine et à la violence en raison du sexe"
+       },
+       "note": null
+      },
+      {
+       "business": "21.515",
+       "businessId": 20210515,
+       "title": {
+        "de": "Parlamentarische Initiative de Quattro Jacqueline. Aufrufe zu Hass und Gewalt aufgrund des Geschlechts müssen strafbar werden",
+        "fr": "Initiative parlementaire de Quattro Jacqueline. Pénaliser les appels à la haine et à la violence en raison du sexe"
+       },
+       "note": null
+      },
+      {
+       "business": "21.516",
+       "businessId": 20210516,
+       "title": {
+        "de": "Parlamentarische Initiative Arslan Sibel. Aufrufe zu Hass und Gewalt aufgrund des Geschlechts müssen strafbar werden",
+        "fr": "Initiative parlementaire Arslan Sibel. Pénaliser les appels à la haine et à la violence en raison du sexe"
+       },
+       "note": null
+      },
+      {
+       "business": "21.527",
+       "businessId": 20210527,
+       "title": {
+        "de": "Parlamentarische Initiative Bertschy Kathrin. Aufrufe zu Hass und Gewalt aufgrund des Geschlechts müssen strafbar werden",
+        "fr": "Initiative parlementaire Bertschy Kathrin. Pénaliser les appels à la haine et à la violence en raison du sexe"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83807,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "24.2046",
+       "businessId": 20242046,
+       "title": {
+        "de": "Petition Jugendsession 2024. An den Boden mit den Flugzeugen für eine nachhaltige Zukunft",
+        "fr": "Pétition Session des jeunes 2024. Pour un avenir durable, laissons les avions au sol"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83808,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "25.2014",
+       "businessId": 20252014,
+       "title": {
+        "de": "Petition VCS. Nein zum Tempo-30-Verbot innerorts!",
+        "fr": "Pétition ATE. Non à l'interdiction du 30 km/h dans les localités"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83809,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "25.2024",
+       "businessId": 20252024,
+       "title": {
+        "de": "Petition Citizen Go. Keine Abkürzungen bei der Todesdefinition",
+        "fr": "Pétition Citizen Go. Définition de la mort : ne pas prendre de raccourci"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83826,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.2011",
+       "businessId": 20262011,
+       "title": {
+        "de": "Petition Edgar Müller, Menziken. Offensichtliche Gesetzeslücke in Sachen unbemannte Fluggeräte (Drohnen)",
+        "fr": "Pétition Edgar Müller, Menziken. Lacunes juridiques évidentes en matière d'aéronefs sans pilote (drones)"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83810,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.2012",
+       "businessId": 20262012,
+       "title": {
+        "de": "Petition Umverkehr. Schluss mit Privatjets",
+        "fr": "Pétition Actif-trafic. Bannir les jets privés"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83827,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.2033",
+       "businessId": 20262033,
+       "title": {
+        "de": "Petition Mario Schnider, Wald. Wissenschaft und Sicherheit statt Tabu - für eine offizielle Schweizer UAP-Politik",
+        "fr": "Pétition Mario Schnider, Wald. Science et sécurité plutôt que tabous - pour une politique suisse officielle en matière de phénomènes anormaux non identifiés"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83828,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4087",
+       "businessId": 20264087,
+       "title": {
+        "de": "Motion Reimann Lukas. Praxistauglicher polizeilicher Zugriff auf ISA",
+        "fr": "Motion Reimann Lukas. Donner à la police un accès pragmatique au système ISA"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83829,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4123",
+       "businessId": 20264123,
+       "title": {
+        "de": "Motion Dünki-Bättig Michèle. Fürsorgepflicht besser kontrollieren",
+        "fr": "Motion Dünki-Bättig Michèle. Mieux contrôler le devoir d'assistance de l'employeur"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83830,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4124",
+       "businessId": 20264124,
+       "title": {
+        "de": "Motion Bläsi Thomas. Rabatte und Vergünstigungen in der OKP. Transparenz, Kontrolle und effektive Rückerstattung an die Versicherten",
+        "fr": "Motion Bläsi Thomas. Rabais et avantages dans l'AOS. Transparence, contrôle et restitution effective aux assurés"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83831,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4131",
+       "businessId": 20264131,
+       "title": {
+        "de": "Motion Wandfluh Ernst. Erschliessung von Alpen mit Bewirtschaftungswegen",
+        "fr": "Motion Wandfluh Ernst. Des chemins d'exploitation pour la desserte des Alpes"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83832,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4132",
+       "businessId": 20264132,
+       "title": {
+        "de": "Motion Wandfluh Ernst. Vereinfachung der Bewilligungsverfahren und Stärkung der Finanzierung von Wasserinfrastruktur und Wasserspeicher Lagunen im Sömmerungsgebiet",
+        "fr": "Motion Wandfluh Ernst. Simplifier les procédures d'autorisation et renforcer le financement des infrastructures hydrauliques et des réservoirs d'eau dans les régions d'estivage"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83833,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4135",
+       "businessId": 20264135,
+       "title": {
+        "de": "Motion Golay Roger. Die Rechte von Fluggästen gegenüber Fluggesellschaften stärken, die Ausgleichszahlungen verweigern oder verspätet auszahlen",
+        "fr": "Motion Golay Roger. Renforcer les droits des passagers aériens face aux compagnies qui refusent ou retardent le versement des indemnités"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83834,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4197",
+       "businessId": 20264197,
+       "title": {
+        "de": "Motion Schaffner Barbara. Wasserschloss Schweiz sichern. Stauseen statt Gletscher?",
+        "fr": "Motion Schaffner Barbara. La Suisse château d'eau. Aménager des lacs de rétention dans les marges proglaciaires ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83835,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4198",
+       "businessId": 20264198,
+       "title": {
+        "de": "Motion Grossen Jürg. Wasserschloss Schweiz sichern. Wasser auf der Alp halten statt abfliessen lassen",
+        "fr": "Motion Grossen Jürg. La Suisse château d'eau. Retenir l'eau sur les alpages au lieu de la laisser s'écouler"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83836,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4204",
+       "businessId": 20264204,
+       "title": {
+        "de": "Motion Rechsteiner Thomas. Forschungsplatz Schweiz stärken. Optimale Rahmenbedingungen für klinische Forschung mit Microdosing-Studien schaffen",
+        "fr": "Motion Rechsteiner Thomas. Renforcer la Suisse en tant que pôle de recherche. Optimiser les conditions-cadres des études cliniques recourant au microdosage"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83837,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4304",
+       "businessId": 20264304,
+       "title": {
+        "de": "Motion Dünki-Bättig Michèle. Kantonswechsel zur Absolvierung einer höheren Berufsbildung ermöglichen",
+        "fr": "Motion Dünki-Bättig Michèle. Permettre le changement de canton pour suivre une formation professionnelle supérieure"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83838,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4338",
+       "businessId": 20264338,
+       "title": {
+        "de": "Motion Dobler Loïc. Waffenbesitz. Übernahme des für die Fahreignung bestehenden IV-Meldeverfahrens",
+        "fr": "Motion Dobler Loïc. Détention d'armes. Reprendre le mécanisme AI de signalement existant pour l'aptitude à la conduite"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83839,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4361",
+       "businessId": 20264361,
+       "title": {
+        "de": "Motion Grossen Jürg. Netzanschlüsse beschleunigen. Flexibilität vor Netzausbau",
+        "fr": "Motion Grossen Jürg. Accélérer les raccordements au réseau. Privilégier la flexibilité à l'extension du réseau"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83840,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4391",
+       "businessId": 20264391,
+       "title": {
+        "de": "Motion Bulliard-Marbach Christine. KI-Systeme zur Erstellung von Kinderpornografie nicht tolerieren",
+        "fr": "Motion Bulliard-Marbach Christine. Interdire les systèmes d'intelligence artificielle destinés à la génération de contenus pédopornographiques"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83841,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4417",
+       "businessId": 20264417,
+       "title": {
+        "de": "Motion Hässig Patrick. Online-Krankenkassenwechsel. Wettbewerb stärken und administrativen Aufwand senken",
+        "fr": "Motion Hässig Patrick. Changement de caisse-maladie en ligne. Stimuler la concurrence et réduire les formalités administratives"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83842,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4440",
+       "businessId": 20264440,
+       "title": {
+        "de": "Motion Paganini Nicolò. Asyl nur für Schutzbedürftige. Überarbeitung Safe-Country-Konzept",
+        "fr": "Motion Paganini Nicolò. Réserver l'asile aux personnes à protéger. Modification du concept de pays sûr"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83843,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4507",
+       "businessId": 20264507,
+       "title": {
+        "de": "Motion Tschopp Jean. KI-Systeme für die Erstellung von Kinderpornografie. Keine Toleranz",
+        "fr": "Motion Tschopp Jean. Ne pas tolérer les systèmes d'IA destinés à la création de matériel pédopornographique"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83844,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4594",
+       "businessId": 20264594,
+       "title": {
+        "de": "Motion Aellen Cyril. Tardoc. Die Kostenneutralität ist unverzüglich durchzusetzen",
+        "fr": "Motion Aellen Cyril. TARDOC. Faire respecter immédiatement la neutralité des coûts"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83845,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4609",
+       "businessId": 20264609,
+       "title": {
+        "de": "Motion Nause Reto. Besserer Schutz von kleinen Fotovoltaikanlagen gegen Cyberbedrohungen",
+        "fr": "Motion Nause Reto. Pour une meilleure protection des petites installations photovoltaïques contre les cybermenaces"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83846,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4615",
+       "businessId": 20264615,
+       "title": {
+        "de": "Motion Buffat Michaël. KVG. Transparenz bei den Vergünstigungen",
+        "fr": "Motion Buffat Michaël. LAMal. Instaurer la transparence en matière d'avantages"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83847,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4629",
+       "businessId": 20264629,
+       "title": {
+        "de": "Motion Schneeberger Daniela. Modernisierung des Tabaksteuergesetzes. Zeitgemässe Produktkategorien schaffen",
+        "fr": "Motion Schneeberger Daniela. Actualisation de la loi fédérale sur l'imposition du tabac. Mise à jour des catégories de produits"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83848,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4639",
+       "businessId": 20264639,
+       "title": {
+        "de": "Motion Crottaz Brigitte. Brustkrebs-Screening. Befreiung von der Franchise auf dem gesamten diagnostischen Pfad",
+        "fr": "Motion Crottaz Brigitte. Dépistage du cancer du sein. Exemption de la franchise durant tout le parcours diagnostic"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83849,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4653",
+       "businessId": 20264653,
+       "title": {
+        "de": "Motion Andrey Gerhard. Internationale KI-Sicherheit mit Schweizer Führungsanspruch gestalten",
+        "fr": "Motion Andrey Gerhard. Assurer à la Suisse un rôle de leader dans la gouvernance internationale de la sécurité de l'IA"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83850,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4654",
+       "businessId": 20264654,
+       "title": {
+        "de": "Motion Chappuis Isabelle. Internationale KI-Sicherheit mit Schweizer Führungsanspruch gestalten",
+        "fr": "Motion Chappuis Isabelle. Assurer à la Suisse un rôle de leader dans la gouvernance internationale de la sécurité de l'IA"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83851,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4655",
+       "businessId": 20264655,
+       "title": {
+        "de": "Motion Freymond Sylvain. Internationale KI-Sicherheit mit Schweizer Führungsanspruch gestalten",
+        "fr": "Motion Freymond Sylvain. Assurer à la Suisse un rôle de leader dans la gouvernance internationale de la sécurité de l'IA"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83852,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4656",
+       "businessId": 20264656,
+       "title": {
+        "de": "Motion Jauslin Matthias Samuel. Internationale KI-Sicherheit mit Schweizer Führungsanspruch gestalten",
+        "fr": "Motion Jauslin Matthias Samuel. Assurer à la Suisse un rôle de leader dans la gouvernance internationale de la sécurité de l'IA"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83853,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4657",
+       "businessId": 20264657,
+       "title": {
+        "de": "Motion Marti Min Li. Internationale KI-Sicherheit mit Schweizer Führungsanspruch gestalten",
+        "fr": "Motion Marti Min Li. Assurer à la Suisse un rôle de leader dans la gouvernance internationale de la sécurité de l'IA"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83854,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4658",
+       "businessId": 20264658,
+       "title": {
+        "de": "Motion de Montmollin Simone. Internationale KI-Sicherheit mit Schweizer Führungsanspruch gestalten",
+        "fr": "Motion de Montmollin Simone. Assurer à la Suisse un rôle de leader dans la gouvernance internationale de la sécurité de l'IA"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83882,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4165",
+       "businessId": 20264165,
+       "title": {
+        "de": "Postulat Schlatter Marionna. Boden und Grundwasser. Der beste Wasserspeicher der Schweiz",
+        "fr": "Postulat Schlatter Marionna. Sols et eaux souterraines. Les meilleurs réservoirs d'eau de Suisse"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83883,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4235",
+       "businessId": 20264235,
+       "title": {
+        "de": "Postulat Locher Miriam. Kultur macht stark",
+        "fr": "Postulat Locher Miriam. La culture rend plus fort"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83884,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4249",
+       "businessId": 20264249,
+       "title": {
+        "de": "Postulat Feller Olivier. Künstliche Intelligenz. Stärkung des Schutzes von Opfern digitalen Missbrauchs",
+        "fr": "Postulat Feller Olivier. Intelligence artificielle. Renforcer la protection des victimes d'abus numériques"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83885,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4253",
+       "businessId": 20264253,
+       "title": {
+        "de": "Postulat Jaccoud Jessica. Künstliche Intelligenz. Stärkung des Schutzes von Opfern digitalen Missbrauchs",
+        "fr": "Postulat Jaccoud Jessica. Intelligence artificielle. Renforcer la protection des victimes d'abus numériques"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83886,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4424",
+       "businessId": 20264424,
+       "title": {
+        "de": "Postulat Masshardt Nadine. Unabhängige Forschung in Bankkundenarchiven ermöglichen",
+        "fr": "Postulat Masshardt Nadine. Permettre aux chercheurs indépendants d'accéder aux archives des banques"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83887,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4473",
+       "businessId": 20264473,
+       "title": {
+        "de": "Postulat Jaccoud Jessica. Für eine wissenschaftliche Analyse der ungleichen Vermögensverteilung zwischen Frauen und Männern",
+        "fr": "Postulat Jaccoud Jessica. Pour une radiographie scientifique du \"pot de yaourt\""
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83888,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4504",
+       "businessId": 20264504,
+       "title": {
+        "de": "Postulat Candinas Martin. Berggebiete als Standorte für künstliche Intelligenz und digitale Infrastruktur stärken",
+        "fr": "Postulat Candinas Martin. IA et infrastructures numériques. Exploiter le potentiel des régions de montagne"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83889,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4571",
+       "businessId": 20264571,
+       "title": {
+        "de": "Postulat Amoos Emmanuel. Einführung von ASAL 2.0. Finanzielle Bilanz ziehen zu den Zusatzkosten und zur Lastenabwälzung auf die Institutionen und Versicherten",
+        "fr": "Postulat Amoos Emmanuel. Déploiement de SIPAC 2.0. Dresser le bilan financier des surcoûts et du report de charges sur les institutions et les personnes assurées"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83890,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4625",
+       "businessId": 20264625,
+       "title": {
+        "de": "Postulat Prelicz-Huber Katharina. Hitzestrategie im Gesundheitswesen",
+        "fr": "Postulat Prelicz-Huber Katharina. Stratégie de lutte contre la canicule dans le secteur de la santé"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83891,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4649",
+       "businessId": 20264649,
+       "title": {
+        "de": "Postulat Gantenbein Laura. Modalitäten einer Regulierung des Verkaufs von Lachgas an Minderjährige prüfen",
+        "fr": "Postulat Gantenbein Laura. Examiner les modalités d'une régulation de la vente de gaz hilarant aux mineurs"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83892,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4691",
+       "businessId": 20264691,
+       "title": {
+        "de": "Postulat Clivaz Christophe. Den wirksamen Vollzug des Tabakproduktegesetzes gewährleisten",
+        "fr": "Postulat Clivaz Christophe. Garantir l'application effective de la Loi sur les produits du tabac et les cigarettes électroniques (LPTab)"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83893,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "25.4287",
+       "businessId": 20254287,
+       "title": {
+        "de": "Interpellation Thalmann-Bieri Vroni. Transparenz zu Qualitätsmassnahmen und Weitergabe von Arzneimittelrabatten an die Prämienzahlenden",
+        "fr": "Interpellation Thalmann-Bieri Vroni. Transparence sur les mesures de qualité et répercussion sur les primes des rabais sur les médicaments"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83894,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "25.4368",
+       "businessId": 20254368,
+       "title": {
+        "de": "Interpellation Thalmann-Bieri Vroni. Einheitliche Umsetzung und rechtliche Vorgaben bei Wildtierkorridoren",
+        "fr": "Interpellation Thalmann-Bieri Vroni. Corridors faunistiques suprarégionaux. Dispositions légales et harmonisation de la mise en oeuvre"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83895,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "25.4703",
+       "businessId": 20254703,
+       "title": {
+        "de": "Interpellation Thalmann-Bieri Vroni. Ausbau des OKP-Leistungskatalogs geht munter weiter. Zukünftige Prämienerhöhungen?",
+        "fr": "Interpellation Thalmann-Bieri Vroni. L'étoffement du catalogue des prestations de l'AOS se poursuit allègrement. S'achemine-t-on vers des augmentations de primes ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83896,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "25.4871",
+       "businessId": 20254871,
+       "title": {
+        "de": "Interpellation Thalmann-Bieri Vroni. Auswirkungen der Zuwanderung auf die Sozial(versicherungs)werke",
+        "fr": "Interpellation Thalmann-Bieri Vroni. Effets de l'immigration sur les assurances sociales"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83897,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.3080",
+       "businessId": 20263080,
+       "title": {
+        "de": "Interpellation Thalmann-Bieri Vroni. EU-Paket. Transparenz",
+        "fr": "Interpellation Thalmann-Bieri Vroni. Paquet Suisse-UE. Transparence"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83898,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.3560",
+       "businessId": 20263560,
+       "title": {
+        "de": "Interpellation Prelicz-Huber Katharina. Berücksichtigung der transversalen Themen an den Hochschulen",
+        "fr": "Interpellation Prelicz-Huber Katharina. Mieux tenir compte des thèmes transversaux dans les hautes écoles"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83899,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.3579",
+       "businessId": 20263579,
+       "title": {
+        "de": "Interpellation Rechsteiner Thomas. Mut für mehr Schweizer Kinder",
+        "fr": "Interpellation Rechsteiner Thomas. Oser une politique de natalité en faveur des familles suisses"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83900,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.3603",
+       "businessId": 20263603,
+       "title": {
+        "de": "Interpellation Rechsteiner Thomas. US-Medikamentenpolitik. Wie reagieren andere betroffene Länder?",
+        "fr": "Interpellation Rechsteiner Thomas. Politique américaine en matière de médicaments. Comment réagissent les autres pays concernés ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83901,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.3718",
+       "businessId": 20263718,
+       "title": {
+        "de": "Interpellation Rechsteiner Thomas. Aktueller Stand der Beantwortung des Postulates 24.3512 (Branchenfrührenten)?",
+        "fr": "Interpellation Rechsteiner Thomas. Où en est-on du traitement du postulat 24.3512 (système de préretraite par secteur) ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83902,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.3796",
+       "businessId": 20263796,
+       "title": {
+        "de": "Interpellation Golay Roger. Mandat Kellerhals Carrard / Intrum. Massive Externalisierung, fehlender Wettbewerb und Gefahr der Umgehung von Transparenzvorschriften",
+        "fr": "Interpellation Golay Roger. Mandat Kellerhals Carrard / Intrum. Externalisation massive, absence de concurrence et risque de contournement de la transparence"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83903,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.3908",
+       "businessId": 20263908,
+       "title": {
+        "de": "Interpellation Jaccoud Jessica. Spielerschutz. Weshalb verhindern Glücksspielanbieter die Veröffentlichung von Kontrollergebnissen?",
+        "fr": "Interpellation Jaccoud Jessica. Protection des joueurs. Pourquoi les exploitants de jeux d'argent bloquent-ils la publication des résultats de contrôles ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83904,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.3990",
+       "businessId": 20263990,
+       "title": {
+        "de": "Interpellation Prelicz-Huber Katharina. RAUS-Beiträge an Landwirte und Landwirtinnen",
+        "fr": "Interpellation Prelicz-Huber Katharina. Contributions SRPA versées aux agriculteurs"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83905,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.3996",
+       "businessId": 20263996,
+       "title": {
+        "de": "Interpellation Prelicz-Huber Katharina. Herdenschutz auf Alpen gewährleisten",
+        "fr": "Interpellation Prelicz-Huber Katharina. Assurer la protection des troupeaux dans les alpages"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83906,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4097",
+       "businessId": 20264097,
+       "title": {
+        "de": "Interpellation Portmann Barbara. Reifenabrieb raus aus unseren Gewässern. Zeitnah und nicht in 50 Jahren",
+        "fr": "Interpellation Portmann Barbara. Débarrasser nos eaux des résidus d'abrasion de pneus sans attendre 50 ans"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83907,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4104",
+       "businessId": 20264104,
+       "title": {
+        "de": "Interpellation Dünki-Bättig Michèle. Geologisches Tiefenlager. Nationale Aufgabe, freiwillige Abgeltung?",
+        "fr": "Interpellation Dünki-Bättig Michèle. Dépôt en couches géologiques profondes. A tâche nationale, indemnisation volontaire ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83908,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4110",
+       "businessId": 20264110,
+       "title": {
+        "de": "Interpellation Pahud Yvan. Die Schweizer Armee serviert ausländischen Wein. Der Bundesrat muss seine eigenen Vorgaben durchsetzen!",
+        "fr": "Interpellation Pahud Yvan. L'Armée suisse sert du vin étranger. Le CF doit faire respecter ses propres engagements !"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83909,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4138",
+       "businessId": 20264138,
+       "title": {
+        "de": "Interpellation Gysi Barbara. Gendermedizin und Hitze",
+        "fr": "Interpellation Gysi Barbara. Médecine sexuée et canicule"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83910,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4145",
+       "businessId": 20264145,
+       "title": {
+        "de": "Interpellation Portmann Barbara. Verjährungsfallen bei Baumängeln beseitigen. Braucht es eine einfachere Unterbrechung der Verjährung von Nachbesserungsansprüchen?",
+        "fr": "Interpellation Portmann Barbara. Eliminer les pièges de la prescription en cas de défauts de construction. Faut-il simplifier les modalités d'interruption de la prescription du droit à la réfection ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83911,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4195",
+       "businessId": 20264195,
+       "title": {
+        "de": "Interpellation Feller Olivier. CO2-Kompensation. Einhaltung des gesetzlichen Maximalbetrags zum Schutz der Konsumentinnen und Konsumenten sicherstellen",
+        "fr": "Interpellation Feller Olivier. Compensation du CO2. Garantir le respect du plafond légal pour protéger les consommateurs"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83912,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4200",
+       "businessId": 20264200,
+       "title": {
+        "de": "Interpellation Portmann Barbara. Klimaanpassungsmassnahmen auf Bahninfrastrukturen und -immobilien",
+        "fr": "Interpellation Portmann Barbara. Infrastructures et biens immobiliers des entreprises ferroviaires. Mesures d'adaptation aux changements climatiques"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83913,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4209",
+       "businessId": 20264209,
+       "title": {
+        "de": "Interpellation de Quattro Jacqueline. Beschaffung von Reisedokumenten und Dauer der Administrativhaft für abgewiesene Asylsuchende aus den Maghreb-Staaten",
+        "fr": "Interpellation de Quattro Jacqueline. Obtention des documents de voyages et durée de la détention administrative pour les requérants d'asile déboutés en provenance du Maghreb"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83914,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4225",
+       "businessId": 20264225,
+       "title": {
+        "de": "Interpellation Dünki-Bättig Michèle. Digitale Gewalt gegen Kinder. Ist die Schweiz für Netzwerke wie \"764\" gerüstet?",
+        "fr": "Interpellation Dünki-Bättig Michèle. Cyberviolence envers les enfants. La Suisse est-elle armée contre les réseaux comme \"764\" ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83915,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4306",
+       "businessId": 20264306,
+       "title": {
+        "de": "Interpellation Wehrli Laurent. Keine Umgehung der Sanktionspolitik über die internationale Rechtshilfe",
+        "fr": "Interpellation Wehrli Laurent. Pas de contournement de la politique de sanctions via l'entraide judiciaire"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83916,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4307",
+       "businessId": 20264307,
+       "title": {
+        "de": "Interpellation Blunschy Dominik. Berufs-, Studien- und Laufbahnberatung. Querschnittsfunktion statt Nischenangebot",
+        "fr": "Interpellation Blunschy Dominik. Orientation professionnelle, universitaire et de carrière. Une fonction transversale plutôt qu'une offre de niche"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83917,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4321",
+       "businessId": 20264321,
+       "title": {
+        "de": "Interpellation Blunschy Dominik. Bildungsbericht 2026. Wo besteht konkreter Handlungsbedarf?",
+        "fr": "Interpellation Blunschy Dominik. Rapport 2026 sur l'éducation. Dans quels domaines faut-il prendre des mesures ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83918,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4334",
+       "businessId": 20264334,
+       "title": {
+        "de": "Interpellation Durrer-Knobel Regina. Eidgenössische Berufs- und höhere Fachprüfungen. Stagnation stoppen, Karrierewege der Berufsbildung sichern",
+        "fr": "Interpellation Durrer-Knobel Regina. Examens professionnels fédéraux et examens professionnels fédéraux supérieurs. Mettre fin à la stagnation, garantir la formation professionnelle"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83919,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4339",
+       "businessId": 20264339,
+       "title": {
+        "de": "Interpellation Dobler Loïc. Arbeitslosigkeit bei älteren Personen. Zieht sich der Bund im denkbar ungünstigsten Moment zurück?",
+        "fr": "Interpellation Dobler Loïc. Chômage des seniors. La Confédération se désengage-t-elle au pire moment ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83920,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4345",
+       "businessId": 20264345,
+       "title": {
+        "de": "Interpellation Fehlmann Rielle Laurence. Beerdigung von Ratko Mladić. Weshalb schweigt die Schweiz?",
+        "fr": "Interpellation Fehlmann Rielle Laurence. Funérailles de Ratko Mladić. Pourquoi la Suisse reste-t-elle silencieuse ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83921,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4348",
+       "businessId": 20264348,
+       "title": {
+        "de": "Interpellation Porchet Léonore. Welche Lösungen gibt es für den Zugang zur Staatsbürgerschaft für Obdachlose?",
+        "fr": "Interpellation Porchet Léonore. Quelles solution pour l'accès à la citoyenneté des personnes sans abri ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83922,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4371",
+       "businessId": 20264371,
+       "title": {
+        "de": "Interpellation de Quattro Jacqueline. Die Rückkehr ukrainischer Geflüchteter fördern",
+        "fr": "Interpellation de Quattro Jacqueline. Encourager le retour des réfugiés ukrainiens"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83923,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4418",
+       "businessId": 20264418,
+       "title": {
+        "de": "Interpellation Dobler Loïc. Krankenkassenprämien. Pingpong mit der Verantwortung",
+        "fr": "Interpellation Dobler Loïc. Primes maladie. Le ping-pong des responsabilités"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83924,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4622",
+       "businessId": 20264622,
+       "title": {
+        "de": "Interpellation Kamerzin Sidney. Strafrechtliche Verjährung. Wie lässt sich die Gerechtigkeit für Opfer sexueller Straftaten besser gewährleisten?",
+        "fr": "Interpellation Kamerzin Sidney. Prescription pénale. Comment mieux garantir la justice aux victimes d'infractions sexuelles"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83925,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4633",
+       "businessId": 20264633,
+       "title": {
+        "de": "Interpellation De Ventura Linda. Mietpreis-Initiative. Warum handelt der Bundesrat gegen die Resultate seiner eigenen Umfrage?",
+        "fr": "Interpellation De Ventura Linda. Initiative sur les loyers. Pourquoi le Conseil fédéral va-t-il à l'encontre des résultats de son propre sondage ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83926,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4650",
+       "businessId": 20264650,
+       "title": {
+        "de": "Interpellation Porchet Léonore. Einschränkung der an Kinder gerichteten Werbung. Wie lässt sich der neue Entwurf zur Selbstregulierung der Lebensmittelbranche beurteilen?",
+        "fr": "Interpellation Porchet Léonore. Que doit-on penser de la récente proposition d'autorégulation de l'agro-industrie pour limiter sa publicité ciblant les enfants ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83927,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4683",
+       "businessId": 20264683,
+       "title": {
+        "de": "Interpellation Müller-Altermatt Stefan. Alkoholkonsum an Bahnhöfen. Wäre das deutsche Modell auch in der Schweiz möglich?",
+        "fr": "Interpellation Müller-Altermatt Stefan. Consommation d'alcool dans les gares. Le modèle allemand serait-il transposable à la Suisse ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83928,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4687",
+       "businessId": 20264687,
+       "title": {
+        "de": "Interpellation Crottaz Brigitte. Kontrolle der Wirtschaftlichkeit. Wie wird mit den von den Versicherern festgestellten Unregelmässigkeiten umgegangen? Welche Möglichkeiten haben die Kantone, um diesbezüglich Transparenz einzufordern?",
+        "fr": "Interpellation Crottaz Brigitte. Contrôle de l'économicité. Que deviennent les anomalies détectées par les assureurs ? Quelles sont les compétences des cantons pour obtenir cette transparence ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83929,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "25.4198",
+       "businessId": 20254198,
+       "title": {
+        "de": "Interpellation Prelicz-Huber Katharina. Safe Areas für Kinder und Jugendliche in griechischen Flüchtlingslagern",
+        "fr": "Interpellation Prelicz-Huber Katharina. Espaces sûrs pour les enfants et les jeunes dans les camps de réfugiés en Grèce"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83930,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "25.4286",
+       "businessId": 20254286,
+       "title": {
+        "de": "Interpellation Thalmann-Bieri Vroni. Anreize zur Förderung kostengünstigerer Heimtherapien",
+        "fr": "Interpellation Thalmann-Bieri Vroni. Mesures incitatives pour favoriser les traitements à domicile, moins coûteux"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83931,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "25.4506",
+       "businessId": 20254506,
+       "title": {
+        "de": "Interpellation Thalmann-Bieri Vroni. Auswirkungen des Herkunftsprinzips auf die kantonale Zulassung der Leistungserbringer",
+        "fr": "Interpellation Thalmann-Bieri Vroni. Conséquences du principe de provenance sur l'autorisation cantonale des fournisseurs de prestations"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83932,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.3079",
+       "businessId": 20263079,
+       "title": {
+        "de": "Interpellation Thalmann-Bieri Vroni. Fragen zu den Daueraufenthaltsrechten der \"Unionsbürger\"",
+        "fr": "Interpellation Thalmann-Bieri Vroni. Questions relatives au droit de séjour permanent des citoyens de l'Union européenne"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83933,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.3279",
+       "businessId": 20263279,
+       "title": {
+        "de": "Interpellation Thalmann-Bieri Vroni. Dichte der Grundversorger im schweizerischen Gesundheitswesen",
+        "fr": "Interpellation Thalmann-Bieri Vroni. Densité de médecins de premier recours dans le système de santé suisse"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83934,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.3719",
+       "businessId": 20263719,
+       "title": {
+        "de": "Interpellation Prelicz-Huber Katharina. Straftatbestand \"Erzwungener Suizid\"",
+        "fr": "Interpellation Prelicz-Huber Katharina. Le cadre pénal du \"suicide forcé\""
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83935,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.3753",
+       "businessId": 20263753,
+       "title": {
+        "de": "Interpellation Thalmann-Bieri Vroni. Entwicklung der Medikamentenpreise zulasten der OKP (1)",
+        "fr": "Interpellation Thalmann-Bieri Vroni. Evolution du prix des médicaments à la charge de l'assurance obligatoire des soins (1)"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83936,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.3754",
+       "businessId": 20263754,
+       "title": {
+        "de": "Interpellation Thalmann-Bieri Vroni. Entwicklung der Medikamentenpreise zulasten der OKP (2)",
+        "fr": "Interpellation Thalmann-Bieri Vroni. Evolution du prix des médicaments à la charge de l'assurance obligatoire des soins (2)"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83937,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.3994",
+       "businessId": 20263994,
+       "title": {
+        "de": "Interpellation Prelicz-Huber Katharina. Ministerratskonferenz der OSZE",
+        "fr": "Interpellation Prelicz-Huber Katharina. Conférence du Conseil ministériel de l'OSCE"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83938,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4094",
+       "businessId": 20264094,
+       "title": {
+        "de": "Interpellation Addor Jean-Luc. Endlich eine echte Geburtenpolitik statt grenzenloser Zuwanderung?",
+        "fr": "Interpellation Addor Jean-Luc. Plutôt qu'une immigration sans limites, enfin une vraie politique nataliste ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83939,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4208",
+       "businessId": 20264208,
+       "title": {
+        "de": "Interpellation Ruch Daniel. Wald. Wird der Bundesrat die vom Nationalrat beschlossenen Mittel endlich bereitstellen?",
+        "fr": "Interpellation Ruch Daniel. Forêts. Le Conseil fédéral entend-il enfin remettre les moyens votés par le Conseil national ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83940,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4251",
+       "businessId": 20264251,
+       "title": {
+        "de": "Interpellation Crottaz Brigitte. Risiken erkennen, Gesundheitskosten senken, doch ist Prävention ohne Daten möglich?",
+        "fr": "Interpellation Crottaz Brigitte. Détecter les risques limiterait les coûts de la santé mais peut-on mener une politique de prévention sans données ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83941,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4263",
+       "businessId": 20264263,
+       "title": {
+        "de": "Interpellation Thalmann-Bieri Vroni. Problematik der kostenintensiven medizinischen Grossgeräte (MRT, CT-Scanner, PET-Scanner usw.)",
+        "fr": "Interpellation Thalmann-Bieri Vroni. Grands appareils d'imagerie médicale. Offre, demande et coût (IRM, scanner, PET-scan, etc.)"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83942,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4295",
+       "businessId": 20264295,
+       "title": {
+        "de": "Interpellation Aeschi Thomas. Wann publiziert der Bundesrat die finalen Abkommenstexte des Pakets Schweiz-EU (26.023)?",
+        "fr": "Interpellation Aeschi Thomas. Quand le Conseil fédéral publiera-t-il les textes définitifs des accords du paquet Suisse-UE (26.023) ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83943,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4327",
+       "businessId": 20264327,
+       "title": {
+        "de": "Interpellation Dandrès Christian. Gegenvorschlag zum System des Mieterschutzes gegen missbräuchliche Mietzinsen",
+        "fr": "Interpellation Dandrès Christian. Projet de contre-réforme du système de protection des locataires contre les loyers abusifs"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83944,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4329",
+       "businessId": 20264329,
+       "title": {
+        "de": "Interpellation Tschopp Jean. Plattform zur sexuellen Ausbeutung von Kindern durch Prostitution mit Verbindungen in die Schweiz. Welche Massnahmen ergreifen die Behörden?",
+        "fr": "Interpellation Tschopp Jean. Plateforme d'exploitation d'enfants voués à la prostitution et ramifications avec la Suisse. Quelles mesures des autorités ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83945,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4354",
+       "businessId": 20264354,
+       "title": {
+        "de": "Interpellation de Courten Thomas. Vertrauensprinzip in der OKP",
+        "fr": "Interpellation de Courten Thomas. Principe de confiance dans l'assurance obligatoire des soins"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83946,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4360",
+       "businessId": 20264360,
+       "title": {
+        "de": "Interpellation Grossen Jürg. Innovation und Weiterbildung im Energieversorgungs- und Stromnetz-Bereich",
+        "fr": "Interpellation Grossen Jürg. Innovation et perfectionnement en matière d'approvisionnement énergétique et de réseaux électriques"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83947,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4364",
+       "businessId": 20264364,
+       "title": {
+        "de": "Interpellation Jauslin Matthias Samuel. Autonome KI-Angriffe und die nationale Cybersicherheit",
+        "fr": "Interpellation Jauslin Matthias Samuel. Attaques autonomes par l'IA et cybersécurité nationale"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83948,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4389",
+       "businessId": 20264389,
+       "title": {
+        "de": "Interpellation Candan Hasan. Wasserknappheit. Wer sichert das Wasser für die Natur?",
+        "fr": "Interpellation Candan Hasan. Pénurie d'eau. Qui se préoccupe des besoins de la nature ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83949,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4393",
+       "businessId": 20264393,
+       "title": {
+        "de": "Interpellation Candan Hasan. Fischsterben durch Hitze. Wurde zu wenig für die Beschattung von Fliessgewässern und Kaltwasserrefugien gemacht?",
+        "fr": "Interpellation Candan Hasan. Poissons morts à cause de la chaleur. Les mesures destinées à ombrager les cours d'eau et à aménager des refuges thermiques étaient-elles insuffisantes ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83950,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4394",
+       "businessId": 20264394,
+       "title": {
+        "de": "Interpellation Candan Hasan. Analyse und Anpassung von Subventionen mit biodiversitätsschädigender Wirkung in den Kantonen. Hat der Bund den Lead übernommen?",
+        "fr": "Interpellation Candan Hasan. Analyse et adaptation des subventions préjudiciables à la biodiversité dans les cantons. La Confédération a-t-elle pris les choses en main ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83951,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4419",
+       "businessId": 20264419,
+       "title": {
+        "de": "Interpellation Schläpfer Therese. Wasserversorgung in Trockenperioden. Nutzung der Reserven von Bodensee und Genfersee",
+        "fr": "Interpellation Schläpfer Therese. De l'approvisionnement en eau en période de sécheresse. Puiser dans les réserves du lac de Constance et du Léman"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83952,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4453",
+       "businessId": 20264453,
+       "title": {
+        "de": "Interpellation Candan Hasan. Weniger Wildunfälle dank dem Wolf auch in der Schweiz. Nutzen des Wolfes wissenschaftlich untersuchen",
+        "fr": "Interpellation Candan Hasan. La présence du loup réduit le nombre d'accidents impliquant du gibier. Son utilité mérite une étude scientifique"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83953,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4458",
+       "businessId": 20264458,
+       "title": {
+        "de": "Interpellation Feller Olivier. Nyon-St-Cergue-La Cure. Will der Bund den \"kleinen roten Zug\" schwächen?",
+        "fr": "Interpellation Feller Olivier. Nyon-St-Cergue-La Cure. La Confédération veut-elle affaiblir le \"petit train rouge\" ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83954,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4471",
+       "businessId": 20264471,
+       "title": {
+        "de": "Interpellation Grossen Jürg. Gefährden die AKW-Pläne des Bundesrates den Ausbau der Fotovoltaik?",
+        "fr": "Interpellation Grossen Jürg. Les projets de centrales nucléaires du Conseil fédéral menacent-ils le développement du photovoltaïque ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83955,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4487",
+       "businessId": 20264487,
+       "title": {
+        "de": "Interpellation Grossen Jürg. Die EU führt ein Energielabel für Rechenzentren ein. Verpasst die Schweiz den Anschluss?",
+        "fr": "Interpellation Grossen Jürg. L'UE introduit un label énergétique pour les centres de données. La Suisse va-t-elle rater le coche ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83956,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4497",
+       "businessId": 20264497,
+       "title": {
+        "de": "Interpellation Grossen Jürg. Mit internationalen Normen NUFG-Bestimmungen wirtschaftsverträglicher machen",
+        "fr": "Interpellation Grossen Jürg. Assurer une meilleure viabilité économique des dispositions de la LGDE en appliquant des normes internationales"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83957,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4498",
+       "businessId": 20264498,
+       "title": {
+        "de": "Interpellation Grossen Jürg. Landwirtschaft und Ernährung. Ist der Bund bei den Zielen der Strategie Nachhaltige Entwicklung 2030 auf Kurs?",
+        "fr": "Interpellation Grossen Jürg. Agriculture et alimentation. La Confédération est-elle sur la bonne voie pour atteindre les objectifs de la Stratégie pour le développement durable 2030 ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83958,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4525",
+       "businessId": 20264525,
+       "title": {
+        "de": "Interpellation Hübscher Martin. Wertschöpfung in der Milchwirtschaft stärken",
+        "fr": "Interpellation Hübscher Martin. Renforcer la création de valeur dans l'économie laitière"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83959,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4643",
+       "businessId": 20264643,
+       "title": {
+        "de": "Interpellation Addor Jean-Luc. Transparenz betreffend die Schliessung der Poststelle in Haute-Nendaz",
+        "fr": "Interpellation Addor Jean-Luc. Transparence sur la fermeture du bureau de Poste de Haute-Nendaz"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83960,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4670",
+       "businessId": 20264670,
+       "title": {
+        "de": "Interpellation Fehlmann Rielle Laurence. Verfolgt die Schweiz noch eine konsequente China-Politik?",
+        "fr": "Interpellation Fehlmann Rielle Laurence. La Suisse poursuit-elle encore une stratégie cohérente à l'égard de la Chine ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83961,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4680",
+       "businessId": 20264680,
+       "title": {
+        "de": "Interpellation Dandrès Christian. Steigende Prämien und Verzicht auf Gesundheitsleistungen",
+        "fr": "Interpellation Dandrès Christian. Hausse des primes et renoncement aux soins"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83962,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4684",
+       "businessId": 20264684,
+       "title": {
+        "de": "Interpellation Schaffner Barbara. Datengrundlage für die Wasserstrategie nicht gefährden!",
+        "fr": "Interpellation Schaffner Barbara. Ne pas compromettre la base de données pour la stratégie de gestion de l'eau !"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83963,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4697",
+       "businessId": 20264697,
+       "title": {
+        "de": "Interpellation Sormanni Daniel. Spritpreise. Wann wird der Bund endlich handeln",
+        "fr": "Interpellation Sormanni Daniel. Prix des carburants. Quand la Confédération va-t-elle agir ?"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83964,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.4699",
+       "businessId": 20264699,
+       "title": {
+        "de": "Interpellation Hübscher Martin. Basel-III-Strafsteuer für Landwirtschaftsbetriebe",
+        "fr": "Interpellation Hübscher Martin. Dispositif de Bâle III. Pénalité pour les exploitations agricoles"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83821,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.9002",
+       "businessId": 20269002,
+       "title": {
+        "de": "Mitteilungen der Präsidentin",
+        "fr": "Communications de la présidente"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83811,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "22.405",
+       "businessId": 20220405,
+       "title": {
+        "de": "Parlamentarische Initiative WAK-N. Einführung einer Klimareserve für Schweizer Wein",
+        "fr": "Initiative parlementaire CER-N. Introduction d'une réserve climatique pour les vins suisses"
+       },
+       "note": "Schlussabstimmung - Vote final"
+      }
+     ]
+    },
+    {
+     "subject": 83812,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "25.065",
+       "businessId": 20250065,
+       "title": {
+        "de": "Wohnraumförderungsgesetz. Änderung",
+        "fr": "Loi sur le logement. Modification"
+       },
+       "note": "Schlussabstimmung - Vote final"
+      }
+     ]
+    },
+    {
+     "subject": 83813,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "25.075",
+       "businessId": 20250075,
+       "title": {
+        "de": "Bundesgesetz über Informationssysteme in den Sozialversicherungen (BISS)",
+        "fr": "Loi fédérale sur les systèmes d'information des assurances sociales (LSIAS)"
+       },
+       "note": "Schlussabstimmung - Vote final"
+      }
+     ]
+    },
+    {
+     "subject": 83814,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "25.100",
+       "businessId": 20250100,
+       "title": {
+        "de": "Änderung des Niederlassungsabkommens zwischen der Schweiz und dem Iran. Genehmigung",
+        "fr": "Protocole d'amendement à la Convention d'établissement conclue entre la Suisse et l'Iran. Approbation"
+       },
+       "note": "Schlussabstimmung - Vote final"
+      }
+     ]
+    },
+    {
+     "subject": 83815,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.031",
+       "businessId": 20260031,
+       "title": {
+        "de": "Bundesgesetz über die Krankenversicherung (Sicherstellung des Prinzips der einmaligen Erhebung der Daten). Änderung",
+        "fr": "Loi fédérale sur l'assurance-maladie (Garantie du principe de la collecte unique des données). Modification"
+       },
+       "note": "Schlussabstimmung - Vote final"
+      }
+     ]
+    },
+    {
+     "subject": 83816,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.032",
+       "businessId": 20260032,
+       "title": {
+        "de": "Raumfahrtgesetz",
+        "fr": "Loi fédérale sur les opérations spatiales"
+       },
+       "note": "Schlussabstimmung - Vote final"
+      }
+     ]
+    },
+    {
+     "subject": 83817,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.045",
+       "businessId": 20260045,
+       "title": {
+        "de": "Ausländer- und Integrationsgesetz (Förderung der Erwerbstätigkeit von Personen mit vorübergehendem Schutz und Zulassungserleichterung für in der Schweiz ausgebildete Drittstaatsangehörige). Änderung",
+        "fr": "Loi fédérale sur les étrangers et l'intégration (Promotion de l'activité lucrative des personnes bénéficiant d'une protection provisoire et facilitation de l'admission des ressortissants d'Etats tiers formés en Suisse). Modification"
+       },
+       "note": "Schlussabstimmung - Vote final"
+      }
+     ]
+    },
+    {
+     "subject": 83818,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.046",
+       "businessId": 20260046,
+       "title": {
+        "de": "Tierseuchengesetz. Änderung",
+        "fr": "Loi sur les épizooties. Modification"
+       },
+       "note": "Schlussabstimmung - Vote final"
+      }
+     ]
+    },
+    {
+     "subject": 83819,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.051",
+       "businessId": 20260051,
+       "title": {
+        "de": "Finanzierung der Rüstungsausgaben der Armee durch Erhöhung des MWST-Satzes",
+        "fr": "Financement de dépenses d'armement de l'armée au moyen d'un relèvement de la TVA"
+       },
+       "note": "Schlussabstimmung - Vote final"
+      }
+     ]
+    },
+    {
+     "subject": 83820,
+     "meeting": 5325,
+     "items": [
+      {
+       "business": "26.424",
+       "businessId": 20260424,
+       "title": {
+        "de": "Parlamentarische Initiative RK-S. Anpassung der Lohnbestimmungen für von der Vereinigten Bundesversammlung gewählte Personen",
+        "fr": "Initiative parlementaire CAJ-E. Adaptation des dispositions salariales relatives aux personnes élues par l'Assemblée fédérale"
+       },
+       "note": "Schlussabstimmung - Vote final"
+      }
+     ]
+    }
+   ],
+   "meetings": [
+    {
+     "id": 5325,
+     "begin": "08:00"
+    }
+   ],
+   "speeches": [
+    {
+     "subject": 83791,
+     "start": "08:00",
+     "end": "08:00",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83791,
+     "start": "08:00",
+     "end": "08:04",
+     "name": "Rosenwasser Anna",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "ZH"
+    },
+    {
+     "subject": 83791,
+     "start": "08:05",
+     "end": "08:07",
+     "name": "Schläfli Nina",
+     "role": "Mit-F",
+     "group": "SP",
+     "canton": "TG"
+    },
+    {
+     "subject": 83791,
+     "start": "08:07",
+     "end": "08:12",
+     "name": "Roduit Benjamin",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "VS"
+    },
+    {
+     "subject": 83791,
+     "start": "08:12",
+     "end": "08:13",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83822,
+     "start": "08:14",
+     "end": "08:14",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83823,
+     "start": "08:14",
+     "end": "08:15",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83824,
+     "start": "08:15",
+     "end": "08:15",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83825,
+     "start": "08:15",
+     "end": "08:16",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83802,
+     "start": "08:16",
+     "end": "08:17",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83802,
+     "start": "08:17",
+     "end": "08:20",
+     "name": "Nantermod Philippe",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "VS"
+    },
+    {
+     "subject": 83802,
+     "start": "08:20",
+     "end": "08:20",
+     "name": "Roduit Benjamin",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "VS"
+    },
+    {
+     "subject": 83802,
+     "start": "08:20",
+     "end": "08:21",
+     "name": "Nantermod Philippe",
+     "role": "Mit-M",
+     "group": "FDP",
+     "canton": "VS"
+    },
+    {
+     "subject": 83802,
+     "start": "08:21",
+     "end": "08:25",
+     "name": "Bühler Manfred",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83802,
+     "start": "08:25",
+     "end": "08:29",
+     "name": "Bally Maya",
+     "role": "Mit-F",
+     "group": "MITTE",
+     "canton": "AG"
+    },
+    {
+     "subject": 83802,
+     "start": "08:29",
+     "end": "08:30",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83804,
+     "start": "08:31",
+     "end": "08:31",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83804,
+     "start": "08:31",
+     "end": "08:35",
+     "name": "Bühler Manfred",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "BE"
+    },
+    {
+     "subject": 83804,
+     "start": "08:35",
+     "end": "08:37",
+     "name": "Portmann Barbara",
+     "role": "Mit-F",
+     "group": "GLP",
+     "canton": "AG"
+    },
+    {
+     "subject": 83804,
+     "start": "08:37",
+     "end": "08:38",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83805,
+     "start": "08:39",
+     "end": "08:39",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83806,
+     "start": "08:39",
+     "end": "08:40",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83806,
+     "start": "08:40",
+     "end": "08:43",
+     "name": "Maitre Vincent",
+     "role": "Mit-M",
+     "group": "MITTE",
+     "canton": "GE"
+    },
+    {
+     "subject": 83806,
+     "start": "08:43",
+     "end": "08:48",
+     "name": "Arslan Sibel",
+     "role": "Mit-F",
+     "group": "GPS",
+     "canton": "BS"
+    },
+    {
+     "subject": 83806,
+     "start": "08:48",
+     "end": "08:52",
+     "name": "Golay Roger",
+     "role": "Mit-M",
+     "group": "SVP",
+     "canton": "GE"
+    },
+    {
+     "subject": 83806,
+     "start": "08:52",
+     "end": "08:53",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83807,
+     "start": "08:54",
+     "end": "08:55",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83808,
+     "start": "08:55",
+     "end": "08:56",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83809,
+     "start": "08:56",
+     "end": "08:57",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83826,
+     "start": "08:57",
+     "end": "08:58",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83810,
+     "start": "08:58",
+     "end": "08:58",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83827,
+     "start": "08:59",
+     "end": "08:59",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83821,
+     "start": "09:05",
+     "end": "09:29",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    },
+    {
+     "subject": 83820,
+     "start": "09:38",
+     "end": "09:38",
+     "name": "Christ Katja",
+     "role": "P-F",
+     "group": "GLP",
+     "canton": "BS"
+    }
+   ],
+   "votes": [
+    {
+     "id": 39506,
+     "time": "08:13",
+     "business": "26.3502",
+     "businessId": 20263502,
+     "bill": null,
+     "billTitle": {
+      "de": "Demokratie stärken. Mit einem Vertretungsreglement für den Nationalrat?",
+      "fr": "Renforcer la démocratie en instaurant un régime de suppléance au Conseil national ?",
+      "it": "Consolidare la democrazia. Con un sistema di supplenze in Consiglio nazionale?"
+     },
+     "subject": "(gilt auch für die gleichlautende Postulate 26.3502 Stämpfli und 26.3504 Gugger)",
+     "meaning": {
+      "yes": "Annahme des Postulates",
+      "no": "Ablehnung des Postulats"
+     },
+     "tally": {
+      "yes": 73,
+      "no": 109,
+      "abstain": 5
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 1,
+       "no": 22,
+       "abstain": 3
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 63,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 7,
+       "no": 0,
+       "abstain": 2
+      },
+      "GPS": {
+       "yes": 22,
+       "no": 0,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 3,
+       "no": 24,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 40,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39507,
+     "time": "08:31",
+     "business": "21.470",
+     "businessId": 20210470,
+     "bill": null,
+     "billTitle": {
+      "de": "Die Nichteinhaltung der obligatorischen Arbeitsbedingungen stellt einen qualifizierten unlauteren Wettbewerb dar und muss strafrechtlich verfolgt werden",
+      "fr": "La violation des conditions de travail obligatoires constitutive de concurrence déloyale qualifiée doit être poursuivie pénalement",
+      "it": "La violazione delle condizioni di lavoro obbligatorie costituisce una concorrenza sleale qualificata e deve essere perseguita penalmente"
+     },
+     "subject": null,
+     "meaning": {
+      "yes": "Antrag der Mehrheit (Abschreibung)",
+      "no": "Antrag der Minderheit Bally (Fristverlängerung um 2 Jahre)"
+     },
+     "tally": {
+      "yes": 91,
+      "no": 103,
+      "abstain": 1
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 27,
+       "no": 0,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 64,
+       "no": 2,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 0,
+       "no": 30,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 0,
+       "no": 8,
+       "abstain": 1
+      },
+      "GPS": {
+       "yes": 0,
+       "no": 23,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 0,
+       "no": 40,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39508,
+     "time": "08:39",
+     "business": "21.427",
+     "businessId": 20210427,
+     "bill": null,
+     "billTitle": {
+      "de": "Bekämpfung von Zwangsarbeit durch die Ausweitung der Sorgfaltspflicht",
+      "fr": "Lutter contre le travail forcé en étendant le devoir de diligence",
+      "it": "Lotta al lavoro forzato mediante l'estensione dell'obbligo di diligenza"
+     },
+     "subject": null,
+     "meaning": {
+      "yes": "Antrag der Mehrheit (Abschreibung)",
+      "no": "Antrag der Minderheit Portmann Barbara (Fristverlängerung um 2 Jahre)"
+     },
+     "tally": {
+      "yes": 102,
+      "no": 92,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 27,
+       "no": 0,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 64,
+       "no": 1,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 11,
+       "no": 19,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 0,
+       "no": 9,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 0,
+       "no": 23,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 0,
+       "no": 40,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39509,
+     "time": "08:53",
+     "business": "21.513",
+     "businessId": 20210513,
+     "bill": null,
+     "billTitle": {
+      "de": "Aufrufe zu Hass und Gewalt aufgrund des Geschlechts müssen strafbar werden",
+      "fr": "Pénaliser les appels à la haine et à la violence en raison du sexe",
+      "it": "Gli incitamenti all'odio e alla violenza a motivo del sesso devono essere punibili"
+     },
+     "subject": "(gilt auch für die gleichlautenden Pa. Iv. 21.514, 21.515, 21.516 und 21.527)",
+     "meaning": {
+      "yes": "Antrag der Mehrheit (Fristverlängerung um 2 Jahre)",
+      "no": "Antrag der Minderheit Golay Roger (Abschreibung)"
+     },
+     "tally": {
+      "yes": 131,
+      "no": 63,
+      "abstain": 1
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 26,
+       "no": 0,
+       "abstain": 1
+      },
+      "SVP": {
+       "yes": 3,
+       "no": 63,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 30,
+       "no": 0,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 23,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 40,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39510,
+     "time": "08:55",
+     "business": "24.2046",
+     "businessId": 20242046,
+     "bill": null,
+     "billTitle": {
+      "de": "An den Boden mit den Flugzeugen für eine nachhaltige Zukunft",
+      "fr": "Pour un avenir durable, laissons les avions au sol",
+      "it": "A terra l'aereo per un futuro sostenibile"
+     },
+     "subject": null,
+     "meaning": {
+      "yes": "Antrag der Mehrheit (keine Folge geben)",
+      "no": "Antrag der Minderheit Masshardt (Folge geben)"
+     },
+     "tally": {
+      "yes": 118,
+      "no": 68,
+      "abstain": 3
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 27,
+       "no": 0,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 65,
+       "no": 0,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 24,
+       "no": 3,
+       "abstain": 2
+      },
+      "GLP": {
+       "yes": 2,
+       "no": 3,
+       "abstain": 1
+      },
+      "GPS": {
+       "yes": 0,
+       "no": 22,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 0,
+       "no": 40,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39511,
+     "time": "08:56",
+     "business": "25.2014",
+     "businessId": 20252014,
+     "bill": null,
+     "billTitle": {
+      "de": "NEIN zum Tempo-30-Verbot innerorts!",
+      "fr": "NON à l’interdiction du 30km/h dans les localités",
+      "it": "NO al divieto del 30km/h all’interno delle località"
+     },
+     "subject": null,
+     "meaning": {
+      "yes": "Antrag der Mehrheit (keine Folge geben)",
+      "no": "Antrag der Minderheit Töngi (Folge geben)"
+     },
+     "tally": {
+      "yes": 121,
+      "no": 73,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 27,
+       "no": 0,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 65,
+       "no": 1,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 28,
+       "no": 2,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 1,
+       "no": 7,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 0,
+       "no": 23,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 0,
+       "no": 40,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39512,
+     "time": "08:57",
+     "business": "25.2024",
+     "businessId": 20252024,
+     "bill": null,
+     "billTitle": {
+      "de": "Keine Abkürzungen bei der Todesdefinition",
+      "fr": "Définition de la mort : ne pas prendre de raccourci",
+      "it": "Nessuna scorciatoia nella definizione di morte"
+     },
+     "subject": null,
+     "meaning": {
+      "yes": "Antrag der Kommission (keine Folge geben)",
+      "no": "Antrag Vontobel (Folge geben)"
+     },
+     "tally": {
+      "yes": 125,
+      "no": 60,
+      "abstain": 3
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 26,
+       "no": 1,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 9,
+       "no": 51,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 19,
+       "no": 8,
+       "abstain": 2
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 23,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 39,
+       "no": 0,
+       "abstain": 1
+      }
+     }
+    },
+    {
+     "id": 39514,
+     "time": "08:58",
+     "business": "26.2012",
+     "businessId": 20262012,
+     "bill": null,
+     "billTitle": {
+      "de": "Schluss mit Privatjets",
+      "fr": "Bannir les jets privés",
+      "it": "Basta con i jet privati"
+     },
+     "subject": null,
+     "meaning": {
+      "yes": "Antrag der Mehrheit (keine Folge geben)",
+      "no": "Antrag der Minderheit Ryser (Folge geben)"
+     },
+     "tally": {
+      "yes": 129,
+      "no": 65,
+      "abstain": 1
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 27,
+       "no": 0,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 66,
+       "no": 0,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 27,
+       "no": 2,
+       "abstain": 1
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 0,
+       "no": 23,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 0,
+       "no": 40,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39515,
+     "time": "09:30",
+     "business": "22.405",
+     "businessId": 20220405,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesgesetz über die Landwirtschaft (Landwirtschaftsgesetz, LwG)",
+      "fr": "Loi fédérale sur l’agriculture (Loi sur l’agriculture, LAgr)",
+      "it": "Legge federale sull’agricoltura (Legge sull’agricoltura, LAgr)"
+     },
+     "subject": "Schlussabstimmung",
+     "meaning": {
+      "yes": "Annahme der Vorlage",
+      "no": "Ablehnung der Vorlage"
+     },
+     "tally": {
+      "yes": 150,
+      "no": 33,
+      "abstain": 12
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 17,
+       "no": 7,
+       "abstain": 3
+      },
+      "SVP": {
+       "yes": 65,
+       "no": 0,
+       "abstain": 1
+      },
+      "MITTE": {
+       "yes": 26,
+       "no": 2,
+       "abstain": 2
+      },
+      "GLP": {
+       "yes": 1,
+       "no": 8,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 23,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 18,
+       "no": 16,
+       "abstain": 6
+      }
+     }
+    },
+    {
+     "id": 39516,
+     "time": "09:30",
+     "business": "25.065",
+     "businessId": 20250065,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesgesetz über die Förderung von preisgünstigem Wohnraum (Wohnraumförderungsgesetz, WFG)",
+      "fr": "Loi fédérale encourageant le logement à loyer ou à prix modérés (Loi sur le logement, LOG)",
+      "it": "Legge federale che promuove un’offerta di alloggi a pigioni e prezzi moderati (Legge sulla promozione dell’alloggio, LPrA)"
+     },
+     "subject": "Schlussabstimmung",
+     "meaning": {
+      "yes": "Annahme der Vorlage",
+      "no": "Ablehnung der Vorlage"
+     },
+     "tally": {
+      "yes": 130,
+      "no": 64,
+      "abstain": 1
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 27,
+       "no": 0,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 1,
+       "no": 64,
+       "abstain": 1
+      },
+      "MITTE": {
+       "yes": 30,
+       "no": 0,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 23,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 40,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39517,
+     "time": "09:31",
+     "business": "25.075",
+     "businessId": 20250075,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesgesetz über Informationssysteme in den Sozialversicherungen (BISS)",
+      "fr": "Loi fédérale sur les systèmes d’information des assurances sociales (LSIAS)",
+      "it": "Legge federale sui sistemi d’informazione delle assicurazioni sociali (LSIAS)"
+     },
+     "subject": "Schlussabstimmung",
+     "meaning": {
+      "yes": "Annahme der Vorlage",
+      "no": "Ablehnung der Vorlage"
+     },
+     "tally": {
+      "yes": 130,
+      "no": 65,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 27,
+       "no": 0,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 1,
+       "no": 65,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 30,
+       "no": 0,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 23,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 40,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39518,
+     "time": "09:32",
+     "business": "25.100",
+     "businessId": 20250100,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Genehmigung des Änderungsprotokolls zum Niederlassungsabkommen zwischen der Schweiz und dem Iran",
+      "fr": "Arrêté fédéral portant approbation du protocole d’amendement à la Convention d’établissement conclue entre la Suisse et l’Iran",
+      "it": "Decreto federale che approva il Protocollo di modifica alla Convenzione di domicilio tra la Svizzera e l’Iran"
+     },
+     "subject": "Schlussabstimmung",
+     "meaning": {
+      "yes": "Annahme der Vorlage",
+      "no": "Ablehnung der Vorlage"
+     },
+     "tally": {
+      "yes": 194,
+      "no": 0,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 27,
+       "no": 0,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 66,
+       "no": 0,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 29,
+       "no": 0,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 23,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 40,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39519,
+     "time": "09:33",
+     "business": "26.031",
+     "businessId": 20260031,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesgesetz über die Krankenversicherung (KVG) (Sicherstellung des Prinzips der einmaligen Erhebung der Daten)",
+      "fr": "Loi fédérale sur l’assurance-maladie (LAMal) (Garantie du principe de la collecte unique des données)",
+      "it": "Legge federale sull’assicurazione malattie (LAMal) (Garanzia del principio della rilevazione unica dei dati)"
+     },
+     "subject": "Schlussabstimmung",
+     "meaning": {
+      "yes": "Annahme der Vorlage",
+      "no": "Ablehnung der Vorlage"
+     },
+     "tally": {
+      "yes": 129,
+      "no": 65,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 27,
+       "no": 0,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 65,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 30,
+       "no": 0,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 23,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 40,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39520,
+     "time": "09:33",
+     "business": "26.032",
+     "businessId": 20260032,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesgesetz über die Raumfahrt (Raumfahrtgesetz, RFG)",
+      "fr": "Loi fédérale sur les opérations spatiales (LOS)",
+      "it": "Legge federale sulle operazioni spaziali (Legge sulle operazioni spaziali, LOS)"
+     },
+     "subject": "Schlussabstimmung",
+     "meaning": {
+      "yes": "Annahme der Vorlage",
+      "no": "Ablehnung der Vorlage"
+     },
+     "tally": {
+      "yes": 194,
+      "no": 0,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 27,
+       "no": 0,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 66,
+       "no": 0,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 30,
+       "no": 0,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 23,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 39,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39521,
+     "time": "09:34",
+     "business": "26.045",
+     "businessId": 20260045,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesgesetz über die Ausländerinnen und Ausländer und über die Integration (Ausländer- und Integrationsgesetz, AIG) (Förderung der Erwerbstätigkeit von Personen mit vorübergehendem Schutz und Zulassungserleichterungen für in der Schweiz ausgebildete Drittstaatsangehörige)",
+      "fr": "Loi fédérale sur les étrangers et l’intégration (LEI) (Promotion de l’activité lucrative des personnes bénéficiant d’une protection provisoire et facilitation de l’admission des ressortissants d’États tiers formés en Suisse)",
+      "it": "Legge federale sugli stranieri e la loro integrazione (LStrI) (Promozione dell’attività lucrativa dei beneficiari di una protezione provvisoria e agevolazione dell’ammissione di cittadini di Stati terzi che hanno conseguito una formazione in Svizzera)"
+     },
+     "subject": "Schlussabstimmung",
+     "meaning": {
+      "yes": "Annahme der Vorlage",
+      "no": "Ablehnung der Vorlage"
+     },
+     "tally": {
+      "yes": 129,
+      "no": 65,
+      "abstain": 1
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 27,
+       "no": 0,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 0,
+       "no": 65,
+       "abstain": 1
+      },
+      "MITTE": {
+       "yes": 30,
+       "no": 0,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 23,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 40,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39522,
+     "time": "09:35",
+     "business": "26.046",
+     "businessId": 20260046,
+     "bill": 1,
+     "billTitle": {
+      "de": "Tierseuchengesetz (TSG)",
+      "fr": "Loi sur les épizooties (LFE)",
+      "it": "Legge sulle epizoozie (LFE)"
+     },
+     "subject": "Schlussabstimmung",
+     "meaning": {
+      "yes": "Annahme der Vorlage",
+      "no": "Ablehnung der Vorlage"
+     },
+     "tally": {
+      "yes": 195,
+      "no": 0,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 27,
+       "no": 0,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 66,
+       "no": 0,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 30,
+       "no": 0,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 23,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 40,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39523,
+     "time": "09:35",
+     "business": "26.051",
+     "businessId": 20260051,
+     "bill": 1,
+     "billTitle": {
+      "de": "Bundesbeschluss über die Finanzierung von Rüstungsausgaben der Armee durch eine Erhöhung der Mehrwertsteuer",
+      "fr": "Arrêté fédéral sur le financement de dépenses d’armement de l’armée au moyen d’un relèvement de la taxe sur la valeur ajoutée",
+      "it": "Decreto federale concernente il finanziamento di uscite per l’armamento dell’esercito mediante un aumento dell’imposta sul valore aggiunto"
+     },
+     "subject": "Schlussabstimmung",
+     "meaning": {
+      "yes": "Annahme der Vorlage",
+      "no": "Ablehnung der Vorlage"
+     },
+     "tally": {
+      "yes": 44,
+      "no": 151,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 0,
+       "no": 27,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 5,
+       "no": 61,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 30,
+       "no": 0,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 0,
+       "no": 23,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 0,
+       "no": 40,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39524,
+     "time": "09:36",
+     "business": "26.051",
+     "businessId": 20260051,
+     "bill": 2,
+     "billTitle": {
+      "de": "Bundesgesetz über die Mehrwertsteuer (Mehrwertsteuergesetz, MWSTG)",
+      "fr": "Loi fédérale régissant la taxe sur la valeur ajoutée (Loi sur la TVA, LTVA)",
+      "it": "Legge federale concernente l’imposta sul valore aggiunto (Legge sull’IVA, LIVA)"
+     },
+     "subject": "Schlussabstimmung",
+     "meaning": {
+      "yes": "Annahme der Vorlage",
+      "no": "Ablehnung der Vorlage"
+     },
+     "tally": {
+      "yes": 43,
+      "no": 152,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 0,
+       "no": 27,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 4,
+       "no": 62,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 30,
+       "no": 0,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 0,
+       "no": 23,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 0,
+       "no": 40,
+       "abstain": 0
+      }
+     }
+    },
+    {
+     "id": 39525,
+     "time": "09:37",
+     "business": "26.051",
+     "businessId": 20260051,
+     "bill": 3,
+     "billTitle": {
+      "de": "Bundesgesetz über den Rüstungsfonds (Rüstungsfondsgesetz, RüFG)",
+      "fr": "Loi fédérale sur le fonds pour l’armement (LFArm)",
+      "it": "Legge federale sul Fondo per gli armamenti (LFArm)"
+     },
+     "subject": "Schlussabstimmung",
+     "meaning": {
+      "yes": "Annahme der Vorlage",
+      "no": "Ablehnung der Vorlage"
+     },
+     "tally": {
+      "yes": 127,
+      "no": 59,
+      "abstain": 9
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 27,
+       "no": 0,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 64,
+       "no": 0,
+       "abstain": 2
+      },
+      "MITTE": {
+       "yes": 29,
+       "no": 0,
+       "abstain": 1
+      },
+      "GLP": {
+       "yes": 7,
+       "no": 0,
+       "abstain": 2
+      },
+      "GPS": {
+       "yes": 0,
+       "no": 23,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 0,
+       "no": 36,
+       "abstain": 4
+      }
+     }
+    },
+    {
+     "id": 39526,
+     "time": "09:38",
+     "business": "26.424",
+     "businessId": 20260424,
+     "bill": 1,
+     "billTitle": {
+      "de": "Verordnung der Bundesversammlung über die Anpassung der Lohnbestimmungen für von der Vereinigten Bundesversammlung gewählte Personen",
+      "fr": "Ordonnance de l’Assemblée fédérale concernant l’adaptation des dispositions salariales relatives aux personnes élues par l’Assemblée fédérale",
+      "it": "Ordinanza dell’Assemblea federale concernente l’adeguamento delle disposizioni salariali per le persone elette dall’Assemblea federale plenaria"
+     },
+     "subject": "Schlussabstimmung",
+     "meaning": {
+      "yes": "Annahme der Vorlage",
+      "no": "Ablehnung der Vorlage"
+     },
+     "tally": {
+      "yes": 190,
+      "no": 0,
+      "abstain": 0
+     },
+     "byParty": {
+      "FDP": {
+       "yes": 26,
+       "no": 0,
+       "abstain": 0
+      },
+      "SVP": {
+       "yes": 65,
+       "no": 0,
+       "abstain": 0
+      },
+      "MITTE": {
+       "yes": 29,
+       "no": 0,
+       "abstain": 0
+      },
+      "GLP": {
+       "yes": 9,
+       "no": 0,
+       "abstain": 0
+      },
+      "GPS": {
+       "yes": 23,
+       "no": 0,
+       "abstain": 0
+      },
+      "SP": {
+       "yes": 38,
+       "no": 0,
+       "abstain": 0
+      }
+     }
+    }
+   ]
+  },
+  "S": {
+   "agenda": [
+    {
+     "subject": 83803,
+     "meeting": 5326,
+     "items": [
+      {
+       "business": "26.9001",
+       "businessId": 20269001,
+       "title": {
+        "de": "Mitteilungen des Präsidenten",
+        "fr": "Communications du président"
+       },
+       "note": null
+      }
+     ]
+    },
+    {
+     "subject": 83792,
+     "meeting": 5326,
+     "items": [
+      {
+       "business": "22.405",
+       "businessId": 20220405,
+       "title": {
+        "de": "Parlamentarische Initiative WAK-N. Einführung einer Klimareserve für Schweizer Wein",
+        "fr": "Initiative parlementaire CER-N. Introduction d'une réserve climatique pour les vins suisses"
+       },
+       "note": "Schlussabstimmung - Vote final"
+      }
+     ]
+    },
+    {
+     "subject": 83793,
+     "meeting": 5326,
+     "items": [
+      {
+       "business": "25.065",
+       "businessId": 20250065,
+       "title": {
+        "de": "Wohnraumförderungsgesetz. Änderung",
+        "fr": "Loi sur le logement. Modification"
+       },
+       "note": "Schlussabstimmung - Vote final"
+      }
+     ]
+    },
+    {
+     "subject": 83794,
+     "meeting": 5326,
+     "items": [
+      {
+       "business": "25.075",
+       "businessId": 20250075,
+       "title": {
+        "de": "Bundesgesetz über Informationssysteme in den Sozialversicherungen (BISS)",
+        "fr": "Loi fédérale sur les systèmes d'information des assurances sociales (LSIAS)"
+       },
+       "note": "Schlussabstimmung - Vote final"
+      }
+     ]
+    },
+    {
+     "subject": 83795,
+     "meeting": 5326,
+     "items": [
+      {
+       "business": "25.100",
+       "businessId": 20250100,
+       "title": {
+        "de": "Änderung des Niederlassungsabkommens zwischen der Schweiz und dem Iran. Genehmigung",
+        "fr": "Protocole d'amendement à la Convention d'établissement conclue entre la Suisse et l'Iran. Approbation"
+       },
+       "note": "Schlussabstimmung - Vote final"
+      }
+     ]
+    },
+    {
+     "subject": 83796,
+     "meeting": 5326,
+     "items": [
+      {
+       "business": "26.031",
+       "businessId": 20260031,
+       "title": {
+        "de": "Bundesgesetz über die Krankenversicherung (Sicherstellung des Prinzips der einmaligen Erhebung der Daten). Änderung",
+        "fr": "Loi fédérale sur l'assurance-maladie (Garantie du principe de la collecte unique des données). Modification"
+       },
+       "note": "Schlussabstimmung - Vote final"
+      }
+     ]
+    },
+    {
+     "subject": 83797,
+     "meeting": 5326,
+     "items": [
+      {
+       "business": "26.032",
+       "businessId": 20260032,
+       "title": {
+        "de": "Raumfahrtgesetz",
+        "fr": "Loi fédérale sur les opérations spatiales"
+       },
+       "note": "Schlussabstimmung - Vote final"
+      }
+     ]
+    },
+    {
+     "subject": 83798,
+     "meeting": 5326,
+     "items": [
+      {
+       "business": "26.045",
+       "businessId": 20260045,
+       "title": {
+        "de": "Ausländer- und Integrationsgesetz (Förderung der Erwerbstätigkeit von Personen mit vorübergehendem Schutz und Zulassungserleichterung für in der Schweiz ausgebildete Drittstaatsangehörige). Änderung",
+        "fr": "Loi fédérale sur les étrangers et l'intégration (Promotion de l'activité lucrative des personnes bénéficiant d'une protection provisoire et facilitation de l'admission des ressortissants d'Etats tiers formés en Suisse). Modification"
+       },
+       "note": "Schlussabstimmung - Vote final"
+      }
+     ]
+    },
+    {
+     "subject": 83799,
+     "meeting": 5326,
+     "items": [
+      {
+       "business": "26.046",
+       "businessId": 20260046,
+       "title": {
+        "de": "Tierseuchengesetz. Änderung",
+        "fr": "Loi sur les épizooties. Modification"
+       },
+       "note": "Schlussabstimmung - Vote final"
+      }
+     ]
+    },
+    {
+     "subject": 83800,
+     "meeting": 5326,
+     "items": [
+      {
+       "business": "26.051",
+       "businessId": 20260051,
+       "title": {
+        "de": "Finanzierung der Rüstungsausgaben der Armee durch Erhöhung des MWST-Satzes",
+        "fr": "Financement de dépenses d'armement de l'armée au moyen d'un relèvement de la TVA"
+       },
+       "note": "Schlussabstimmung - Vote final"
+      }
+     ]
+    },
+    {
+     "subject": 83801,
+     "meeting": 5326,
+     "items": [
+      {
+       "business": "26.424",
+       "businessId": 20260424,
+       "title": {
+        "de": "Parlamentarische Initiative RK-S. Anpassung der Lohnbestimmungen für von der Vereinigten Bundesversammlung gewählte Personen",
+        "fr": "Initiative parlementaire CAJ-E. Adaptation des dispositions salariales relatives aux personnes élues par l'Assemblée fédérale"
+       },
+       "note": "Schlussabstimmung - Vote final"
+      }
+     ]
+    }
+   ],
+   "meetings": [
+    {
+     "id": 5326,
+     "begin": "08:15"
+    }
+   ],
+   "speeches": [
+    {
+     "subject": 83803,
+     "start": "08:16",
+     "end": "08:17",
+     "name": "Salzmann Werner",
+     "role": "P-M",
+     "group": "SVP",
+     "canton": "BE"
+    }
+   ]
+  }
+ },
+ "decisions": [
+  {
+   "council": "N",
+   "business": "26.4658",
+   "businessId": 20264658,
+   "bill": 0,
+   "text": {
+    "de": "Annahme",
+    "fr": "Adoption",
+    "it": "Adozione"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4417",
+   "businessId": 20264417,
+   "bill": 0,
+   "text": {
+    "de": "Annahme",
+    "fr": "Adoption",
+    "it": "Adozione"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4680",
+   "businessId": 20264680,
+   "bill": 0,
+   "text": {
+    "de": "Diskussion verschoben",
+    "fr": "Discussion reportée",
+    "it": "Discussione rinviata"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4697",
+   "businessId": 20264697,
+   "bill": 0,
+   "text": {
+    "de": "Diskussion verschoben",
+    "fr": "Discussion reportée",
+    "it": "Discussione rinviata"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4654",
+   "businessId": 20264654,
+   "bill": 0,
+   "text": {
+    "de": "Annahme",
+    "fr": "Adoption",
+    "it": "Adozione"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4204",
+   "businessId": 20264204,
+   "bill": 0,
+   "text": {
+    "de": "Annahme",
+    "fr": "Adoption",
+    "it": "Adozione"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4094",
+   "businessId": 20264094,
+   "bill": 0,
+   "text": {
+    "de": "Diskussion verschoben",
+    "fr": "Discussion reportée",
+    "it": "Discussione rinviata"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4393",
+   "businessId": 20264393,
+   "bill": 0,
+   "text": {
+    "de": "Diskussion verschoben",
+    "fr": "Discussion reportée",
+    "it": "Discussione rinviata"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4329",
+   "businessId": 20264329,
+   "bill": 0,
+   "text": {
+    "de": "Diskussion verschoben",
+    "fr": "Discussion reportée",
+    "it": "Discussione rinviata"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.3994",
+   "businessId": 20263994,
+   "bill": 0,
+   "text": {
+    "de": "Diskussion verschoben",
+    "fr": "Discussion reportée",
+    "it": "Discussione rinviata"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4327",
+   "businessId": 20264327,
+   "bill": 0,
+   "text": {
+    "de": "Diskussion verschoben",
+    "fr": "Discussion reportée",
+    "it": "Discussione rinviata"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4643",
+   "businessId": 20264643,
+   "bill": 0,
+   "text": {
+    "de": "Diskussion verschoben",
+    "fr": "Discussion reportée",
+    "it": "Discussione rinviata"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4487",
+   "businessId": 20264487,
+   "bill": 0,
+   "text": {
+    "de": "Diskussion verschoben",
+    "fr": "Discussion reportée",
+    "it": "Discussione rinviata"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4525",
+   "businessId": 20264525,
+   "bill": 0,
+   "text": {
+    "de": "Diskussion verschoben",
+    "fr": "Discussion reportée",
+    "it": "Discussione rinviata"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.3279",
+   "businessId": 20263279,
+   "bill": 0,
+   "text": {
+    "de": "Diskussion verschoben",
+    "fr": "Discussion reportée",
+    "it": "Discussione rinviata"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4653",
+   "businessId": 20264653,
+   "bill": 0,
+   "text": {
+    "de": "Annahme",
+    "fr": "Adoption",
+    "it": "Adozione"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.3719",
+   "businessId": 20263719,
+   "bill": 0,
+   "text": {
+    "de": "Diskussion verschoben",
+    "fr": "Discussion reportée",
+    "it": "Discussione rinviata"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4165",
+   "businessId": 20264165,
+   "bill": 0,
+   "text": {
+    "de": "Annahme",
+    "fr": "Adoption",
+    "it": "Adozione"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4263",
+   "businessId": 20264263,
+   "bill": 0,
+   "text": {
+    "de": "Diskussion verschoben",
+    "fr": "Discussion reportée",
+    "it": "Discussione rinviata"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4251",
+   "businessId": 20264251,
+   "bill": 0,
+   "text": {
+    "de": "Diskussion verschoben",
+    "fr": "Discussion reportée",
+    "it": "Discussione rinviata"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4132",
+   "businessId": 20264132,
+   "bill": 0,
+   "text": {
+    "de": "Annahme",
+    "fr": "Adoption",
+    "it": "Adozione"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4655",
+   "businessId": 20264655,
+   "bill": 0,
+   "text": {
+    "de": "Annahme",
+    "fr": "Adoption",
+    "it": "Adozione"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4471",
+   "businessId": 20264471,
+   "bill": 0,
+   "text": {
+    "de": "Diskussion verschoben",
+    "fr": "Discussion reportée",
+    "it": "Discussione rinviata"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4657",
+   "businessId": 20264657,
+   "bill": 0,
+   "text": {
+    "de": "Annahme",
+    "fr": "Adoption",
+    "it": "Adozione"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4498",
+   "businessId": 20264498,
+   "bill": 0,
+   "text": {
+    "de": "Diskussion verschoben",
+    "fr": "Discussion reportée",
+    "it": "Discussione rinviata"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4453",
+   "businessId": 20264453,
+   "bill": 0,
+   "text": {
+    "de": "Diskussion verschoben",
+    "fr": "Discussion reportée",
+    "it": "Discussione rinviata"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4249",
+   "businessId": 20264249,
+   "bill": 0,
+   "text": {
+    "de": "Annahme",
+    "fr": "Adoption",
+    "it": "Adozione"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.3503",
+   "businessId": 20263503,
+   "bill": 0,
+   "text": {
+    "de": "Ablehnung",
+    "fr": "Rejet",
+    "it": "Reiezione"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4197",
+   "businessId": 20264197,
+   "bill": 0,
+   "text": {
+    "de": "Annahme",
+    "fr": "Adoption",
+    "it": "Adozione"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4208",
+   "businessId": 20264208,
+   "bill": 0,
+   "text": {
+    "de": "Diskussion verschoben",
+    "fr": "Discussion reportée",
+    "it": "Discussione rinviata"
+   }
+  },
+  {
+   "council": "N",
+   "business": "25.4198",
+   "businessId": 20254198,
+   "bill": 0,
+   "text": {
+    "de": "Diskussion verschoben",
+    "fr": "Discussion reportée",
+    "it": "Discussione rinviata"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4458",
+   "businessId": 20264458,
+   "bill": 0,
+   "text": {
+    "de": "Diskussion verschoben",
+    "fr": "Discussion reportée",
+    "it": "Discussione rinviata"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.3504",
+   "businessId": 20263504,
+   "bill": 0,
+   "text": {
+    "de": "Ablehnung",
+    "fr": "Rejet",
+    "it": "Reiezione"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4504",
+   "businessId": 20264504,
+   "bill": 0,
+   "text": {
+    "de": "Annahme",
+    "fr": "Adoption",
+    "it": "Adozione"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4087",
+   "businessId": 20264087,
+   "bill": 0,
+   "text": {
+    "de": "Annahme",
+    "fr": "Adoption",
+    "it": "Adozione"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4198",
+   "businessId": 20264198,
+   "bill": 0,
+   "text": {
+    "de": "Annahme",
+    "fr": "Adoption",
+    "it": "Adozione"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4364",
+   "businessId": 20264364,
+   "bill": 0,
+   "text": {
+    "de": "Diskussion verschoben",
+    "fr": "Discussion reportée",
+    "it": "Discussione rinviata"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4497",
+   "businessId": 20264497,
+   "bill": 0,
+   "text": {
+    "de": "Diskussion verschoben",
+    "fr": "Discussion reportée",
+    "it": "Discussione rinviata"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4684",
+   "businessId": 20264684,
+   "bill": 0,
+   "text": {
+    "de": "Diskussion verschoben",
+    "fr": "Discussion reportée",
+    "it": "Discussione rinviata"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4419",
+   "businessId": 20264419,
+   "bill": 0,
+   "text": {
+    "de": "Diskussion verschoben",
+    "fr": "Discussion reportée",
+    "it": "Discussione rinviata"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4389",
+   "businessId": 20264389,
+   "bill": 0,
+   "text": {
+    "de": "Diskussion verschoben",
+    "fr": "Discussion reportée",
+    "it": "Discussione rinviata"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4629",
+   "businessId": 20264629,
+   "bill": 0,
+   "text": {
+    "de": "Annahme",
+    "fr": "Adoption",
+    "it": "Adozione"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.3753",
+   "businessId": 20263753,
+   "bill": 0,
+   "text": {
+    "de": "Keine Diskussion verlangt",
+    "fr": "Aucune discussion demandée",
+    "it": "Non è richiesta alcuna discussione"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4670",
+   "businessId": 20264670,
+   "bill": 0,
+   "text": {
+    "de": "Diskussion verschoben",
+    "fr": "Discussion reportée",
+    "it": "Discussione rinviata"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4295",
+   "businessId": 20264295,
+   "bill": 0,
+   "text": {
+    "de": "Diskussion verschoben",
+    "fr": "Discussion reportée",
+    "it": "Discussione rinviata"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4615",
+   "businessId": 20264615,
+   "bill": 0,
+   "text": {
+    "de": "Annahme",
+    "fr": "Adoption",
+    "it": "Adozione"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4124",
+   "businessId": 20264124,
+   "bill": 0,
+   "text": {
+    "de": "Annahme",
+    "fr": "Adoption",
+    "it": "Adozione"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4391",
+   "businessId": 20264391,
+   "bill": 0,
+   "text": {
+    "de": "Annahme",
+    "fr": "Adoption",
+    "it": "Adozione"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4253",
+   "businessId": 20264253,
+   "bill": 0,
+   "text": {
+    "de": "Annahme",
+    "fr": "Adoption",
+    "it": "Adozione"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4394",
+   "businessId": 20264394,
+   "bill": 0,
+   "text": {
+    "de": "Diskussion verschoben",
+    "fr": "Discussion reportée",
+    "it": "Discussione rinviata"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4131",
+   "businessId": 20264131,
+   "bill": 0,
+   "text": {
+    "de": "Annahme",
+    "fr": "Adoption",
+    "it": "Adozione"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4656",
+   "businessId": 20264656,
+   "bill": 0,
+   "text": {
+    "de": "Annahme",
+    "fr": "Adoption",
+    "it": "Adozione"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4649",
+   "businessId": 20264649,
+   "bill": 0,
+   "text": {
+    "de": "Annahme",
+    "fr": "Adoption",
+    "it": "Adozione"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4594",
+   "businessId": 20264594,
+   "bill": 0,
+   "text": {
+    "de": "Annahme",
+    "fr": "Adoption",
+    "it": "Adozione"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4507",
+   "businessId": 20264507,
+   "bill": 0,
+   "text": {
+    "de": "Annahme",
+    "fr": "Adoption",
+    "it": "Adozione"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4354",
+   "businessId": 20264354,
+   "bill": 0,
+   "text": {
+    "de": "Diskussion verschoben",
+    "fr": "Discussion reportée",
+    "it": "Discussione rinviata"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4361",
+   "businessId": 20264361,
+   "bill": 0,
+   "text": {
+    "de": "Annahme",
+    "fr": "Adoption",
+    "it": "Adozione"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.3079",
+   "businessId": 20263079,
+   "bill": 0,
+   "text": {
+    "de": "Diskussion verschoben",
+    "fr": "Discussion reportée",
+    "it": "Discussione rinviata"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.3754",
+   "businessId": 20263754,
+   "bill": 0,
+   "text": {
+    "de": "Keine Diskussion verlangt",
+    "fr": "Aucune discussion demandée",
+    "it": "Non è richiesta alcuna discussione"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4360",
+   "businessId": 20264360,
+   "bill": 0,
+   "text": {
+    "de": "Diskussion verschoben",
+    "fr": "Discussion reportée",
+    "it": "Discussione rinviata"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4669",
+   "businessId": 20264669,
+   "bill": 0,
+   "text": {
+    "de": "Diskussion verschoben",
+    "fr": "Discussion reportée",
+    "it": "Discussione rinviata"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4715",
+   "businessId": 20264715,
+   "bill": 0,
+   "text": {
+    "de": "Annahme",
+    "fr": "Adoption",
+    "it": "Adozione"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.2033",
+   "businessId": 20262033,
+   "bill": 0,
+   "text": {
+    "de": "Keine Folge gegeben",
+    "fr": "Refusé de donner suite",
+    "it": "Non è dato seguito"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.2011",
+   "businessId": 20262011,
+   "bill": 0,
+   "text": {
+    "de": "Keine Folge gegeben",
+    "fr": "Refusé de donner suite",
+    "it": "Non è dato seguito"
+   }
+  },
+  {
+   "council": "N",
+   "business": "25.2024",
+   "businessId": 20252024,
+   "bill": 0,
+   "text": {
+    "de": "Keine Folge gegeben",
+    "fr": "Refusé de donner suite",
+    "it": "Non è dato seguito"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.4711",
+   "businessId": 20264711,
+   "bill": 0,
+   "text": {
+    "de": "Annahme",
+    "fr": "Adoption",
+    "it": "Adozione"
+   }
+  },
+  {
+   "council": "N",
+   "business": "24.2046",
+   "businessId": 20242046,
+   "bill": 0,
+   "text": {
+    "de": "Keine Folge gegeben",
+    "fr": "Refusé de donner suite",
+    "it": "Non è dato seguito"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.2012",
+   "businessId": 20262012,
+   "bill": 0,
+   "text": {
+    "de": "Keine Folge gegeben",
+    "fr": "Refusé de donner suite",
+    "it": "Non è dato seguito"
+   }
+  },
+  {
+   "council": "N",
+   "business": "25.2014",
+   "businessId": 20252014,
+   "bill": 0,
+   "text": {
+    "de": "Keine Folge gegeben",
+    "fr": "Refusé de donner suite",
+    "it": "Non è dato seguito"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.031",
+   "businessId": 20260031,
+   "bill": 1,
+   "text": {
+    "de": "Annahme in der Schlussabstimmung",
+    "fr": "Adoption (vote final)",
+    "it": "Adozione nella votazione finale"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.046",
+   "businessId": 20260046,
+   "bill": 1,
+   "text": {
+    "de": "Annahme in der Schlussabstimmung",
+    "fr": "Adoption (vote final)",
+    "it": "Adozione nella votazione finale"
+   }
+  },
+  {
+   "council": "N",
+   "business": "25.100",
+   "businessId": 20250100,
+   "bill": 1,
+   "text": {
+    "de": "Annahme in der Schlussabstimmung",
+    "fr": "Adoption (vote final)",
+    "it": "Adozione nella votazione finale"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.045",
+   "businessId": 20260045,
+   "bill": 1,
+   "text": {
+    "de": "Annahme in der Schlussabstimmung",
+    "fr": "Adoption (vote final)",
+    "it": "Adozione nella votazione finale"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.051",
+   "businessId": 20260051,
+   "bill": 2,
+   "text": {
+    "de": "Ablehnung in der Schlussabstimmung",
+    "fr": "Rejet (vote final)",
+    "it": "Reiezione nella votazione finale"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.424",
+   "businessId": 20260424,
+   "bill": 1,
+   "text": {
+    "de": "Annahme in der Schlussabstimmung",
+    "fr": "Adoption (vote final)",
+    "it": "Adozione nella votazione finale"
+   }
+  },
+  {
+   "council": "N",
+   "business": "25.065",
+   "businessId": 20250065,
+   "bill": 1,
+   "text": {
+    "de": "Annahme in der Schlussabstimmung",
+    "fr": "Adoption (vote final)",
+    "it": "Adozione nella votazione finale"
+   }
+  },
+  {
+   "council": "N",
+   "business": "22.405",
+   "businessId": 20220405,
+   "bill": 1,
+   "text": {
+    "de": "Annahme in der Schlussabstimmung",
+    "fr": "Adoption (vote final)",
+    "it": "Adozione nella votazione finale"
+   }
+  },
+  {
+   "council": "N",
+   "business": "21.427",
+   "businessId": 20210427,
+   "bill": 0,
+   "text": {
+    "de": "Abschreibung",
+    "fr": "Classement",
+    "it": "Stralcio dal ruolo"
+   }
+  },
+  {
+   "council": "N",
+   "business": "25.075",
+   "businessId": 20250075,
+   "bill": 1,
+   "text": {
+    "de": "Annahme in der Schlussabstimmung",
+    "fr": "Adoption (vote final)",
+    "it": "Adozione nella votazione finale"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.051",
+   "businessId": 20260051,
+   "bill": 1,
+   "text": {
+    "de": "Ablehnung in der Schlussabstimmung",
+    "fr": "Rejet (vote final)",
+    "it": "Reiezione nella votazione finale"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.032",
+   "businessId": 20260032,
+   "bill": 1,
+   "text": {
+    "de": "Annahme in der Schlussabstimmung",
+    "fr": "Adoption (vote final)",
+    "it": "Adozione nella votazione finale"
+   }
+  },
+  {
+   "council": "N",
+   "business": "26.051",
+   "businessId": 20260051,
+   "bill": 3,
+   "text": {
+    "de": "Annahme in der Schlussabstimmung",
+    "fr": "Adoption (vote final)",
+    "it": "Adozione nella votazione finale"
+   }
+  },
+  {
+   "council": "S",
+   "business": "26.031",
+   "businessId": 20260031,
+   "bill": 1,
+   "text": {
+    "de": "Annahme in der Schlussabstimmung",
+    "fr": "Adoption (vote final)",
+    "it": "Adozione nella votazione finale"
+   }
+  },
+  {
+   "council": "S",
+   "business": "25.100",
+   "businessId": 20250100,
+   "bill": 1,
+   "text": {
+    "de": "Annahme in der Schlussabstimmung",
+    "fr": "Adoption (vote final)",
+    "it": "Adozione nella votazione finale"
+   }
+  },
+  {
+   "council": "S",
+   "business": "26.046",
+   "businessId": 20260046,
+   "bill": 1,
+   "text": {
+    "de": "Annahme in der Schlussabstimmung",
+    "fr": "Adoption (vote final)",
+    "it": "Adozione nella votazione finale"
+   }
+  },
+  {
+   "council": "S",
+   "business": "26.045",
+   "businessId": 20260045,
+   "bill": 1,
+   "text": {
+    "de": "Annahme in der Schlussabstimmung",
+    "fr": "Adoption (vote final)",
+    "it": "Adozione nella votazione finale"
+   }
+  },
+  {
+   "council": "S",
+   "business": "26.424",
+   "businessId": 20260424,
+   "bill": 1,
+   "text": {
+    "de": "Annahme in der Schlussabstimmung",
+    "fr": "Adoption (vote final)",
+    "it": "Adozione nella votazione finale"
+   }
+  },
+  {
+   "council": "S",
+   "business": "26.051",
+   "businessId": 20260051,
+   "bill": 2,
+   "text": {
+    "de": "Annahme in der Schlussabstimmung",
+    "fr": "Adoption (vote final)",
+    "it": "Adozione nella votazione finale"
+   }
+  },
+  {
+   "council": "S",
+   "business": "25.065",
+   "businessId": 20250065,
+   "bill": 1,
+   "text": {
+    "de": "Annahme in der Schlussabstimmung",
+    "fr": "Adoption (vote final)",
+    "it": "Adozione nella votazione finale"
+   }
+  },
+  {
+   "council": "S",
+   "business": "25.075",
+   "businessId": 20250075,
+   "bill": 1,
+   "text": {
+    "de": "Annahme in der Schlussabstimmung",
+    "fr": "Adoption (vote final)",
+    "it": "Adozione nella votazione finale"
+   }
+  },
+  {
+   "council": "S",
+   "business": "26.051",
+   "businessId": 20260051,
+   "bill": 1,
+   "text": {
+    "de": "Annahme in der Schlussabstimmung",
+    "fr": "Adoption (vote final)",
+    "it": "Adozione nella votazione finale"
+   }
+  },
+  {
+   "council": "S",
+   "business": "22.405",
+   "businessId": 20220405,
+   "bill": 1,
+   "text": {
+    "de": "Annahme in der Schlussabstimmung",
+    "fr": "Adoption (vote final)",
+    "it": "Adozione nella votazione finale"
+   }
+  },
+  {
+   "council": "S",
+   "business": "26.032",
+   "businessId": 20260032,
+   "bill": 1,
+   "text": {
+    "de": "Annahme in der Schlussabstimmung",
+    "fr": "Adoption (vote final)",
+    "it": "Adozione nella votazione finale"
+   }
+  },
+  {
+   "council": "S",
+   "business": "26.051",
+   "businessId": 20260051,
+   "bill": 3,
+   "text": {
+    "de": "Annahme in der Schlussabstimmung",
+    "fr": "Adoption (vote final)",
+    "it": "Adozione nella votazione finale"
+   }
+  }
+ ]
+}
